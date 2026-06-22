@@ -1,0 +1,940 @@
+{
+  "doc_id": "ESG-SCH-2024-030",
+  "file_name": "supply_chain_esg_assessment_2024.json",
+  "doc_category": "ESG_Report",
+  "language": "en",
+  "structure_type": 4,
+  "structure_name": "Title-Text-Table-TablePair",
+  "content": [
+    {
+      "id": "title_0",
+      "type": "title",
+      "text": "Supply Chain ESG Risk & Performance Assessment 2024"
+    },
+    {
+      "id": "narrative_1",
+      "type": "narrative",
+      "text": "This report presents Veridian Industries' annual assessment of supply chain ESG risks and performance across its Tier-1 and Tier-2 supplier base. The company's supply chain encompasses over 1,400 direct suppliers operating in 47 countries, representing approximately $8.3 billion in annual procurement spend. ESG due diligence has been embedded into the supplier onboarding and annual review process since 2021, with coverage now extending to suppliers accounting for 92% of total procurement value. The assessment framework evaluates suppliers across four ESG pillars: environmental compliance, labor and human rights standards, governance and anti-corruption practices, and business continuity resilience. In FY2024, 1,147 supplier assessments were completed, of which 83% received satisfactory or above ratings. Corrective action plans were issued to 14% of assessed suppliers, and 3% were placed on probationary status pending resolution of material ESG non-conformances. No suppliers were formally terminated solely on ESG grounds during the reporting period; however, two relationships are under active review. The company has partnered with the Responsible Business Alliance (RBA) and EcoVadis to standardize supplier evaluation and benchmarking. Supply chain emissions (Scope 3, Category 1) remain the most material area of focus, representing 71% of the company's total GHG footprint. Engagement programs targeting the top 50 highest-emitting suppliers are underway, with joint emission reduction targets under development."
+    },
+    {
+      "id": "table_2",
+      "type": "table",
+      "table_source": "table_1_mluyqgrs.json",
+      "table_data": {
+        "title": "",
+        "footnotes": {
+          "*": "Assessment scores validated against RBA and EcoVadis benchmarking criteria; third-party verification applied to top 200 suppliers by spend.",
+          "†": "Suppliers flagged for corrective action are required to submit remediation plans within 60 days; progress reviewed quarterly."
+        },
+        "columns": [
+          {
+            "id": "col_mluyqgrkd3e3fe",
+            "label": "Supplier Category"
+          },
+          {
+            "id": "col_mluyqgrk2ea09f",
+            "label": "Assessments Completed"
+          },
+          {
+            "id": "col_mluyqgrkb4deca",
+            "label": "Avg. ESG Score (0–100)"
+          },
+          {
+            "id": "col_mluyqgrk6ec1c7",
+            "label": "Corrective Action Flags"
+          },
+          {
+            "id": "field4_mluyqgro4e57db",
+            "label": "Probationary Status Count"
+          }
+        ],
+        "headerRows": [
+          {
+            "cells": [
+              {
+                "id": "h_mluyqgrk3fd949",
+                "label": "Supplier Group",
+                "rowspan": 2
+              },
+              {
+                "id": "h_mluyqgrka68191",
+                "label": "FY2024 Assessment Outcomes",
+                "colspan": 4
+              }
+            ]
+          },
+          {
+            "cells": [
+              {
+                "id": "h_mluyqgrk8856d0",
+                "label": "Assessments Completed"
+              },
+              {
+                "id": "h_mluyqgrk1a2a9e",
+                "label": "Avg. ESG Score (0–100)"
+              },
+              {
+                "id": "h_mluyqgrk9785c4",
+                "label": "Corrective Action Flags"
+              },
+              {
+                "id": "h2_f4_mluyqgrpbea2e0",
+                "label": "Probationary Status Count"
+              }
+            ]
+          }
+        ],
+        "rows": [
+          {
+            "id": "r_mluyqgrkb3acc7",
+            "type": "calculated",
+            "cells": [
+              {
+                "id": "c_mluyqgrkc6ae19",
+                "valueType": "text",
+                "value": "Tier-1 Suppliers – Total",
+                "type": "header",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Dimension group label"
+                }
+              },
+              {
+                "id": "c_mluyqgrkaf78e7",
+                "valueType": "formula",
+                "formula": "= IF({c_mluyqgrk79e29e}, 1, 0) + IF({c_mluyqgrk4cdbe7}, 1, 0)",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Sum of boolean values (true=1, false=0)"
+                }
+              },
+              {
+                "id": "c_mluyqgrk86b87f",
+                "valueType": "formula",
+                "formula": "= {c_mluyqgrk93fe2d} + {c_mluyqgrk91feb5}",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              },
+              {
+                "id": "c_mluyqgrkeb975f",
+                "valueType": "formula",
+                "formula": "= {c_mluyqgrk2f1fb7} + {c_mluyqgrkd1420a}",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                },
+                "note": "†"
+              },
+              {
+                "id": "agg_f4_mluyqgrp109bd8",
+                "valueType": "formula",
+                "formula": "= {r_mluyqgrk5dc126_f4_mluyqgrpc8a9c6} + {r_mluyqgrke40b56_f4_mluyqgrp1bd085}",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqgrk5dc126",
+            "cells": [
+              {
+                "id": "c_mluyqgrk424993",
+                "valueType": "text",
+                "value": "Tier-1 – Manufacturing & Production Suppliers",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluyqgrk79e29e",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Boolean indicator"
+                }
+              },
+              {
+                "id": "c_mluyqgrk93fe2d",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 72
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "c_mluyqgrk2f1fb7",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 18
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "r_mluyqgrk5dc126_f4_mluyqgrpc8a9c6",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 2
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Source data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqgrke40b56",
+            "cells": [
+              {
+                "id": "c_mluyqgrk6076af",
+                "valueType": "text",
+                "value": "Tier-1 – Raw Materials & Commodity Suppliers",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluyqgrk4cdbe7",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Boolean indicator"
+                }
+              },
+              {
+                "id": "c_mluyqgrk91feb5",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 68
+                },
+                "criticality": {
+                  "level": "low",
+                  "reason": "No data"
+                }
+              },
+              {
+                "id": "c_mluyqgrkd1420a",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 22
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "r_mluyqgrke40b56_f4_mluyqgrp1bd085",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 1
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Source data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqgrkb56581",
+            "type": "calculated",
+            "cells": [
+              {
+                "id": "c_mluyqgrk705a92",
+                "valueType": "text",
+                "value": "Tier-2 Suppliers – Total",
+                "type": "header",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Dimension group label"
+                }
+              },
+              {
+                "id": "c_mluyqgrkd86d86",
+                "valueType": "formula",
+                "formula": "= IF({c_mluyqgrkc86a04}, 1, 0) + IF({c_mluyqgrkff49fe}, 1, 0) + IF({r356_mluyqgrp23c981_f1_mluyqgrp990d88}, 1, 0)",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Sum of boolean values (true=1, false=0)"
+                }
+              },
+              {
+                "id": "c_mluyqgrk6757a3",
+                "valueType": "formula",
+                "formula": "= {c_mluyqgrk3bd32d} + {c_mluyqgrke0f997} + {r356_mluyqgrp23c981_f2_mluyqgrp7e1960}",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              },
+              {
+                "id": "c_mluyqgrkeab952",
+                "valueType": "formula",
+                "formula": "= {c_mluyqgrk7f8bfd} + {c_mluyqgrk725c52} + {r356_mluyqgrp23c981_f3_mluyqgrpe54ad1}",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              },
+              {
+                "id": "agg_f4_mluyqgrp02dc82",
+                "valueType": "formula",
+                "formula": "= {r_mluyqgrkc857e8_f4_mluyqgrp818203} + {r_mluyqgrk267ce6_f4_mluyqgrpae04e9} + {r356_mluyqgrp23c981_f4_mluyqgrp9d9b59}",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqgrkc857e8",
+            "cells": [
+              {
+                "id": "c_mluyqgrk423238",
+                "valueType": "text",
+                "value": "Tier-2 – Logistics & Transport Providers",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluyqgrkc86a04",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Boolean indicator"
+                },
+                "note": "†"
+              },
+              {
+                "id": "c_mluyqgrk3bd32d",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 61
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "c_mluyqgrk7f8bfd",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 29
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "r_mluyqgrkc857e8_f4_mluyqgrp818203",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 1
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqgrk267ce6",
+            "cells": [
+              {
+                "id": "c_mluyqgrkb754d9",
+                "valueType": "text",
+                "value": "Tier-2 – Technology & Software Vendors",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluyqgrkff49fe",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Boolean indicator"
+                }
+              },
+              {
+                "id": "c_mluyqgrke0f997",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 79
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "c_mluyqgrk725c52",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 8
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "r_mluyqgrk267ce6_f4_mluyqgrpae04e9",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 0
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Source data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r356_mluyqgrp23c981",
+            "cells": [
+              {
+                "id": "r356_mluyqgrp23c981_lbl_mluyqgrp96478d",
+                "valueType": "text",
+                "value": "Tier-2 – Facilities Management & Services",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "r356_mluyqgrp23c981_f1_mluyqgrp990d88",
+                "valueType": "boolean",
+                "value": false,
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Boolean indicator"
+                }
+              },
+              {
+                "id": "r356_mluyqgrp23c981_f2_mluyqgrp7e1960",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 65
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "r356_mluyqgrp23c981_f3_mluyqgrpe54ad1",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 10
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "r356_mluyqgrp23c981_f4_mluyqgrp9d9b59",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 1
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              }
+            ]
+          }
+        ],
+        "description": "Detailed results of ESG supplier assessments by category, showing assessment completion, performance ratings, and compliance flags across the Tier-1 and Tier-2 supplier base."
+      },
+      "width": "full"
+    },
+    {
+      "id": "table_pair_3",
+      "type": "table_pair",
+      "tables": [
+        {
+          "table_source": "table_5_mluyqwmw.json",
+          "table_data": {
+            "title": "",
+            "columns": [
+              {
+                "id": "col_mluyqwmse88776",
+                "label": "Engagement Initiative"
+              },
+              {
+                "id": "col_mluyqwmsdbf277",
+                "label": "Status"
+              }
+            ],
+            "rows": [
+              {
+                "id": "r_mluyqwmsfd2086",
+                "cells": [
+                  {
+                    "id": "c_mluyqwms7227b7",
+                    "valueType": "text",
+                    "value": "Supplier ESG Code of Conduct Roll-out",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Element identifier"
+                    }
+                  },
+                  {
+                    "id": "c_mluyqwmsa2283a",
+                    "valueType": "icon",
+                    "value": "check",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluyqwms587b99",
+                "cells": [
+                  {
+                    "id": "c_mluyqwms6ab3b3",
+                    "valueType": "text",
+                    "value": "Joint GHG Emission Reduction Target Program (Top 50 Suppliers)",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Element identifier"
+                    }
+                  },
+                  {
+                    "id": "c_mluyqwmsb3acd7",
+                    "valueType": "icon",
+                    "value": "pending",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluyqwmsfc8564",
+                "cells": [
+                  {
+                    "id": "c_mluyqwms6f2104",
+                    "valueType": "text",
+                    "value": "Responsible Sourcing Training Webinar Series",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Element identifier"
+                    }
+                  },
+                  {
+                    "id": "c_mluyqwms419971",
+                    "valueType": "icon",
+                    "value": "check",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r579",
+                "cells": [
+                  {
+                    "id": "r579_col_mluyqwmse88776_mluyqwmt3971a3",
+                    "valueType": "text",
+                    "value": "EcoVadis Supplier Rating Integration",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "r579_col_mluyqwmsdbf277_mluyqwmtc8b227",
+                    "valueType": "icon",
+                    "value": "warning",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Visual indicator"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r214",
+                "cells": [
+                  {
+                    "id": "r214_col_mluyqwmse88776_mluyqwmtee195d",
+                    "valueType": "text",
+                    "value": "Human Rights Due Diligence (HRDD) Assessment",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "r214_col_mluyqwmsdbf277_mluyqwmt93f637",
+                    "valueType": "icon",
+                    "value": "check",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r939",
+                "cells": [
+                  {
+                    "id": "r939_col_mluyqwmse88776_mluyqwmv7fc74d",
+                    "valueType": "text",
+                    "value": "Supplier Diversity & Inclusion Procurement Policy",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "r939_col_mluyqwmsdbf277_mluyqwmv6da275",
+                    "valueType": "icon",
+                    "value": "cross",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Visual indicator"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r792",
+                "cells": [
+                  {
+                    "id": "r792_col_mluyqwmse88776_mluyqwmwe1ea7b",
+                    "valueType": "text",
+                    "value": "Deforestation-Free Supply Chain Commitment",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Row label"
+                    },
+                    "note": "‡"
+                  },
+                  {
+                    "id": "r792_col_mluyqwmsdbf277_mluyqwmw9e2c45",
+                    "valueType": "icon",
+                    "value": "pending",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  }
+                ]
+              }
+            ],
+            "footnotes": {
+              "‡": "Commitment aligned to Forest Positive Coalition standards; full supply chain mapping expected to be completed by Q2 2025."
+            },
+            "description": "Status of active supplier ESG engagement programs, capacity-building initiatives, and collaborative improvement efforts across the supply chain."
+          },
+          "width": "half"
+        },
+        {
+          "table_source": "table_4_mluz59nm.json",
+          "table_data": {
+            "title": "",
+            "columns": [
+              {
+                "id": "col_mluz59nm1aa585",
+                "label": "Financial Item"
+              },
+              {
+                "id": "col_mluz59nmf0db23",
+                "label": "Amount (USD)"
+              }
+            ],
+            "rows": [
+              {
+                "id": "r_mluz59nm77c545",
+                "cells": [
+                  {
+                    "id": "c_mluz59nmb24a2a",
+                    "valueType": "text",
+                    "value": "Supplier ESG Audit & Due Diligence Costs",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    },
+                    "note": "‡"
+                  },
+                  {
+                    "id": "c_mluz59nmc1b92d",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 3450000.0,
+                      "format": "it-IT",
+                      "unit": "$"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Financial data point"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nmbe167b",
+                "cells": [
+                  {
+                    "id": "c_mluz59nm77cfb6",
+                    "valueType": "text",
+                    "value": "Supplier Capacity Building & Training Investment",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nm4a0430",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 1870000.0,
+                      "format": "it-IT",
+                      "unit": "$"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Financial data point"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nm378684",
+                "type": "calculated",
+                "cells": [
+                  {
+                    "id": "c_mluz59nm4b31e1",
+                    "valueType": "text",
+                    "value": "Subtotal – ESG Risk Management Costs",
+                    "type": "total",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Total label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nmd0a876",
+                    "valueType": "formula",
+                    "formula": "= {c_mluz59nmc1b92d} + {c_mluz59nm4a0430}",
+                    "value": {
+                      "format": "it-IT",
+                      "unit": "$"
+                    },
+                    "type": "total",
+                    "criticality": {
+                      "level": "critical",
+                      "reason": "Calculated subtotal"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nm2a9e5c",
+                "cells": [
+                  {
+                    "id": "c_mluz59nmcfa558",
+                    "valueType": "text",
+                    "value": "Supplier Remediation Support Funding",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nm635cb5",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 980000.0,
+                      "format": "it-IT",
+                      "unit": "$"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Financial data point"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nmb96add",
+                "cells": [
+                  {
+                    "id": "c_mluz59nm01a03b",
+                    "valueType": "text",
+                    "value": "Supply Chain GHG Mapping & Analytics Platform",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nmb2299c",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 1250000.0,
+                      "format": "it-IT",
+                      "unit": "$"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Financial data point"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nm1e5b87",
+                "cells": [
+                  {
+                    "id": "c_mluz59nm28bd31",
+                    "valueType": "text",
+                    "value": "Supplier Diversity Procurement Premium",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Total label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nm7039c3",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 620000.0,
+                      "format": "it-IT",
+                      "unit": "$"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Financial data point"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nm3365f1",
+                "type": "calculated",
+                "cells": [
+                  {
+                    "id": "c_mluz59nm34d364",
+                    "valueType": "text",
+                    "value": "Subtotal – Supply Chain ESG Investment",
+                    "type": "total",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Total label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nm5f1289",
+                    "valueType": "formula",
+                    "formula": "= {c_mluz59nm635cb5} + {c_mluz59nmb2299c} + {c_mluz59nm7039c3}",
+                    "value": {
+                      "format": "it-IT",
+                      "unit": "$"
+                    },
+                    "type": "total",
+                    "criticality": {
+                      "level": "critical",
+                      "reason": "Calculated subtotal"
+                    }
+                  }
+                ]
+              }
+            ],
+            "footnotes": {
+              "‡": "Amounts reported in thousands USD; audit costs include on-site facility inspections for high-risk geographies."
+            },
+            "description": "Financial exposure and investment associated with supply chain ESG risk management, remediation costs, and supplier capacity-building programs for the reporting period."
+          },
+          "width": "half"
+        }
+      ]
+    }
+  ]
+}

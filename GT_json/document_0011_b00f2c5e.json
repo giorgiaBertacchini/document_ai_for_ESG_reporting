@@ -1,0 +1,484 @@
+{
+  "doc_id": "ESG-2024-011",
+  "file_name": "esg_sustainability_investment_2024.pdf",
+  "doc_category": "Sustainability_Report",
+  "language": "en",
+  "structure_type": 1,
+  "structure_name": "Title-Subtitle-Text-Table-Text",
+  "content": [
+    {
+      "id": "title_0",
+      "type": "title",
+      "text": "Sustainable Finance & ESG Investment Disclosure 2024"
+    },
+    {
+      "id": "subtitle_1",
+      "type": "subtitle",
+      "text": "Green Capital Allocation, Social Investment, and Governance Expenditure — Fiscal Year 2022–2024"
+    },
+    {
+      "id": "narrative_2",
+      "type": "narrative",
+      "text": "This report presents a comprehensive overview of the company's sustainable finance activities for the fiscal year ended December 31, 2024, with comparative data for FY2022 and FY2023. Our ESG investment strategy is anchored in three pillars: environmental stewardship, social equity, and governance integrity. Over the reporting period, total green capital expenditure increased by 18.4% year-over-year, driven primarily by accelerated investment in renewable energy infrastructure and energy efficiency retrofits across our manufacturing estate. Social investment programs — including workforce development, community engagement initiatives, and supply chain equity audits — received $47.2 million in combined funding, representing a 22% increase from the prior year. On the governance side, board diversity metrics improved, with women now comprising 42% of board seats, up from 36% in FY2022. We have aligned our sustainable finance reporting with the International Capital Market Association (ICMA) Green Bond Principles and the UN Sustainable Development Goals (SDGs), particularly SDGs 7, 8, 10, 12, and 13. Independent external verification was completed for all material ESG data sets presented in this disclosure. Looking ahead to FY2025, the company has committed an incremental $120 million to fund the next phase of its net-zero transition roadmap, with a particular focus on Scope 3 supply chain decarbonization and circular economy product design initiatives."
+    },
+    {
+      "id": "table_3",
+      "type": "table",
+      "table_source": "table_4_mluyqtaz.json",
+      "table_data": {
+        "title": "",
+        "columns": [
+          {
+            "id": "col_mluyqtax523ef0",
+            "label": "Investment Category"
+          },
+          {
+            "id": "col_mluyqtax505a72",
+            "label": "FY2023 Actual ($)"
+          },
+          {
+            "id": "col_mluyqtax0d4348",
+            "label": "FY2024 Actual ($)"
+          },
+          {
+            "id": "y2021",
+            "label": "FY2022 Target Met"
+          }
+        ],
+        "rows": [
+          {
+            "id": "r_mluyqtax00db04",
+            "cells": [
+              {
+                "id": "c_mluyqtaxb51beb",
+                "valueType": "text",
+                "value": "Renewable Energy Infrastructure",
+                "type": "label",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluyqtax94e4f8",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 38500000.0,
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              },
+              {
+                "id": "c_mluyqtax41460a",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 45200000.0,
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              },
+              {
+                "id": "r_mluyqtax00db04_y2021_mluyqtaya13cd9",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Status indicator"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqtaxc29cbf",
+            "cells": [
+              {
+                "id": "c_mluyqtaxc35f1b",
+                "valueType": "text",
+                "value": "Energy Efficiency & Building Retrofits",
+                "type": "label",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Row label with note"
+                }
+              },
+              {
+                "id": "c_mluyqtax4ba540",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 22100000.0,
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              },
+              {
+                "id": "c_mluyqtax218385",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 26800000.0,
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              },
+              {
+                "id": "r_mluyqtaxc29cbf_y2021_mluyqtayb46ef0",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Status indicator"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqtaxb71dc9",
+            "type": "calculated",
+            "cells": [
+              {
+                "id": "c_mluyqtax23ee7f",
+                "valueType": "text",
+                "value": "Total Green Investment",
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Total label"
+                }
+              },
+              {
+                "id": "c_mluyqtaxc3055a",
+                "valueType": "formula",
+                "formula": "= {c_mluyqtax94e4f8} + {c_mluyqtax4ba540}",
+                "value": {
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Calculated subtotal"
+                }
+              },
+              {
+                "id": "c_mluyqtaxf18c40",
+                "valueType": "formula",
+                "formula": "= {c_mluyqtax41460a} + {c_mluyqtax218385}",
+                "value": {
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Calculated subtotal"
+                }
+              },
+              {
+                "id": "r_mluyqtaxb71dc9_y2021_mluyqtayced660",
+                "valueType": "formula",
+                "formula": "= IF({r_mluyqtax00db04_y2021_mluyqtaya13cd9}, 1, 0) + IF({r_mluyqtaxc29cbf_y2021_mluyqtayb46ef0}, 1, 0)",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Calculated subtotal"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqtaxa41f85",
+            "cells": [
+              {
+                "id": "c_mluyqtaxaf8cf7",
+                "valueType": "text",
+                "value": "Workforce Development & Training Programs",
+                "type": "label",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluyqtaxe1e639",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 18700000.0,
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              },
+              {
+                "id": "c_mluyqtax84b833",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 22400000.0,
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              },
+              {
+                "id": "r_mluyqtaxa41f85_y2021_mluyqtay3d69f3",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Status indicator"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r602",
+            "cells": [
+              {
+                "id": "r602_col_mluyqtax523ef0_mluyqtayf0c17a",
+                "valueType": "text",
+                "value": "Community Investment & Social Programs",
+                "type": "label",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "r602_col_mluyqtax505a72_mluyqtaybe970f",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 14300000.0,
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Financial data point"
+                }
+              },
+              {
+                "id": "r602_col_mluyqtax0d4348_mluyqtayccba24",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 17600000.0,
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Financial data point"
+                }
+              },
+              {
+                "id": "r602_y2021_mluyqtay55858d",
+                "valueType": "boolean",
+                "value": false,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Status indicator"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqtaxcf3fb9",
+            "type": "calculated",
+            "cells": [
+              {
+                "id": "c_mluyqtaxe3c2cb",
+                "valueType": "text",
+                "value": "Total Social Investment",
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Total label"
+                }
+              },
+              {
+                "id": "c_mluyqtaxc4a0ff",
+                "valueType": "formula",
+                "formula": "= {c_mluyqtaxe1e639} + {r602_col_mluyqtax505a72_mluyqtaybe970f}",
+                "value": {
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Calculated subtotal"
+                }
+              },
+              {
+                "id": "c_mluyqtax54b778",
+                "valueType": "formula",
+                "formula": "= {c_mluyqtax84b833} + {r602_col_mluyqtax0d4348_mluyqtayccba24}",
+                "value": {
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Calculated subtotal"
+                }
+              },
+              {
+                "id": "r_mluyqtaxcf3fb9_y2021_mluyqtayaefc3d",
+                "valueType": "formula",
+                "formula": "= IF({r_mluyqtaxa41f85_y2021_mluyqtay3d69f3}, 1, 0) + IF({r602_y2021_mluyqtay55858d}, 1, 0)",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Calculated subtotal"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqtaxe6b1ee",
+            "cells": [
+              {
+                "id": "c_mluyqtax919d40",
+                "valueType": "text",
+                "value": "Governance & Compliance Programs",
+                "type": "label",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Total label"
+                }
+              },
+              {
+                "id": "c_mluyqtaxac6255",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 9800000.0,
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              },
+              {
+                "id": "c_mluyqtaxbe1687",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 11500000.0,
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              },
+              {
+                "id": "r_mluyqtaxe6b1ee_y2021_mluyqtayd8f05a",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Status indicator"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqtax62902e",
+            "type": "calculated",
+            "cells": [
+              {
+                "id": "c_mluyqtaxe415d4",
+                "valueType": "text",
+                "value": "Total Governance Investment",
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Total label"
+                }
+              },
+              {
+                "id": "c_mluyqtax160f5f",
+                "valueType": "formula",
+                "formula": "= {c_mluyqtaxac6255}",
+                "value": {
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Calculated subtotal"
+                }
+              },
+              {
+                "id": "c_mluyqtaxb6217a",
+                "valueType": "formula",
+                "formula": "= {c_mluyqtaxbe1687}",
+                "value": {
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Calculated subtotal"
+                }
+              },
+              {
+                "id": "r_mluyqtax62902e_y2021_mluyqtay7713fc",
+                "valueType": "formula",
+                "formula": "= IF({r_mluyqtaxe6b1ee_y2021_mluyqtayd8f05a}, 1, 0)",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Calculated subtotal"
+                }
+              }
+            ]
+          }
+        ],
+        "description": "This table summarizes green, social, and governance capital expenditures and operating costs across three fiscal years, with boolean flags indicating whether each investment category met its annual disbursement target."
+      },
+      "width": "full"
+    },
+    {
+      "id": "narrative_4",
+      "type": "narrative",
+      "text": "The ESG investment data presented in this report reflects the company's accelerating commitment to sustainable value creation across all three pillars of its integrated ESG strategy. Total ESG expenditure for FY2024 reached $123.5 million, a 19.7% increase from the $103.2 million invested in FY2023, underscoring the Board's continued prioritization of long-term sustainability outcomes over short-term cost optimization. Green investment growth was particularly pronounced in renewable energy infrastructure, where a $6.7 million year-over-year increase was driven by the commissioning of three on-site solar installations at manufacturing facilities in Ohio, Bavaria, and Catalonia, collectively expected to reduce Scope 2 emissions by approximately 8,400 tCO₂e annually from FY2025 onward. Social investment in community programs did not meet its FY2022 disbursement target due to project delays linked to supply chain disruptions; however, remediation actions are in place and full target achievement is anticipated in FY2025. Governance spending grew by 17.3%, reflecting expanded investment in anti-corruption training, ESG data infrastructure, and third-party assurance activities. Looking forward, the company will continue to align its sustainable finance disclosures with evolving regulatory frameworks, including the EU Corporate Sustainability Reporting Directive (CSRD) and the SEC's climate disclosure rules, ensuring that all material ESG risks and opportunities are transparently communicated to investors and other stakeholders."
+    }
+  ]
+}

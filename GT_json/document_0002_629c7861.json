@@ -1,0 +1,846 @@
+{
+  "doc_id": "ESG-2024-002",
+  "file_name": "environmental_expenditure_performance_2024.pdf",
+  "doc_category": "Sustainability_Report",
+  "language": "en",
+  "structure_type": 4,
+  "structure_name": "Title-Text-Table-TablePair",
+  "content": [
+    {
+      "id": "title_0",
+      "type": "title",
+      "text": "Environmental Expenditure & Performance Report 2024"
+    },
+    {
+      "id": "narrative_1",
+      "type": "narrative",
+      "text": "This report details our environmental expenditures, investment commitments, and operational performance across all business units for the fiscal year ended December 31, 2024. Total environmental spending reached $284 million, a 19% increase from the prior year, reflecting accelerated investment in renewable energy infrastructure, water stewardship programs, and waste reduction technologies. Capital allocations were directed toward solar and wind installations at six manufacturing sites, yielding an estimated annual reduction of 47,000 metric tons of CO₂-equivalent emissions. Our water recycling initiatives reduced freshwater withdrawals by 14% year-over-year, against a 2025 target of 20%. Waste diversion rates improved to 78%, approaching our 80% threshold. The company also completed third-party verification of its Scope 1 and Scope 2 greenhouse gas inventory in accordance with the GHG Protocol. These outcomes demonstrate continued momentum toward our science-based targets, which are aligned with a 1.5°C pathway as validated by the Science Based Targets initiative (SBTi)."
+    },
+    {
+      "id": "table_2",
+      "type": "table",
+      "table_source": "table_4_mluyqtas.json",
+      "table_data": {
+        "title": "",
+        "columns": [
+          {
+            "id": "col_mluyqtar3b86b6",
+            "label": "Expenditure Category"
+          },
+          {
+            "id": "col_mluyqtar7f1163",
+            "label": "FY 2023 (USD)"
+          },
+          {
+            "id": "col_mluyqtar97906b",
+            "label": "FY 2024 (USD)"
+          }
+        ],
+        "rows": [
+          {
+            "id": "r_mluyqtard0eec0",
+            "cells": [
+              {
+                "id": "c_mluyqtarb54d67",
+                "valueType": "text",
+                "value": "Renewable Energy Infrastructure",
+                "type": "label",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluyqtar508030",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 85000000,
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              },
+              {
+                "id": "c_mluyqtar92b3b6",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 112000000,
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Financial data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqtar048189",
+            "cells": [
+              {
+                "id": "c_mluyqtar902626",
+                "valueType": "text",
+                "value": "Energy Efficiency Upgrades",
+                "type": "label",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluyqtarf84ae0",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 34000000,
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              },
+              {
+                "id": "c_mluyqtar1471ce",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 41000000,
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Financial data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqtarb07456",
+            "cells": [
+              {
+                "id": "c_mluyqtar611c69",
+                "valueType": "text",
+                "value": "Carbon Offset & Sequestration Programs",
+                "type": "label",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Row label with note"
+                }
+              },
+              {
+                "id": "c_mluyqtarec4ad0",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 20000000,
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              },
+              {
+                "id": "c_mluyqtar39e359",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 27000000,
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqtar65f89b",
+            "type": "calculated",
+            "cells": [
+              {
+                "id": "c_mluyqtar1cb966",
+                "valueType": "text",
+                "value": "Subtotal – Climate & Energy",
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Total label"
+                }
+              },
+              {
+                "id": "c_mluyqtar6de24e",
+                "valueType": "formula",
+                "formula": "= {c_mluyqtar508030} + {c_mluyqtarf84ae0} + {c_mluyqtarec4ad0}",
+                "value": {
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Calculated subtotal"
+                }
+              },
+              {
+                "id": "c_mluyqtarbb519b",
+                "valueType": "formula",
+                "formula": "= {c_mluyqtar92b3b6} + {c_mluyqtar1471ce} + {c_mluyqtar39e359}",
+                "value": {
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Calculated subtotal"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqtar333bfb",
+            "cells": [
+              {
+                "id": "c_mluyqtar994a8c",
+                "valueType": "text",
+                "value": "Water Stewardship & Recycling",
+                "type": "label",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluyqtar4334a3",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 18000000,
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              },
+              {
+                "id": "c_mluyqtardcc7c8",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 24000000,
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Financial data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqtarc75252",
+            "cells": [
+              {
+                "id": "c_mluyqtar4fe930",
+                "valueType": "text",
+                "value": "Waste Reduction & Circular Economy",
+                "type": "label",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Row label"
+                },
+                "note": "†"
+              },
+              {
+                "id": "c_mluyqtarf46204",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 14000000,
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              },
+              {
+                "id": "c_mluyqtarbcd386",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 19000000,
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r801",
+            "cells": [
+              {
+                "id": "r801_col_mluyqtar3b86b6_mluyqtas285e32",
+                "valueType": "text",
+                "value": "Biodiversity & Ecosystem Restoration",
+                "type": "label",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "r801_col_mluyqtar7f1163_mluyqtasc8552f",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 7000000,
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              },
+              {
+                "id": "r801_col_mluyqtar97906b_mluyqtas460f5c",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 11000000,
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Financial data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqtarf034fb",
+            "type": "calculated",
+            "cells": [
+              {
+                "id": "c_mluyqtar4bde7a",
+                "valueType": "text",
+                "value": "Subtotal – Nature & Waste",
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Total label"
+                }
+              },
+              {
+                "id": "c_mluyqtar2c9b89",
+                "valueType": "formula",
+                "formula": "= {c_mluyqtar4334a3} + {c_mluyqtarf46204} + {r801_col_mluyqtar7f1163_mluyqtasc8552f}",
+                "value": {
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Calculated subtotal"
+                }
+              },
+              {
+                "id": "c_mluyqtardffc27",
+                "valueType": "formula",
+                "formula": "= {c_mluyqtardcc7c8} + {c_mluyqtarbcd386} + {r801_col_mluyqtar97906b_mluyqtas460f5c}",
+                "value": {
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Calculated subtotal"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqtar3e1117",
+            "cells": [
+              {
+                "id": "c_mluyqtar1af801",
+                "valueType": "text",
+                "value": "Environmental Compliance & Reporting",
+                "type": "label",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Total label"
+                }
+              },
+              {
+                "id": "c_mluyqtar396bc2",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 6000000,
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              },
+              {
+                "id": "c_mluyqtarb645af",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 9000000,
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Financial data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqtaref4c0e",
+            "type": "calculated",
+            "cells": [
+              {
+                "id": "c_mluyqtar357480",
+                "valueType": "text",
+                "value": "Subtotal – Compliance & Reporting",
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Total label"
+                }
+              },
+              {
+                "id": "c_mluyqtar8257d8",
+                "valueType": "formula",
+                "formula": "= {c_mluyqtar396bc2}",
+                "value": {
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Calculated subtotal"
+                }
+              },
+              {
+                "id": "c_mluyqtarec1df8",
+                "valueType": "formula",
+                "formula": "= {c_mluyqtarb645af}",
+                "value": {
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Calculated subtotal"
+                }
+              }
+            ]
+          }
+        ],
+        "footnotes": {
+          "†": "Waste reduction expenditure includes investment in third-party certified composting and plastics recovery partnerships initiated in Q3 FY2024."
+        },
+        "description": "This table summarizes environmental capital and operational expenditures by category for FY2023 and FY2024, including subtotals for each spending group."
+      },
+      "width": "full"
+    },
+    {
+      "id": "table_pair_3",
+      "type": "table_pair",
+      "tables": [
+        {
+          "table_source": "table_5_mluyqwoq.json",
+          "table_data": {
+            "title": "",
+            "columns": [
+              {
+                "id": "col_mluyqwopa7db42",
+                "label": "Business Unit"
+              },
+              {
+                "id": "col_mluyqwop469b8e",
+                "label": "Initiative Status"
+              },
+              {
+                "id": "col_mluyqwopada95d",
+                "label": "Target Formally Adopted"
+              }
+            ],
+            "rows": [
+              {
+                "id": "r_mluyqwop98a472",
+                "cells": [
+                  {
+                    "id": "c_mluyqwopb80635",
+                    "valueType": "text",
+                    "value": "Manufacturing & Operations",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Element identifier"
+                    }
+                  },
+                  {
+                    "id": "c_mluyqwop51a41a",
+                    "valueType": "icon",
+                    "value": "approved",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  },
+                  {
+                    "id": "c_mluyqwop324437",
+                    "valueType": "boolean",
+                    "value": true,
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Presence status"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluyqwop281a95",
+                "cells": [
+                  {
+                    "id": "c_mluyqwop132eb6",
+                    "valueType": "text",
+                    "value": "Supply Chain & Logistics",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Element identifier"
+                    }
+                  },
+                  {
+                    "id": "c_mluyqwop725ffe",
+                    "valueType": "icon",
+                    "value": "review",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  },
+                  {
+                    "id": "c_mluyqwopef780e",
+                    "valueType": "boolean",
+                    "value": true,
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Presence status"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluyqwop5ea9a4",
+                "cells": [
+                  {
+                    "id": "c_mluyqwop50c0fb",
+                    "valueType": "text",
+                    "value": "Research & Development",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Element identifier"
+                    }
+                  },
+                  {
+                    "id": "c_mluyqwop6d4464",
+                    "valueType": "icon",
+                    "value": "review",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    },
+                    "note": "*"
+                  },
+                  {
+                    "id": "c_mluyqwopad221e",
+                    "valueType": "boolean",
+                    "value": false,
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Presence status"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "s149",
+                "cells": [
+                  {
+                    "id": "s149_col_mluyqwopa7db42_mluyqwoqf9a929",
+                    "valueType": "text",
+                    "value": "Sales & Marketing",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "s149_col_mluyqwop469b8e_mluyqwoq7cf400",
+                    "valueType": "icon",
+                    "value": "review",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Visual indicator"
+                    },
+                    "note": "*"
+                  },
+                  {
+                    "id": "s149_col_mluyqwopada95d_mluyqwoq7beaef",
+                    "valueType": "boolean",
+                    "value": false,
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Status indicator"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r456",
+                "cells": [
+                  {
+                    "id": "r456_col_mluyqwopa7db42_mluyqwoq93ed6a",
+                    "valueType": "text",
+                    "value": "Corporate Real Estate",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "r456_col_mluyqwop469b8e_mluyqwoq9a64d4",
+                    "valueType": "icon",
+                    "value": "approved",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  },
+                  {
+                    "id": "r456_col_mluyqwopada95d_mluyqwoq6fb032",
+                    "valueType": "boolean",
+                    "value": true,
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Status indicator"
+                    }
+                  }
+                ]
+              }
+            ],
+            "footnotes": {
+              "*": "Climate roadmap under development; formal target submission to SBTi expected by Q2 FY2025."
+            },
+            "description": "This table tracks the implementation status of key climate initiatives across business units, indicating current progress and whether targets have been formally adopted."
+          },
+          "width": "half"
+        },
+        {
+          "table_source": "table_5_mluz359k.json",
+          "table_data": {
+            "title": "",
+            "columns": [
+              {
+                "id": "col_mluz359jaa2bf9",
+                "label": "Region"
+              },
+              {
+                "id": "col_mluz359jbc5b39",
+                "label": "Renewable Energy Trend"
+              },
+              {
+                "id": "col_mluz359j182bc8",
+                "label": "Emissions Intensity Reduction (%)"
+              }
+            ],
+            "rows": [
+              {
+                "id": "r_mluz359j3ce2ff",
+                "cells": [
+                  {
+                    "id": "c_mluz359j8881c2",
+                    "valueType": "text",
+                    "value": "Europe",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Element identifier"
+                    }
+                  },
+                  {
+                    "id": "c_mluz359j5a240b",
+                    "valueType": "icon",
+                    "value": "decline",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  },
+                  {
+                    "id": "c_mluz359je981be",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 18.4,
+                      "format": "en-US",
+                      "unit": "%"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Cost data"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz359j34af3b",
+                "cells": [
+                  {
+                    "id": "c_mluz359j31536a",
+                    "valueType": "text",
+                    "value": "North America",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Element identifier"
+                    }
+                  },
+                  {
+                    "id": "c_mluz359j111394",
+                    "valueType": "icon",
+                    "value": "growth",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    },
+                    "note": "‡"
+                  },
+                  {
+                    "id": "c_mluz359j506228",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 12.7,
+                      "format": "en-US",
+                      "unit": "%"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Cost data"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz359jbe8d4a",
+                "cells": [
+                  {
+                    "id": "c_mluz359jb49d13",
+                    "valueType": "text",
+                    "value": "Asia-Pacific",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Element identifier"
+                    },
+                    "note": "‡"
+                  },
+                  {
+                    "id": "c_mluz359j6d104f",
+                    "valueType": "icon",
+                    "value": "flat",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  },
+                  {
+                    "id": "c_mluz359j271d55",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 4.1,
+                      "format": "en-US",
+                      "unit": "%"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Cost data"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "s213",
+                "cells": [
+                  {
+                    "id": "s213_col_mluz359jaa2bf9_mluz359kc80740",
+                    "valueType": "text",
+                    "value": "Latin America",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "s213_col_mluz359jbc5b39_mluz359k331abd",
+                    "valueType": "icon",
+                    "value": "growth",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  },
+                  {
+                    "id": "s213_col_mluz359j182bc8_mluz359kbc6ee2",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 9.3,
+                      "format": "en-US",
+                      "unit": "%"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Financial data point"
+                    }
+                  }
+                ]
+              }
+            ],
+            "footnotes": {
+              "‡": "Asia-Pacific renewable energy share constrained by grid limitations in key markets; targeted infrastructure investments planned for FY2025–2026."
+            },
+            "description": "This table presents renewable energy share and carbon emissions intensity metrics for each operating region, providing a comparative view of environmental performance."
+          },
+          "width": "half"
+        }
+      ]
+    }
+  ]
+}

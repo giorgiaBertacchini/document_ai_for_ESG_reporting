@@ -1,0 +1,711 @@
+{
+  "doc_id": "ESG-ENV-2024-026",
+  "file_name": "environmental_kpi_dashboard_2024.json",
+  "doc_category": "Sustainability_Report",
+  "language": "en",
+  "structure_type": 4,
+  "structure_name": "Title-Text-Table-TablePair",
+  "content": [
+    {
+      "id": "title_0",
+      "type": "title",
+      "text": "Environmental Performance KPI Dashboard – FY2024"
+    },
+    {
+      "id": "narrative_1",
+      "type": "narrative",
+      "text": "This Environmental Performance Dashboard presents Veridian Industries' key environmental indicators for fiscal year 2024, providing a comprehensive view of progress against reduction targets and long-term sustainability commitments. The company's environmental strategy is anchored by four priority impact areas: energy consumption, greenhouse gas emissions, water usage, and solid waste diversion. Aggregate energy consumption across all owned and leased facilities declined by 7.2% compared to the prior year, driven by operational efficiency upgrades and the installation of LED lighting systems across 18 manufacturing sites. Total Scope 1 and 2 GHG emissions fell by 11.6% year-over-year, with the company now tracking 38% below its 2019 baseline – ahead of its Science-Based Target trajectory. Water withdrawals were reduced by 5.8%, primarily through closed-loop cooling system investments at the company's three largest production facilities. Waste diversion rates improved to 84%, with zero-waste-to-landfill certification achieved at 11 sites globally. All environmental metrics are independently verified in accordance with the GRI Standards (GRI 302, 303, 305, 306) and reported under the CDP Climate and Water disclosure programs. The company remains on track to achieve its 2030 net-zero operational emissions target and has committed to establishing a nature-positive strategy by 2025."
+    },
+    {
+      "id": "table_2",
+      "type": "table",
+      "table_source": "table_5_mluyqwov.json",
+      "table_data": {
+        "title": "",
+        "columns": [
+          {
+            "id": "col_mluyqwoue5258b",
+            "label": "Environmental Indicator"
+          },
+          {
+            "id": "col_mluyqwou8087c3",
+            "label": "YoY Trend"
+          },
+          {
+            "id": "col_mluyqwouee42d1",
+            "label": "Performance Note"
+          },
+          {
+            "id": "col_mluyqwou794444",
+            "label": "Target Achieved"
+          },
+          {
+            "id": "col_n58",
+            "label": "FY2024 Absolute Value"
+          },
+          {
+            "id": "col_n82",
+            "label": "FY2023 Absolute Value"
+          },
+          {
+            "id": "col_n35",
+            "label": "Intensity (per $M Revenue)"
+          }
+        ],
+        "rows": [
+          {
+            "id": "r_mluyqwou22b975",
+            "cells": [
+              {
+                "id": "c_mluyqwou3dc814",
+                "valueType": "text",
+                "value": "Total Energy Consumption (MWh)",
+                "type": "label",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Element identifier"
+                }
+              },
+              {
+                "id": "c_mluyqwou998c0b",
+                "valueType": "icon",
+                "value": "decline",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Visual indicator"
+                }
+              },
+              {
+                "id": "c_mluyqwoufd5890",
+                "valueType": "text",
+                "value": "7.2% reduction YoY; LED upgrades deployed across 18 sites",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Text field"
+                }
+              },
+              {
+                "id": "c_mluyqwouf7c0f9",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Presence status"
+                }
+              },
+              {
+                "id": "r_mluyqwou22b975_col_n58_mluyqwov15ce41",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 1842600
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Financial data point"
+                }
+              },
+              {
+                "id": "r_mluyqwou22b975_col_n82_mluyqwov0d0cdb",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 1985400
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              },
+              {
+                "id": "r_mluyqwou22b975_col_n35_mluyqwov55878e",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 374
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Financial data point"
+                },
+                "note": "§"
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqwou8d7947",
+            "cells": [
+              {
+                "id": "c_mluyqwoufca085",
+                "valueType": "text",
+                "value": "Total GHG Emissions – Scope 1 & 2 (tCO₂e)",
+                "type": "label",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Element identifier"
+                }
+              },
+              {
+                "id": "c_mluyqwou958333",
+                "valueType": "icon",
+                "value": "decline",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Visual indicator"
+                }
+              },
+              {
+                "id": "c_mluyqwouc81d77",
+                "valueType": "text",
+                "value": "11.6% reduction YoY; 38% below 2019 baseline; ahead of SBTi trajectory",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Text field"
+                },
+                "note": "§"
+              },
+              {
+                "id": "c_mluyqwouf862e5",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Presence status"
+                }
+              },
+              {
+                "id": "r_mluyqwou8d7947_col_n58_mluyqwov46d1d2",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 312400
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              },
+              {
+                "id": "r_mluyqwou8d7947_col_n82_mluyqwov76ce59",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 353200
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              },
+              {
+                "id": "r_mluyqwou8d7947_col_n35_mluyqwovbe4a91",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 63
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Financial data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqwou6ce9ee",
+            "cells": [
+              {
+                "id": "c_mluyqwoue66a3c",
+                "valueType": "text",
+                "value": "Total Water Withdrawal (Megalitres)",
+                "type": "label",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Element identifier"
+                }
+              },
+              {
+                "id": "c_mluyqwoubd19c0",
+                "valueType": "icon",
+                "value": "decline",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Visual indicator"
+                }
+              },
+              {
+                "id": "c_mluyqwou59ba84",
+                "valueType": "text",
+                "value": "5.8% reduction YoY; closed-loop cooling installed at top 3 facilities",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Text field"
+                }
+              },
+              {
+                "id": "c_mluyqwou31056f",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Presence status"
+                }
+              },
+              {
+                "id": "r_mluyqwou6ce9ee_col_n58_mluyqwov876a5e",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 4870
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Financial data point"
+                }
+              },
+              {
+                "id": "r_mluyqwou6ce9ee_col_n82_mluyqwovc6729e",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 5168
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Financial data point"
+                }
+              },
+              {
+                "id": "r_mluyqwou6ce9ee_col_n35_mluyqwova6e0fe",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 1
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Financial data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "s923",
+            "cells": [
+              {
+                "id": "s923_col_mluyqwoue5258b_mluyqwovbf7133",
+                "valueType": "text",
+                "value": "Solid Waste Diversion Rate (%)",
+                "type": "label",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "s923_col_mluyqwou8087c3_mluyqwovd018fa",
+                "valueType": "icon",
+                "value": "growth",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Visual indicator"
+                }
+              },
+              {
+                "id": "s923_col_mluyqwouee42d1_mluyqwov0b169f",
+                "valueType": "text",
+                "value": "84% diversion rate achieved; zero-waste-to-landfill at 11 sites",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Text field"
+                }
+              },
+              {
+                "id": "s923_col_mluyqwou794444_mluyqwov5a7b63",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Status indicator"
+                }
+              },
+              {
+                "id": "s923_col_n58_mluyqwov74361f",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 84
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              },
+              {
+                "id": "s923_col_n82_mluyqwov93b898",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 79
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              },
+              {
+                "id": "s923_col_n35_mluyqwov9aa538",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 84
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              }
+            ]
+          }
+        ],
+        "footnotes": {
+          "§": "Intensity values normalized per USD million of total revenue; methodology consistent with prior year reporting for comparability."
+        },
+        "description": "Comprehensive summary of key environmental performance indicators including trend direction, performance notes, target achievement status, and absolute and normalized metric values across impact categories."
+      },
+      "width": "full"
+    },
+    {
+      "id": "table_pair_3",
+      "type": "table_pair",
+      "tables": [
+        {
+          "table_source": "table_5_mluz359k.json",
+          "table_data": {
+            "title": "",
+            "columns": [
+              {
+                "id": "col_mluz359jaa2bf9",
+                "label": "Energy Initiative"
+              },
+              {
+                "id": "col_mluz359jbc5b39",
+                "label": "Status"
+              },
+              {
+                "id": "col_mluz359j182bc8",
+                "label": "Achievement Rate (%)"
+              }
+            ],
+            "rows": [
+              {
+                "id": "r_mluz359j3ce2ff",
+                "cells": [
+                  {
+                    "id": "c_mluz359j8881c2",
+                    "valueType": "text",
+                    "value": "Renewable Electricity Share",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Element identifier"
+                    }
+                  },
+                  {
+                    "id": "c_mluz359j5a240b",
+                    "valueType": "icon",
+                    "value": "growth",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  },
+                  {
+                    "id": "c_mluz359je981be",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 47.3,
+                      "format": "it-IT",
+                      "unit": "%"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Cost data"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz359j34af3b",
+                "cells": [
+                  {
+                    "id": "c_mluz359j31536a",
+                    "valueType": "text",
+                    "value": "Energy Intensity Reduction vs. 2019 Baseline",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Element identifier"
+                    }
+                  },
+                  {
+                    "id": "c_mluz359j111394",
+                    "valueType": "icon",
+                    "value": "flat",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    },
+                    "note": "‡"
+                  },
+                  {
+                    "id": "c_mluz359j506228",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 31.8,
+                      "format": "it-IT",
+                      "unit": "%"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Cost data"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz359jbe8d4a",
+                "cells": [
+                  {
+                    "id": "c_mluz359jb49d13",
+                    "valueType": "text",
+                    "value": "On-site Solar PV Capacity Utilisation",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Element identifier"
+                    },
+                    "note": "‡"
+                  },
+                  {
+                    "id": "c_mluz359j6d104f",
+                    "valueType": "icon",
+                    "value": "flat",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  },
+                  {
+                    "id": "c_mluz359j271d55",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 68.5,
+                      "format": "it-IT",
+                      "unit": "%"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Cost data"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "s213",
+                "cells": [
+                  {
+                    "id": "s213_col_mluz359jaa2bf9_mluz359kc80740",
+                    "valueType": "text",
+                    "value": "Green Building Certification Coverage",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "s213_col_mluz359jbc5b39_mluz359k331abd",
+                    "valueType": "icon",
+                    "value": "growth",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  },
+                  {
+                    "id": "s213_col_mluz359j182bc8_mluz359kbc6ee2",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 54.2,
+                      "format": "it-IT",
+                      "unit": "%"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Financial data point"
+                    }
+                  }
+                ]
+              }
+            ],
+            "footnotes": {
+              "‡": "Target set in accordance with the Science Based Targets initiative (SBTi) 1.5°C pathway and validated in FY2022."
+            },
+            "description": "Assessment of renewable energy adoption and energy efficiency initiative performance against annual targets, with trend indicators and percentage achievements."
+          },
+          "width": "half"
+        },
+        {
+          "table_source": "table_5_mluz358r.json",
+          "table_data": {
+            "title": "",
+            "columns": [
+              {
+                "id": "col_mluz358q05f4ec",
+                "label": "Certification / Standard"
+              },
+              {
+                "id": "col_mluz358q6e0954",
+                "label": "Status"
+              },
+              {
+                "id": "col_mluz358q4f0bff",
+                "label": "Currently Active"
+              }
+            ],
+            "rows": [
+              {
+                "id": "r_mluz358rd3560a",
+                "cells": [
+                  {
+                    "id": "c_mluz358rc14a6c",
+                    "valueType": "text",
+                    "value": "ISO 14001 Environmental Management System",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Element identifier"
+                    }
+                  },
+                  {
+                    "id": "c_mluz358re915af",
+                    "valueType": "icon",
+                    "value": "approved",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  },
+                  {
+                    "id": "c_mluz358ra6dc13",
+                    "valueType": "boolean",
+                    "value": true,
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Presence status"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz358r9f81b5",
+                "cells": [
+                  {
+                    "id": "c_mluz358r7378a8",
+                    "valueType": "text",
+                    "value": "CDP Climate Disclosure Program",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Element identifier"
+                    }
+                  },
+                  {
+                    "id": "c_mluz358r70989b",
+                    "valueType": "icon",
+                    "value": "approved",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    },
+                    "note": "†"
+                  },
+                  {
+                    "id": "c_mluz358rc7bad0",
+                    "valueType": "boolean",
+                    "value": true,
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Presence status"
+                    },
+                    "note": "†"
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz358r446bce",
+                "cells": [
+                  {
+                    "id": "c_mluz358rc6800c",
+                    "valueType": "text",
+                    "value": "GRI Standards – Environmental Modules",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Element identifier"
+                    }
+                  },
+                  {
+                    "id": "c_mluz358r4ef10d",
+                    "valueType": "icon",
+                    "value": "rejected",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  },
+                  {
+                    "id": "c_mluz358r7545d8",
+                    "valueType": "boolean",
+                    "value": true,
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Presence status"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r545",
+                "cells": [
+                  {
+                    "id": "r545_col_mluz358q05f4ec_mluz358rb6f86b",
+                    "valueType": "text",
+                    "value": "EU Taxonomy Environmental Alignment Assessment",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "r545_col_mluz358q6e0954_mluz358r05b4d9",
+                    "valueType": "icon",
+                    "value": "review",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  },
+                  {
+                    "id": "r545_col_mluz358q4f0bff_mluz358raa035c",
+                    "valueType": "boolean",
+                    "value": false,
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Status indicator"
+                    }
+                  }
+                ]
+              }
+            ],
+            "footnotes": {
+              "†": "CDP Climate score of B awarded in FY2024 assessment cycle; targeting A-List status by FY2026."
+            },
+            "description": "Status of environmental certifications, regulatory compliance programs, and sustainability standard adherence across the operational portfolio."
+          },
+          "width": "half"
+        }
+      ]
+    }
+  ]
+}

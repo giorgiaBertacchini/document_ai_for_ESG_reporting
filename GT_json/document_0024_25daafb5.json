@@ -1,0 +1,343 @@
+{
+  "doc_id": "ESG-2024-024",
+  "file_name": "green_finance_capital_allocation_2024.pdf",
+  "doc_category": "Financial_Report",
+  "language": "en",
+  "structure_type": 3,
+  "structure_name": "Title-Subtitle-TextTable-Table",
+  "content": [
+    {
+      "id": "title_0",
+      "type": "title",
+      "text": "Green Finance & Sustainable Capital Allocation Report 2024"
+    },
+    {
+      "id": "subtitle_1",
+      "type": "subtitle",
+      "text": "Taxonomy-Aligned Investment Commitments and Financing Breakdown"
+    },
+    {
+      "id": "text_table_sidebyside_2",
+      "type": "text_table_sidebyside",
+      "narrative": "Our green finance strategy in 2024 reflects a significant acceleration in capital deployment toward taxonomy-aligned activities, underpinned by the issuance of our second Green Bond in Q2 2024, raising $750 million at a 4.2% coupon. Proceeds are earmarked exclusively for renewable energy infrastructure, energy efficiency retrofits, and low-carbon transportation projects, all verified against the EU Taxonomy Regulation criteria by an independent second-party opinion provider. This year we also expanded our Sustainability-Linked Loan (SLL) facility to $1.2 billion, with margin ratchets tied to three key performance indicators: Scope 1 and 2 emissions intensity reduction, water use efficiency, and gender pay gap closure. The allocation table alongside summarizes our green finance capital commitments by project type, alongside the use-of-proceeds breakdown from our two outstanding Green Bond issuances. We remain committed to full transparency on deployment timelines and impact metrics, which are reported quarterly to bondholders and on our dedicated green finance investor portal.",
+      "table_source": "table_4_mluz59nm.json",
+      "table_data": {
+        "title": "",
+        "columns": [
+          {
+            "id": "col_mluz59nm1aa585",
+            "label": "Project Category"
+          },
+          {
+            "id": "col_mluz59nmf0db23",
+            "label": "Capital Committed (USD)"
+          }
+        ],
+        "rows": [
+          {
+            "id": "r_mluz59nm77c545",
+            "cells": [
+              {
+                "id": "c_mluz59nmb24a2a",
+                "valueType": "text",
+                "value": "Renewable Energy Infrastructure",
+                "type": "label",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Row label"
+                },
+                "note": "‡"
+              },
+              {
+                "id": "c_mluz59nmc1b92d",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 320000000.0,
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluz59nmbe167b",
+            "cells": [
+              {
+                "id": "c_mluz59nm77cfb6",
+                "valueType": "text",
+                "value": "Energy Efficiency Retrofits",
+                "type": "label",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluz59nm4a0430",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 185000000.0,
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluz59nm378684",
+            "type": "calculated",
+            "cells": [
+              {
+                "id": "c_mluz59nm4b31e1",
+                "valueType": "text",
+                "value": "Green Bond Proceeds Subtotal",
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Total label"
+                }
+              },
+              {
+                "id": "c_mluz59nmd0a876",
+                "valueType": "formula",
+                "formula": "= {c_mluz59nmc1b92d} + {c_mluz59nm4a0430}",
+                "value": {
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Calculated subtotal"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluz59nm2a9e5c",
+            "cells": [
+              {
+                "id": "c_mluz59nmcfa558",
+                "valueType": "text",
+                "value": "Low-Carbon Transportation",
+                "type": "label",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluz59nm635cb5",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 140000000.0,
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluz59nmb96add",
+            "cells": [
+              {
+                "id": "c_mluz59nm01a03b",
+                "valueType": "text",
+                "value": "Sustainable Water Management",
+                "type": "label",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluz59nmb2299c",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 95000000.0,
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluz59nm1e5b87",
+            "cells": [
+              {
+                "id": "c_mluz59nm28bd31",
+                "valueType": "text",
+                "value": "Biodiversity & Land Use Restoration",
+                "type": "label",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Total label"
+                }
+              },
+              {
+                "id": "c_mluz59nm7039c3",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 58000000.0,
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluz59nm3365f1",
+            "type": "calculated",
+            "cells": [
+              {
+                "id": "c_mluz59nm34d364",
+                "valueType": "text",
+                "value": "SLL Facility Subtotal",
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Total label"
+                }
+              },
+              {
+                "id": "c_mluz59nm5f1289",
+                "valueType": "formula",
+                "formula": "= {c_mluz59nm635cb5} + {c_mluz59nmb2299c} + {c_mluz59nm7039c3}",
+                "value": {
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Calculated subtotal"
+                }
+              }
+            ]
+          }
+        ],
+        "footnotes": {
+          "‡": "Renewable Energy Infrastructure includes solar, onshore wind, and offshore wind projects located in the EU and North America, all verified as taxonomy-aligned under EU Delegated Regulation 2021/2139."
+        },
+        "description": "This table details green finance capital commitments broken down by eligible project category, including both equity and debt financing sources with formula-driven totals."
+      },
+      "table_width": "half"
+    },
+    {
+      "id": "table_3",
+      "type": "table",
+      "table_source": "table_3_mluyqq1x.json",
+      "table_data": {
+        "title": "",
+        "columns": [
+          {
+            "id": "col_mluyqq1x8a1f49",
+            "label": "Bond Issuance"
+          },
+          {
+            "id": "col_mluyqq1x753ee0",
+            "label": "Eligible Project Type"
+          },
+          {
+            "id": "col_mluyqq1x06ff05",
+            "label": "Allocation Status"
+          },
+          {
+            "id": "col_mluyqq1xf557e5",
+            "label": "Amount Allocated"
+          }
+        ],
+        "rows": [
+          {
+            "id": "r_3y",
+            "cells": [
+              {
+                "id": "c_mluyqq1x85f059",
+                "valueType": "text",
+                "value": "Green Bond Series I (2022)",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Descriptive field"
+                },
+                "rowspan": 2
+              },
+              {
+                "id": "rsk_3w",
+                "valueType": "text",
+                "value": "Renewable Energy & Energy Efficiency",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Descriptive field"
+                },
+                "rowspan": 2
+              },
+              {
+                "id": "c_mluyqq1x8f3428",
+                "valueType": "text",
+                "value": "Fully Allocated",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Descriptive field"
+                },
+                "rowspan": 2,
+                "note": "*"
+              },
+              {
+                "id": "c_mluyqq1x0a642e",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 480000000
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Risk element value"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_3z",
+            "cells": [
+              {
+                "id": "el_3x",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 270000000
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Risk element value"
+                }
+              }
+            ]
+          }
+        ],
+        "footnotes": {
+          "*": "Fully Allocated status confirmed by independent verifier Ernst & Young LLP as of 31 December 2023; impact report available on the investor relations portal."
+        },
+        "description": "This table tracks the allocation status and impact metrics for the two outstanding Green Bond issuances, broken down by eligible project type and reporting period."
+      },
+      "width": "full"
+    }
+  ]
+}

@@ -1,0 +1,447 @@
+{
+  "doc_id": "ESG-2024-004",
+  "file_name": "ghg_emissions_inventory_2024.pdf",
+  "doc_category": "Environmental_Report",
+  "language": "en",
+  "structure_type": 1,
+  "structure_name": "Title-Subtitle-Text-Table-Text",
+  "content": [
+    {
+      "id": "title_0",
+      "type": "title",
+      "text": "Greenhouse Gas Emissions Inventory Report 2024"
+    },
+    {
+      "id": "subtitle_1",
+      "type": "subtitle",
+      "text": "Scope 1, Scope 2, and Scope 3 Emissions Disclosure — GHG Protocol Aligned"
+    },
+    {
+      "id": "narrative_2",
+      "type": "narrative",
+      "text": "This report discloses the company's greenhouse gas (GHG) emissions inventory for fiscal year 2024 in accordance with the World Resources Institute GHG Protocol Corporate Accounting and Reporting Standard. Total gross emissions across all three scopes amounted to 3.82 million metric tons of CO₂-equivalent (mtCO₂e), representing a 7.4% absolute reduction from the FY2022 base year. Scope 1 direct emissions, primarily from stationary combustion and company-owned vehicle fleets, declined by 11% due to fuel switching and fleet electrification initiatives. Scope 2 market-based emissions decreased by 22% following the procurement of renewable energy certificates (RECs) covering 68% of global electricity consumption. Scope 3 emissions, which constitute approximately 74% of the total inventory, remain the most significant challenge; however, category 11 (use of sold products) and category 1 (purchased goods and services) declined modestly as a result of supply chain engagement programs. The inventory has been independently verified to a limited assurance level by an accredited third-party verifier. We remain on track against our SBTi-validated near-term target of a 42% absolute reduction in Scope 1 and 2 emissions by 2030 against the 2020 base year."
+    },
+    {
+      "id": "table_3",
+      "type": "table",
+      "table_source": "table_2_mluyqmna.json",
+      "table_data": {
+        "title": "",
+        "columns": [
+          {
+            "id": "col_mluyqmn83473bc",
+            "label": null
+          },
+          {
+            "id": "col_mluyqmn8b4df3e",
+            "label": null
+          },
+          {
+            "id": "col_mluyqmn8b13aa0",
+            "label": null
+          },
+          {
+            "id": "col_mluyqmn8c8fe5d",
+            "label": null
+          }
+        ],
+        "headerRows": [
+          {
+            "cells": [
+              {
+                "id": "h_mluyqmn8afb4e3",
+                "label": "FY 2024 GHG Emissions Inventory (metric tons CO₂e)",
+                "colspan": 4
+              }
+            ]
+          }
+        ],
+        "rows": [
+          {
+            "id": "row_mluyqmna740e30",
+            "cells": [
+              {
+                "id": "c_mluyqmn8b3523a",
+                "valueType": "formula",
+                "formula": "= {c_mluyqmn86da36d} + {c_mluyqmn9662c67} + {c_mluyqmn91e76f2}",
+                "value": {
+                  "format": "it-IT",
+                  "unit": null
+                },
+                "type": "total",
+                "rowspan": 17,
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              },
+              {
+                "id": "c_mluyqmn8d28006",
+                "valueType": "text",
+                "value": "Total GHG Emissions (All Scopes)",
+                "type": "header",
+                "colspan": 3,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Section header"
+                }
+              }
+            ]
+          },
+          {
+            "id": "row_mluyqmna744a24",
+            "cells": [
+              {
+                "id": "c_mluyqmn86da36d",
+                "valueType": "formula",
+                "formula": "= {c_mluyqmn83dd165} + {c_mluyqmn98615f8}",
+                "value": {
+                  "format": "it-IT",
+                  "unit": null
+                },
+                "type": "total",
+                "rowspan": 12,
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                },
+                "note": "*"
+              },
+              {
+                "id": "c_mluyqmn8acdb1b",
+                "valueType": "text",
+                "value": "Scope 1 — Direct Emissions",
+                "type": "header",
+                "colspan": 2,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Category header"
+                }
+              }
+            ]
+          },
+          {
+            "id": "row_mluyqmna2aefec",
+            "cells": [
+              {
+                "id": "c_mluyqmn83dd165",
+                "valueType": "formula",
+                "formula": "= {c_mluyqmn979e59d} + {val_mluyqmn9de52ba} + {c_mluyqmn9fd3169}",
+                "value": {
+                  "format": "it-IT",
+                  "unit": null
+                },
+                "type": "total",
+                "rowspan": 6,
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              },
+              {
+                "id": "c_mluyqmn9982ff3",
+                "valueType": "text",
+                "value": "Stationary Combustion",
+                "type": "label",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Field label"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqmn93d8e2f",
+            "cells": [
+              {
+                "id": "c_mluyqmn979e59d",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 148500,
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Measured value"
+                }
+              }
+            ]
+          },
+          {
+            "id": "row_mluyqmn94a233e",
+            "cells": [
+              {
+                "id": "lbl_mluyqmn98d8a53",
+                "valueType": "text",
+                "value": "Mobile Combustion (Owned Fleet)",
+                "type": "label",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Descriptive field"
+                }
+              }
+            ]
+          },
+          {
+            "id": "row_mluyqmn908af3b",
+            "cells": [
+              {
+                "id": "val_mluyqmn9de52ba",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 62300,
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Measured value"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqmn9e640c9",
+            "cells": [
+              {
+                "id": "c_mluyqmn919684d",
+                "valueType": "text",
+                "value": "Fugitive Emissions (Refrigerants)",
+                "type": "label",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Field label"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqmn95c820b",
+            "cells": [
+              {
+                "id": "c_mluyqmn9fd3169",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 19800,
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Measured value"
+                }
+              }
+            ]
+          },
+          {
+            "id": "row_mluyqmna932ab5",
+            "cells": [
+              {
+                "id": "c_mluyqmn9966387",
+                "valueType": "text",
+                "value": "Scope 2 — Indirect Energy Emissions",
+                "type": "header",
+                "colspan": 2,
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Category header"
+                }
+              }
+            ]
+          },
+          {
+            "id": "row_mluyqmna1a52bb",
+            "cells": [
+              {
+                "id": "c_mluyqmn98615f8",
+                "valueType": "formula",
+                "formula": "= {c_mluyqmn9cee11c} + {c_mluyqmn94e5750}",
+                "value": {
+                  "format": "it-IT",
+                  "unit": null
+                },
+                "type": "total",
+                "rowspan": 4,
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              },
+              {
+                "id": "c_mluyqmn9232702",
+                "valueType": "text",
+                "value": "Purchased Electricity (Market-Based)",
+                "type": "label",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Field label"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqmn9b63c50",
+            "cells": [
+              {
+                "id": "c_mluyqmn9cee11c",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 210600,
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Measured value"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqmn9a2c183",
+            "cells": [
+              {
+                "id": "c_mluyqmn9590da0",
+                "valueType": "text",
+                "value": "Purchased Steam & Heat",
+                "type": "label",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Field label"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqmn940541b",
+            "cells": [
+              {
+                "id": "c_mluyqmn94e5750",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 38400,
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Measured value"
+                }
+              }
+            ]
+          },
+          {
+            "id": "row_mluyqmnab91528",
+            "cells": [
+              {
+                "id": "c_mluyqmn95f5a40",
+                "valueType": "text",
+                "value": "Scope 3 — Value Chain Emissions (Selected Categories)",
+                "type": "header",
+                "colspan": 3,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Section header"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqmn9b4ca75",
+            "cells": [
+              {
+                "id": "c_mluyqmn9662c67",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 2840000,
+                  "format": "it-IT"
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Social dimension score"
+                }
+              },
+              {
+                "id": "c_mluyqmn901b315",
+                "valueType": "text",
+                "value": "Purchased Goods & Services / Use of Sold Products / Business Travel",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Empty"
+                }
+              },
+              {
+                "id": "c_mluyqmn96b5d36",
+                "valueType": "text",
+                "value": "Third-party verified; partial categories reported",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Empty"
+                }
+              }
+            ]
+          },
+          {
+            "id": "row_mluyqmna1eec11",
+            "cells": [
+              {
+                "id": "c_mluyqmn9741e29",
+                "valueType": "text",
+                "value": "Biogenic Emissions (Informational — Not Included in Totals)",
+                "type": "header",
+                "colspan": 3,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Section header"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqmn920a3c3",
+            "cells": [
+              {
+                "id": "c_mluyqmn91e76f2",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 4200,
+                  "format": "it-IT"
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Governance dimension score"
+                }
+              },
+              {
+                "id": "c_mluyqmn981d7db",
+                "valueType": "text",
+                "value": "Biomass combustion at owned facilities",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Empty"
+                }
+              },
+              {
+                "id": "c_mluyqmn9d2b71c",
+                "valueType": "text",
+                "value": "Disclosed separately per GHG Protocol guidance",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Empty"
+                }
+              }
+            ]
+          }
+        ],
+        "footnotes": {
+          "*": "Scope 1 emissions are subject to independent limited assurance; verification statement available in the ESG Data Appendix."
+        },
+        "description": "This table presents the full GHG emissions inventory structured hierarchically by scope, sub-scope, and individual emission source category, with calculated totals at each level."
+      },
+      "width": "full"
+    },
+    {
+      "id": "narrative_4",
+      "type": "narrative",
+      "text": "Analysis of the FY2024 GHG inventory reveals that Scope 3 emissions continue to represent the dominant share of the company's total carbon footprint, accounting for approximately 74% of gross emissions. This distribution underscores the strategic importance of supplier engagement, product design optimization, and customer use-phase emissions reduction as priority levers for achieving long-term decarbonization goals. During the year, we launched a Supplier Climate Engagement Program targeting our top 100 suppliers by spend, collectively representing approximately 65% of Scope 3 category 1 emissions. Participating suppliers are required to disclose emissions data, set reduction targets, and report progress annually. On the Scope 1 and 2 side, the transition of our North American and European vehicle fleets to electric vehicles is progressing ahead of schedule, with 32% of the fleet electrified as of year-end. The company will continue to refine Scope 3 methodologies in FY2025 to expand category coverage and improve data quality, in anticipation of forthcoming regulatory disclosure requirements."
+    }
+  ]
+}

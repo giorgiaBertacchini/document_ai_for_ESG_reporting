@@ -1,0 +1,364 @@
+{
+  "doc_id": "ESG-2024-014",
+  "file_name": "esg_initiative_tracker_fy2024.pdf",
+  "doc_category": "Sustainability_Report",
+  "language": "en",
+  "structure_type": 1,
+  "structure_name": "Title-Subtitle-Text-Table-Text",
+  "content": [
+    {
+      "id": "title_0",
+      "type": "title",
+      "text": "ESG Strategic Initiative Tracker – FY 2024"
+    },
+    {
+      "id": "subtitle_1",
+      "type": "subtitle",
+      "text": "Budget Allocation, Execution Status & Actual Expenditure"
+    },
+    {
+      "id": "narrative_2",
+      "type": "narrative",
+      "text": "This report provides a consolidated view of GreenCore Industries' active ESG strategic initiatives for the fiscal year 2024, encompassing programme budget allocations, real-time execution status, delivery milestones, and actual expenditure as of Q4 2024. The company operates a portfolio of five flagship ESG programmes spanning environmental transition, social equity, and governance enhancement, collectively representing a total committed investment of USD 87.5 million for the current fiscal cycle. Each initiative is assessed quarterly by the Group ESG Steering Committee, composed of the Chief Sustainability Officer, Chief Financial Officer, and three independent Non-Executive Directors. Delivery status is rated on a traffic-light system: on-track programmes are progressing within ±5% of planned budget and schedule; programmes flagged as requiring review are experiencing minor slippage (5–15%) and are subject to corrective action plans; programmes marked as critical are at risk of failing key milestones and trigger escalation to the Board Sustainability Committee. Actual spend figures are reported on an accruals basis and exclude committed but uninvoiced capital expenditure. The Renewable Energy Transition programme represents the single largest line item, reflecting GreenCore's strategic priority of achieving 100% renewable electricity by 2027. The Diversity & Inclusion Training programme has been expanded in scope following the Group's commitment to gender parity at senior leadership level by 2026. All budget figures are denominated in USD."
+    },
+    {
+      "id": "table_3",
+      "type": "table",
+      "table_source": "table_5_mluyqwn9.json",
+      "table_data": {
+        "title": "",
+        "columns": [
+          {
+            "id": "col_mluyqwn7f77a9e",
+            "label": "Initiative Name"
+          },
+          {
+            "id": "col_mluyqwn7e9ac19",
+            "label": "Status"
+          },
+          {
+            "id": "col_mluyqwn7862b97",
+            "label": "Budget Allocated (USD)"
+          },
+          {
+            "id": "col_mluyqwn779a0ce",
+            "label": "On Track"
+          },
+          {
+            "id": "col_t7",
+            "label": "Actual Spend (USD)"
+          }
+        ],
+        "rows": [
+          {
+            "id": "r_mluyqwn7b052e6",
+            "cells": [
+              {
+                "id": "c_mluyqwn7d541be",
+                "valueType": "text",
+                "value": "Renewable Energy Transition (Solar & Wind PPAs)",
+                "type": "label",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Element identifier"
+                },
+                "note": "‡"
+              },
+              {
+                "id": "c_mluyqwn7ce9769",
+                "valueType": "icon",
+                "value": "approved",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Visual indicator"
+                }
+              },
+              {
+                "id": "c_mluyqwn788512b",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 32500000.0,
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Cost data"
+                }
+              },
+              {
+                "id": "c_mluyqwn726093a",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Presence status"
+                }
+              },
+              {
+                "id": "r_mluyqwn7b052e6_col_t7_mluyqwn875b85a",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 30875000.0,
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqwn7355c7b",
+            "cells": [
+              {
+                "id": "c_mluyqwn7867ab5",
+                "valueType": "text",
+                "value": "Water Conservation & Recycling Programme",
+                "type": "label",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Element identifier"
+                }
+              },
+              {
+                "id": "c_mluyqwn7a11c6a",
+                "valueType": "icon",
+                "value": "approved",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Visual indicator"
+                }
+              },
+              {
+                "id": "c_mluyqwn716a8a4",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 8750000.0,
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Cost data"
+                }
+              },
+              {
+                "id": "c_mluyqwn7828032",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Presence status"
+                }
+              },
+              {
+                "id": "r_mluyqwn7355c7b_col_t7_mluyqwn8660dfc",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 8120000.0,
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Financial data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqwn789199a",
+            "cells": [
+              {
+                "id": "c_mluyqwn75e8190",
+                "valueType": "text",
+                "value": "Diversity, Equity & Inclusion Training",
+                "type": "label",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Element identifier"
+                },
+                "note": "‡"
+              },
+              {
+                "id": "c_mluyqwn78965ba",
+                "valueType": "icon",
+                "value": "rejected",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Visual indicator"
+                }
+              },
+              {
+                "id": "c_mluyqwn718e3a1",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 4200000.0,
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Cost data"
+                }
+              },
+              {
+                "id": "c_mluyqwn7707ba5",
+                "valueType": "boolean",
+                "value": false,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Presence status"
+                }
+              },
+              {
+                "id": "r_mluyqwn789199a_col_t7_mluyqwn84d3115",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 3650000.0,
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Financial data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r357",
+            "cells": [
+              {
+                "id": "r357_col_mluyqwn7f77a9e_mluyqwn71a32e6",
+                "valueType": "text",
+                "value": "Carbon Offset Procurement & Verified Credits",
+                "type": "label",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "r357_col_mluyqwn7e9ac19_mluyqwn7f983ec",
+                "valueType": "icon",
+                "value": "approved",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Visual indicator"
+                }
+              },
+              {
+                "id": "r357_col_mluyqwn7862b97_mluyqwn7351c7e",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 17600000.0,
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Financial data point"
+                }
+              },
+              {
+                "id": "r357_col_mluyqwn779a0ce_mluyqwn7f7488b",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Status indicator"
+                }
+              },
+              {
+                "id": "r357_col_t7_mluyqwn8e96ddf",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 17250000.0,
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r507",
+            "cells": [
+              {
+                "id": "r507_col_mluyqwn7f77a9e_mluyqwn8b8148a",
+                "valueType": "text",
+                "value": "Supply Chain Sustainability Audit",
+                "type": "label",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "r507_col_mluyqwn7e9ac19_mluyqwn8648fef",
+                "valueType": "icon",
+                "value": "review",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Visual indicator"
+                }
+              },
+              {
+                "id": "r507_col_mluyqwn7862b97_mluyqwn880413c",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 24450000.0,
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              },
+              {
+                "id": "r507_col_mluyqwn779a0ce_mluyqwn8fa3e77",
+                "valueType": "boolean",
+                "value": false,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Status indicator"
+                }
+              },
+              {
+                "id": "r507_col_t7_mluyqwn8b788e6",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 19800000.0,
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              }
+            ]
+          }
+        ],
+        "footnotes": {
+          "‡": "Scope expanded in H2 2024 following Board approval of revised ESG targets. Budget amendments have been reflected in Q3 reforecast and approved by the CFO."
+        },
+        "description": "This table tracks the five primary ESG initiatives of GreenCore Industries, showing each programme's status icon, allocated budget, on-track delivery flag, and actual spend for FY 2024. It enables the ESG Steering Committee to identify variances and prioritise intervention."
+      },
+      "width": "full"
+    },
+    {
+      "id": "narrative_4",
+      "type": "narrative",
+      "text": "Across the five strategic ESG initiatives tracked in FY 2024, GreenCore Industries committed a total budget of USD 87.5 million and achieved an aggregate actual spend of USD 79.7 million, representing a 91% budget utilisation rate. The underspend of USD 7.8 million is primarily attributable to schedule delays in the Supply Chain Sustainability Audit, where expanded vendor scope and additional due diligence requirements in emerging markets pushed completion of 38 supplier assessments into Q1 2025. Corrective action has been taken, including the appointment of a dedicated external audit partner and the acceleration of the digital supplier portal rollout. The Renewable Energy Transition programme remains the flagship initiative, having secured executed PPAs in five new geographies during 2024 and committing to an additional 140 MW of capacity. The Diversity, Equity & Inclusion programme recorded a budget underspend linked to the delayed roll-out of the global e-learning platform; remediation is underway with full deployment targeted for Q2 2025. The Board Sustainability Committee has confirmed that all five initiatives will continue into FY 2025 with revised milestones and expanded KPI frameworks aligned to GreenCore's updated 2030 ESG Strategy."
+    }
+  ]
+}

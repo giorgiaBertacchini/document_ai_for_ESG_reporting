@@ -1,0 +1,1055 @@
+{
+  "doc_id": "ESG-2024-023",
+  "file_name": "sustainable_procurement_scorecard_2024.pdf",
+  "doc_category": "Sustainability_Report",
+  "language": "en",
+  "structure_type": 4,
+  "structure_name": "Title-Text-Table-TablePair",
+  "content": [
+    {
+      "id": "title_0",
+      "type": "title",
+      "text": "Sustainable Procurement Scorecard 2024"
+    },
+    {
+      "id": "narrative_1",
+      "type": "narrative",
+      "text": "Our sustainable procurement programme encompasses the full breadth of our supply chain relationships, covering direct material suppliers, logistics partners, and professional services vendors. In 2024, we conducted ESG risk assessments across 1,247 active supplier relationships, representing approximately 91% of total procurement spend. The scorecard presented in this document tracks three primary dimensions of supplier sustainability performance: environmental compliance, social standards adherence, and governance transparency. Suppliers are evaluated annually through a combination of self-assessment questionnaires, third-party audits, and continuous monitoring using satellite and IoT-based emissions tracking tools. This year, we introduced a mandatory science-based targets (SBT) commitment requirement for all Tier 1 strategic suppliers with annual contract values exceeding $5 million. Suppliers that fail to meet minimum ESG thresholds are placed on an improvement watch list and provided with targeted capacity-building support. Our long-term goal is to achieve a fully verified sustainable supply chain by 2030, with interim milestones reviewed semi-annually by the Chief Procurement Officer and reported to the Sustainability Committee of the Board."
+    },
+    {
+      "id": "table_2",
+      "type": "table",
+      "table_source": "table_1_mluyqgtk.json",
+      "table_data": {
+        "title": "",
+        "columns": [
+          {
+            "id": "col_mluyqgtj82dcc8",
+            "label": "Supplier Name"
+          },
+          {
+            "id": "col_mluyqgtjb7e4db",
+            "label": "ESG Compliant"
+          },
+          {
+            "id": "col_mluyqgtjd8a553",
+            "label": "Annual Spend (USD)"
+          },
+          {
+            "id": "field3_mluyqgtk9ab88a",
+            "label": "Verified Carbon Offset Spend (USD)"
+          }
+        ],
+        "headerRows": [
+          {
+            "cells": [
+              {
+                "id": "h_mluyqgtj74d12c",
+                "label": "Supplier",
+                "rowspan": 2
+              },
+              {
+                "id": "h_mluyqgtja97ca4",
+                "label": "Performance Metrics",
+                "colspan": 3
+              }
+            ]
+          },
+          {
+            "cells": [
+              {
+                "id": "h_mluyqgtj917f58",
+                "label": "ESG Compliant"
+              },
+              {
+                "id": "h_mluyqgtjaa6d7c",
+                "label": "Annual Spend (USD)"
+              },
+              {
+                "id": "h2_f3_mluyqgtkcdd398",
+                "label": "Verified Carbon Offset Spend (USD)"
+              }
+            ]
+          }
+        ],
+        "rows": [
+          {
+            "id": "r_mluyqgtj7678c5",
+            "type": "calculated",
+            "cells": [
+              {
+                "id": "c_mluyqgtj00b7ab",
+                "valueType": "text",
+                "value": "Environmental Suppliers Total",
+                "type": "header",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Dimension group label"
+                }
+              },
+              {
+                "id": "c_mluyqgtje0a29b",
+                "valueType": "formula",
+                "formula": "= IF({c_mluyqgtj0ae9f7}, 1, 0) + IF({c_mluyqgtj245944}, 1, 0) + IF({c_mluyqgtj5fc70d}, 1, 0) + IF({r994_mluyqgtk3459a9_f1_mluyqgtk9af886}, 1, 0)",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Sum of boolean values (true=1, false=0)"
+                }
+              },
+              {
+                "id": "c_mluyqgtjc5a99b",
+                "valueType": "formula",
+                "formula": "= {c_mluyqgtjbca129} + {c_mluyqgtj0b3d0b} + {c_mluyqgtj681175} + {r994_mluyqgtk3459a9_f2_mluyqgtk3c714e}",
+                "value": {
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              },
+              {
+                "id": "agg_f3_mluyqgtk08fd7b",
+                "valueType": "formula",
+                "formula": "= {r_mluyqgtj37b580_f3_mluyqgtkd1c4d8} + {r_mluyqgtj994b6a_f3_mluyqgtka35120} + {r_mluyqgtj11abdb_f3_mluyqgtk19c49d} + {r994_mluyqgtk3459a9_f3_mluyqgtk93e70b}",
+                "value": {
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqgtj37b580",
+            "cells": [
+              {
+                "id": "c_mluyqgtja5afb0",
+                "valueType": "text",
+                "value": "GreenTech Materials S.p.A.",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluyqgtj0ae9f7",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Boolean indicator"
+                }
+              },
+              {
+                "id": "c_mluyqgtjbca129",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 12500000.0,
+                  "unit": "$",
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "r_mluyqgtj37b580_f3_mluyqgtkd1c4d8",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 875000.0,
+                  "unit": "$",
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Source data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqgtj994b6a",
+            "cells": [
+              {
+                "id": "c_mluyqgtjd0fb47",
+                "valueType": "text",
+                "value": "EcoPackaging Europa Srl",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluyqgtj245944",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Boolean indicator"
+                }
+              },
+              {
+                "id": "c_mluyqgtj0b3d0b",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 8750000.0,
+                  "unit": "$",
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "r_mluyqgtj994b6a_f3_mluyqgtka35120",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 640000.0,
+                  "unit": "$",
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Source data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqgtj11abdb",
+            "cells": [
+              {
+                "id": "c_mluyqgtjfec727",
+                "valueType": "text",
+                "value": "Renewex Industrial Components",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluyqgtj5fc70d",
+                "valueType": "boolean",
+                "value": false,
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Boolean indicator"
+                }
+              },
+              {
+                "id": "c_mluyqgtj681175",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 6200000.0,
+                  "unit": "$",
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "r_mluyqgtj11abdb_f3_mluyqgtk19c49d",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 220000.0,
+                  "unit": "$",
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Source data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r994_mluyqgtk3459a9",
+            "cells": [
+              {
+                "id": "r994_mluyqgtk3459a9_lbl_mluyqgtkc567e8",
+                "valueType": "text",
+                "value": "BioLogistics Partners AG",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "r994_mluyqgtk3459a9_f1_mluyqgtk9af886",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Boolean indicator"
+                }
+              },
+              {
+                "id": "r994_mluyqgtk3459a9_f2_mluyqgtk3c714e",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 9900000.0,
+                  "unit": "$",
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "r994_mluyqgtk3459a9_f3_mluyqgtk93e70b",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 710000.0,
+                  "unit": "$",
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Source data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqgtjaaec18",
+            "type": "calculated",
+            "cells": [
+              {
+                "id": "c_mluyqgtjf7daae",
+                "valueType": "text",
+                "value": "Social Suppliers Total",
+                "type": "header",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Dimension group label"
+                }
+              },
+              {
+                "id": "c_mluyqgtj09970c",
+                "valueType": "formula",
+                "formula": "= IF({c_mluyqgtj6b9a4e}, 1, 0) + IF({c_mluyqgtj35c2e3}, 1, 0) + IF({r699_mluyqgtk7e50a6_f1_mluyqgtkc74047}, 1, 0)",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Sum of boolean values (true=1, false=0)"
+                }
+              },
+              {
+                "id": "c_mluyqgtj6c107c",
+                "valueType": "formula",
+                "formula": "= {c_mluyqgtj9cfda6} + {c_mluyqgtj87d938} + {r699_mluyqgtk7e50a6_f2_mluyqgtk617935}",
+                "value": {
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              },
+              {
+                "id": "agg_f3_mluyqgtk580695",
+                "valueType": "formula",
+                "formula": "= {r_mluyqgtjcca453_f3_mluyqgtk6e936c} + {r_mluyqgtjd06fb9_f3_mluyqgtkecb510} + {r699_mluyqgtk7e50a6_f3_mluyqgtke94b34}",
+                "value": {
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqgtjcca453",
+            "cells": [
+              {
+                "id": "c_mluyqgtj8b76e0",
+                "valueType": "text",
+                "value": "FairLabour Textiles Ltd.",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluyqgtj6b9a4e",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Boolean indicator"
+                }
+              },
+              {
+                "id": "c_mluyqgtj9cfda6",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 7400000.0,
+                  "unit": "$",
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "r_mluyqgtjcca453_f3_mluyqgtk6e936c",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 390000.0,
+                  "unit": "$",
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqgtjd06fb9",
+            "cells": [
+              {
+                "id": "c_mluyqgtj70f400",
+                "valueType": "text",
+                "value": "SafeWorkforce Consulting GmbH",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluyqgtj35c2e3",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Boolean indicator"
+                }
+              },
+              {
+                "id": "c_mluyqgtj87d938",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 3100000.0,
+                  "unit": "$",
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "r_mluyqgtjd06fb9_f3_mluyqgtkecb510",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 145000.0,
+                  "unit": "$",
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Source data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r699_mluyqgtk7e50a6",
+            "cells": [
+              {
+                "id": "r699_mluyqgtk7e50a6_lbl_mluyqgtk3b5d7b",
+                "valueType": "text",
+                "value": "Community Impact Suppliers Co.",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "r699_mluyqgtk7e50a6_f1_mluyqgtkc74047",
+                "valueType": "boolean",
+                "value": false,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Boolean indicator"
+                }
+              },
+              {
+                "id": "r699_mluyqgtk7e50a6_f2_mluyqgtk617935",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 5600000.0,
+                  "unit": "$",
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "r699_mluyqgtk7e50a6_f3_mluyqgtke94b34",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 210000.0,
+                  "unit": "$",
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Source data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqgtj435b78",
+            "type": "calculated",
+            "cells": [
+              {
+                "id": "c_mluyqgtjf0b120",
+                "valueType": "text",
+                "value": "Governance Suppliers Total",
+                "type": "header",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Dimension group label"
+                }
+              },
+              {
+                "id": "c_mluyqgtj17d631",
+                "valueType": "formula",
+                "formula": "= IF({c_mluyqgtj57c4af}, 1, 0) + IF({c_mluyqgtj96c332}, 1, 0)",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Sum of boolean values (true=1, false=0)"
+                }
+              },
+              {
+                "id": "c_mluyqgtja0b2a7",
+                "valueType": "formula",
+                "formula": "= {c_mluyqgtj1b67d4} + {c_mluyqgtj7c6791}",
+                "value": {
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              },
+              {
+                "id": "agg_f3_mluyqgtkf154a6",
+                "valueType": "formula",
+                "formula": "= {r_mluyqgtj163851_f3_mluyqgtk061ed9} + {r_mluyqgtj47cb2c_f3_mluyqgtk1c8b6d}",
+                "value": {
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqgtj163851",
+            "cells": [
+              {
+                "id": "c_mluyqgtjbc808c",
+                "valueType": "text",
+                "value": "TranspareX Audit Services",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluyqgtj57c4af",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Boolean indicator"
+                }
+              },
+              {
+                "id": "c_mluyqgtj1b67d4",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 4800000.0,
+                  "unit": "$",
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "r_mluyqgtj163851_f3_mluyqgtk061ed9",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 280000.0,
+                  "unit": "$",
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqgtj47cb2c",
+            "cells": [
+              {
+                "id": "c_mluyqgtj91628f",
+                "valueType": "text",
+                "value": "IntegrityChain Compliance Ltd.",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluyqgtj96c332",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Boolean indicator"
+                }
+              },
+              {
+                "id": "c_mluyqgtj7c6791",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 3350000.0,
+                  "unit": "$",
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "r_mluyqgtj47cb2c_f3_mluyqgtk1c8b6d",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 190000.0,
+                  "unit": "$",
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Source data point"
+                }
+              }
+            ]
+          }
+        ],
+        "description": "This table summarises the number of compliant suppliers and total associated spend across environmental, social, and governance performance categories. Formula-driven totals aggregate individual supplier assessments by group."
+      },
+      "width": "full"
+    },
+    {
+      "id": "table_pair_3",
+      "type": "table_pair",
+      "tables": [
+        {
+          "table_source": "table_5_mluyqwoh.json",
+          "table_data": {
+            "title": "",
+            "columns": [
+              {
+                "id": "col_mluyqwog1b587f",
+                "label": "Supplier Category"
+              },
+              {
+                "id": "col_mluyqwog019333",
+                "label": "Audit Status"
+              },
+              {
+                "id": "col_mluyqwog347cf4",
+                "label": "Key Finding"
+              }
+            ],
+            "rows": [
+              {
+                "id": "r_mluyqwog087a88",
+                "cells": [
+                  {
+                    "id": "c_mluyqwoga21522",
+                    "valueType": "text",
+                    "value": "Raw Material Suppliers",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Element identifier"
+                    }
+                  },
+                  {
+                    "id": "c_mluyqwog9b7aa2",
+                    "valueType": "icon",
+                    "value": "approved",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  },
+                  {
+                    "id": "c_mluyqwogf66019",
+                    "valueType": "text",
+                    "value": "All Tier 1 suppliers passed environmental audit with minor corrective actions required.",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Text field"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluyqwog66006e",
+                "cells": [
+                  {
+                    "id": "c_mluyqwog61ec13",
+                    "valueType": "text",
+                    "value": "Logistics & Distribution",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Element identifier"
+                    }
+                  },
+                  {
+                    "id": "c_mluyqwog7c0d24",
+                    "valueType": "icon",
+                    "value": "review",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  },
+                  {
+                    "id": "c_mluyqwogcdf873",
+                    "valueType": "text",
+                    "value": "Two partners flagged for non-compliance with emissions reporting standards; remediation in progress.",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Text field"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r234",
+                "cells": [
+                  {
+                    "id": "r234_col_mluyqwog1b587f_mluyqwogfbfdbe",
+                    "valueType": "text",
+                    "value": "Professional Services",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "r234_col_mluyqwog019333_mluyqwog4711b5",
+                    "valueType": "icon",
+                    "value": "approved",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Visual indicator"
+                    }
+                  },
+                  {
+                    "id": "r234_col_mluyqwog347cf4_mluyqwog864b93",
+                    "valueType": "text",
+                    "value": "Full compliance confirmed; diversity and inclusion targets met across all audited vendors.",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Text field"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "t189",
+                "type": "calculated",
+                "cells": [
+                  {
+                    "id": "t189_col_mluyqwog1b587f_mluyqwog89e8bb",
+                    "valueType": "text",
+                    "value": "Overall Audit Summary",
+                    "type": "total",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Total label"
+                    }
+                  },
+                  {
+                    "id": "t189_col_mluyqwog019333_mluyqwog842a9c",
+                    "valueType": "icon",
+                    "value": "review",
+                    "type": "total",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Visual indicator"
+                    },
+                    "note": "†"
+                  },
+                  {
+                    "id": "t189_col_mluyqwog347cf4_mluyqwog8bb7e7",
+                    "valueType": "text",
+                    "value": "83% of audited suppliers fully compliant; 17% under active remediation watch.",
+                    "type": "total",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Converted total label"
+                    }
+                  }
+                ]
+              }
+            ],
+            "footnotes": {
+              "†": "Overall audit status reflects a composite score; final ratings are subject to verification by the independent third-party auditor before annual report publication."
+            },
+            "description": "This table presents the audit completion status and findings summary for key supplier categories reviewed during the 2024 procurement cycle."
+          },
+          "width": "half"
+        },
+        {
+          "table_source": "table_5_mluyqwmw.json",
+          "table_data": {
+            "title": "",
+            "columns": [
+              {
+                "id": "col_mluyqwmse88776",
+                "label": "Initiative"
+              },
+              {
+                "id": "col_mluyqwmsdbf277",
+                "label": "Implementation Status"
+              }
+            ],
+            "rows": [
+              {
+                "id": "r_mluyqwmsfd2086",
+                "cells": [
+                  {
+                    "id": "c_mluyqwms7227b7",
+                    "valueType": "text",
+                    "value": "Science-Based Targets Adoption",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Element identifier"
+                    }
+                  },
+                  {
+                    "id": "c_mluyqwmsa2283a",
+                    "valueType": "icon",
+                    "value": "approved",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluyqwms587b99",
+                "cells": [
+                  {
+                    "id": "c_mluyqwms6ab3b3",
+                    "valueType": "text",
+                    "value": "Renewable Energy Transition Support",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Element identifier"
+                    }
+                  },
+                  {
+                    "id": "c_mluyqwmsb3acd7",
+                    "valueType": "icon",
+                    "value": "review",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluyqwmsfc8564",
+                "cells": [
+                  {
+                    "id": "c_mluyqwms6f2104",
+                    "valueType": "text",
+                    "value": "Living Wage Compliance Programme",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Element identifier"
+                    }
+                  },
+                  {
+                    "id": "c_mluyqwms419971",
+                    "valueType": "icon",
+                    "value": "approved",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r579",
+                "cells": [
+                  {
+                    "id": "r579_col_mluyqwmse88776_mluyqwmt3971a3",
+                    "valueType": "text",
+                    "value": "Deforestation-Free Supply Chain Certification",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "r579_col_mluyqwmsdbf277_mluyqwmtc8b227",
+                    "valueType": "icon",
+                    "value": "approved",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Visual indicator"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r214",
+                "cells": [
+                  {
+                    "id": "r214_col_mluyqwmse88776_mluyqwmtee195d",
+                    "valueType": "text",
+                    "value": "Supplier Diversity & Inclusion Benchmarking",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "r214_col_mluyqwmsdbf277_mluyqwmt93f637",
+                    "valueType": "icon",
+                    "value": "rejected",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r939",
+                "cells": [
+                  {
+                    "id": "r939_col_mluyqwmse88776_mluyqwmv7fc74d",
+                    "valueType": "text",
+                    "value": "Circular Economy Packaging Standards",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "r939_col_mluyqwmsdbf277_mluyqwmv6da275",
+                    "valueType": "icon",
+                    "value": "rejected",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Visual indicator"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r792",
+                "cells": [
+                  {
+                    "id": "r792_col_mluyqwmse88776_mluyqwmwe1ea7b",
+                    "valueType": "text",
+                    "value": "Scope 3 Emissions Reporting Integration",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Row label"
+                    },
+                    "note": "‡"
+                  },
+                  {
+                    "id": "r792_col_mluyqwmsdbf277_mluyqwmw9e2c45",
+                    "valueType": "icon",
+                    "value": "review",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  }
+                ]
+              }
+            ],
+            "footnotes": {
+              "‡": "Scope 3 emissions reporting integration requires supplier data system upgrades; pilot phase expected to conclude by Q2 2025 with full rollout by end of fiscal year 2025."
+            },
+            "description": "This table lists key ESG improvement initiatives being actively tracked across the supplier base, with current implementation status indicated by icon."
+          },
+          "width": "half"
+        }
+      ]
+    }
+  ]
+}

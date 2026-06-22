@@ -1,0 +1,410 @@
+{
+  "doc_id": "ESG-2024-022",
+  "file_name": "esg_risk_and_capital_allocation_dashboard_2024.pdf",
+  "doc_category": "ESG_Report",
+  "language": "en",
+  "structure_type": 3,
+  "structure_name": "Title-Subtitle-TextTable-Table",
+  "content": [
+    {
+      "id": "title_0",
+      "type": "title",
+      "text": "2024 ESG Risk Management and Capital Allocation Dashboard"
+    },
+    {
+      "id": "subtitle_1",
+      "type": "subtitle",
+      "text": "Performance Status, Governance Controls, and Sustainability Investments"
+    },
+    {
+      "id": "text_table_sidebyside_2",
+      "type": "text_table_sidebyside",
+      "narrative": "In 2024, the Company strengthened its ESG risk management framework by integrating climate, social, and governance indicators into enterprise risk processes. Environmental priorities focused on reducing greenhouse gas emissions, increasing renewable energy sourcing, and enhancing climate resilience across operations. Social initiatives emphasized employee well-being, diversity and inclusion targets, and responsible supply chain management. Governance enhancements included board-level oversight of ESG risks, strengthened internal controls, and alignment of executive incentives with sustainability metrics. Each priority area is assessed through structured monitoring tools that evaluate trend direction, policy implementation status, and operational coverage. The dashboard below provides a concise view of current performance trends and whether formal policies and oversight mechanisms are in place. This structured evaluation supports transparency, regulatory alignment, and long-term value creation by embedding ESG considerations into capital planning and strategic decision-making processes.",
+      "table_source": "table_5_mluyqwoq.json",
+      "table_data": {
+        "title": "",
+        "columns": [
+          {
+            "id": "col_mluyqwopa7db42",
+            "label": "ESG Priority Area"
+          },
+          {
+            "id": "col_mluyqwop469b8e",
+            "label": "Performance Trend"
+          },
+          {
+            "id": "col_mluyqwopada95d",
+            "label": "Formal Policy in Place"
+          }
+        ],
+        "rows": [
+          {
+            "id": "r_mluyqwop98a472",
+            "cells": [
+              {
+                "id": "c_mluyqwopb80635",
+                "valueType": "text",
+                "value": "Greenhouse Gas Emissions Reduction",
+                "type": "label",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Element identifier"
+                }
+              },
+              {
+                "id": "c_mluyqwop51a41a",
+                "valueType": "icon",
+                "value": "growth",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Visual indicator"
+                }
+              },
+              {
+                "id": "c_mluyqwop324437",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Presence status"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqwop281a95",
+            "cells": [
+              {
+                "id": "c_mluyqwop132eb6",
+                "valueType": "text",
+                "value": "Renewable Energy Adoption",
+                "type": "label",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Element identifier"
+                }
+              },
+              {
+                "id": "c_mluyqwop725ffe",
+                "valueType": "icon",
+                "value": "growth",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Visual indicator"
+                }
+              },
+              {
+                "id": "c_mluyqwopef780e",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Presence status"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqwop5ea9a4",
+            "cells": [
+              {
+                "id": "c_mluyqwop50c0fb",
+                "valueType": "text",
+                "value": "Diversity, Equity, and Inclusion",
+                "type": "label",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Element identifier"
+                }
+              },
+              {
+                "id": "c_mluyqwop6d4464",
+                "valueType": "icon",
+                "value": "flat",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Visual indicator"
+                },
+                "note": "*"
+              },
+              {
+                "id": "c_mluyqwopad221e",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Presence status"
+                }
+              }
+            ]
+          },
+          {
+            "id": "s149",
+            "cells": [
+              {
+                "id": "s149_col_mluyqwopa7db42_mluyqwoqf9a929",
+                "valueType": "text",
+                "value": "Responsible Supply Chain Management",
+                "type": "label",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "s149_col_mluyqwop469b8e_mluyqwoq7cf400",
+                "valueType": "icon",
+                "value": "growth",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Visual indicator"
+                },
+                "note": "*"
+              },
+              {
+                "id": "s149_col_mluyqwopada95d_mluyqwoq7beaef",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Status indicator"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r456",
+            "cells": [
+              {
+                "id": "r456_col_mluyqwopa7db42_mluyqwoq93ed6a",
+                "valueType": "text",
+                "value": "Board-Level ESG Oversight",
+                "type": "label",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "r456_col_mluyqwop469b8e_mluyqwoq9a64d4",
+                "valueType": "icon",
+                "value": "decline",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Visual indicator"
+                }
+              },
+              {
+                "id": "r456_col_mluyqwopada95d_mluyqwoq6fb032",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Status indicator"
+                }
+              }
+            ]
+          }
+        ],
+        "footnotes": {
+          "*": "Trend reflects year-over-year progress against publicly disclosed ESG targets."
+        },
+        "description": "This table summarizes key ESG priority areas, indicating performance trend and whether formal governance controls are implemented."
+      },
+      "table_width": "half"
+    },
+    {
+      "id": "table_3",
+      "type": "table",
+      "table_source": "table_3_mluyqq0w.json",
+      "table_data": {
+        "title": "",
+        "columns": [
+          {
+            "id": "col_mluyqq0u510fb5",
+            "label": "Program Category"
+          },
+          {
+            "id": "col_mluyqq0u8e01e8",
+            "label": "Strategic Objective"
+          },
+          {
+            "id": "col_mluyqq0uaf4f94",
+            "label": "Investment Area"
+          },
+          {
+            "id": "col_mluyqq0u829a97",
+            "label": "2024 Investment"
+          }
+        ],
+        "rows": [
+          {
+            "id": "r_7",
+            "cells": [
+              {
+                "id": "c_mluyqq0u56fe86",
+                "valueType": "text",
+                "value": "Environmental Programs",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Descriptive field"
+                },
+                "rowspan": 5
+              },
+              {
+                "id": "c_mluyqq0uc2df9c",
+                "valueType": "text",
+                "value": "Decarbonization and Efficiency",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Descriptive field"
+                },
+                "rowspan": 5
+              },
+              {
+                "id": "c_mluyqq0ub26aea",
+                "valueType": "text",
+                "value": "Renewable Energy Procurement",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Descriptive field"
+                },
+                "rowspan": 5
+              },
+              {
+                "id": "c_mluyqq0uaefb1d",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 210000000,
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Risk element value"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_8",
+            "cells": [
+              {
+                "id": "c_mluyqq0ue60ead",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 145000000,
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Risk element value"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_9",
+            "cells": [
+              {
+                "id": "c_mluyqq0u37ec5a",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 98000000,
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Risk element value"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_a",
+            "cells": [
+              {
+                "id": "el_5",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 76000000,
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Risk element value"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_b",
+            "cells": [
+              {
+                "id": "el_6",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 54000000,
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Risk element value"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_c",
+            "cells": [
+              {
+                "id": "c_mluyqq0uaee273",
+                "valueType": "text",
+                "value": "Social and Governance Programs",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Descriptive field"
+                }
+              },
+              {
+                "id": "rsk_4",
+                "valueType": "text",
+                "value": "Human Capital and Compliance",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Descriptive field"
+                }
+              },
+              {
+                "id": "c_mluyqq0uce8fd5",
+                "valueType": "text",
+                "value": "Training, Safety, and Risk Systems",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Descriptive field"
+                }
+              },
+              {
+                "id": "c_mluyqq0ub5aa77",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 123000000,
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Risk element value"
+                },
+                "note": "§"
+              }
+            ]
+          }
+        ],
+        "footnotes": {
+          "§": "Includes investments in digital compliance platforms, enterprise risk management tools, and workforce safety infrastructure."
+        },
+        "description": "This table details 2024 capital expenditures allocated to major sustainability initiatives and related risk mitigation programs."
+      },
+      "width": "full"
+    }
+  ]
+}

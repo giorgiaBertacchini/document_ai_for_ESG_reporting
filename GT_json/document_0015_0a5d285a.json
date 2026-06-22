@@ -1,0 +1,1060 @@
+{
+  "doc_id": "ESG-2024-015",
+  "file_name": "governance_checklist_financial_breakdown_fy2024.pdf",
+  "doc_category": "Governance_Report",
+  "language": "en",
+  "structure_type": 4,
+  "structure_name": "Title-Text-Table-TablePair",
+  "content": [
+    {
+      "id": "title_0",
+      "type": "title",
+      "text": "ESG Governance Compliance Checklist & Financial Breakdown – FY 2024"
+    },
+    {
+      "id": "narrative_1",
+      "type": "narrative",
+      "text": "This report presents GreenCore Industries' annual ESG governance compliance assessment alongside the corresponding financial investment breakdown for the fiscal year ended 31 December 2024. The governance compliance checklist evaluates the company's adherence to 14 material ESG criteria organised across four thematic pillars: Environmental Compliance, Social Responsibility, Governance Standards, and Risk Management. Each criterion is assessed on a binary pass/fail basis, with associated remediation costs captured where applicable. The assessment is conducted by the Group Internal Audit function in collaboration with the Chief Sustainability Officer and reviewed by the Board Audit & Risk Committee. For FY 2024, GreenCore achieved full compliance across 11 of 14 criteria, representing a 78.6% overall compliance rate, up from 71.4% in FY 2023. The three outstanding items relate to the full implementation of a mandatory human rights due diligence framework across Tier 2 suppliers, the completion of board-level climate scenario analysis training, and the deployment of an integrated ESG data management platform. Remediation timelines for all outstanding items have been formally approved by the Board and are incorporated into the FY 2025 ESG workplan. The financial tables below detail the cost of ESG compliance activities, infrastructure investment, and external assurance, alongside a breakdown of sustainability-linked financing and associated performance metrics."
+    },
+    {
+      "id": "table_2",
+      "type": "table",
+      "table_source": "table_1_mluyqgtw.json",
+      "table_data": {
+        "title": "",
+        "footnotes": {
+          "*": "Assessment conducted by Group Internal Audit (GIA) in accordance with ISO 37000 Governance of Organisations standard.",
+          "†": "Remediation cost represents incremental expenditure approved by the Board to close identified compliance gaps within the agreed timeline."
+        },
+        "columns": [
+          {
+            "id": "col_mluyqgtv025143",
+            "label": "ESG Criterion"
+          },
+          {
+            "id": "col_mluyqgtv4826e6",
+            "label": "Compliant (Pass)"
+          },
+          {
+            "id": "col_mluyqgtv0927d2",
+            "label": "Remediation Cost (USD)"
+          }
+        ],
+        "headerRows": [
+          {
+            "cells": [
+              {
+                "id": "h_mluyqgtv72cef0",
+                "label": "Governance Pillar",
+                "rowspan": 2
+              },
+              {
+                "id": "h_mluyqgtvf0c18d",
+                "label": "Compliance Assessment",
+                "colspan": 2
+              }
+            ]
+          },
+          {
+            "cells": [
+              {
+                "id": "h_mluyqgtvfc62bc",
+                "label": "Criteria Met (count)"
+              },
+              {
+                "id": "h_mluyqgtvfac0c6",
+                "label": "Total Remediation Cost (USD)"
+              }
+            ]
+          }
+        ],
+        "rows": [
+          {
+            "id": "r_mluyqgtv4ae372",
+            "type": "calculated",
+            "cells": [
+              {
+                "id": "c_mluyqgtv7d4141",
+                "valueType": "text",
+                "value": "Environmental Compliance",
+                "type": "header",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Dimension group label"
+                }
+              },
+              {
+                "id": "c_mluyqgtvc80ae8",
+                "valueType": "formula",
+                "formula": "= IF({c_mluyqgtv26db94}, 1, 0) + IF({r718_mluyqgtv0c4aeb_f2_mluyqgtw2a9957}, 1, 0)",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Sum of boolean values (true=1, false=0)"
+                }
+              },
+              {
+                "id": "c_mluyqgtv6104c4",
+                "valueType": "formula",
+                "formula": "= {c_mluyqgtvc87076} + {r718_mluyqgtv0c4aeb_f3_mluyqgtw985487}",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqgtv9b0596",
+            "cells": [
+              {
+                "id": "c_mluyqgtvce636a",
+                "valueType": "text",
+                "value": "Regulatory Air & Water Permit Compliance",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluyqgtv26db94",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Boolean indicator"
+                }
+              },
+              {
+                "id": "c_mluyqgtvc87076",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 0
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r718_mluyqgtv0c4aeb",
+            "cells": [
+              {
+                "id": "r718_mluyqgtv0c4aeb_lbl_mluyqgtw3e2fcb",
+                "valueType": "text",
+                "value": "GHG Emissions Reporting & Third-Party Verification",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Row label"
+                },
+                "note": "†"
+              },
+              {
+                "id": "r718_mluyqgtv0c4aeb_f2_mluyqgtw2a9957",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Boolean indicator"
+                }
+              },
+              {
+                "id": "r718_mluyqgtv0c4aeb_f3_mluyqgtw985487",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 145000
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Source data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqgtv680dd9",
+            "type": "calculated",
+            "cells": [
+              {
+                "id": "c_mluyqgtv26d373",
+                "valueType": "text",
+                "value": "Social Responsibility",
+                "type": "header",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Dimension group label"
+                }
+              },
+              {
+                "id": "c_mluyqgtve5a376",
+                "valueType": "formula",
+                "formula": "= IF({c_mluyqgtve8cb4b}, 1, 0) + IF({c_mluyqgtv84e458}, 1, 0) + IF({r305_mluyqgtw2d0599_f1_mluyqgtw94601e}, 1, 0)",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Sum of boolean values (true=1, false=0)"
+                }
+              },
+              {
+                "id": "c_mluyqgtv240228",
+                "valueType": "formula",
+                "formula": "= {c_mluyqgtvc6ea1f} + {c_mluyqgtv87090c} + {r305_mluyqgtw2d0599_f2_mluyqgtw7b2fa0}",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqgtv8fb8b6",
+            "cells": [
+              {
+                "id": "c_mluyqgtv95a5e8",
+                "valueType": "text",
+                "value": "Health, Safety & Wellbeing Standards (ISO 45001)",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluyqgtve8cb4b",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Boolean indicator"
+                }
+              },
+              {
+                "id": "c_mluyqgtvc6ea1f",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 320000
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqgtv313f28",
+            "cells": [
+              {
+                "id": "c_mluyqgtv9ec574",
+                "valueType": "text",
+                "value": "Living Wage Policy – All Direct Employees",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluyqgtv84e458",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Boolean indicator"
+                }
+              },
+              {
+                "id": "c_mluyqgtv87090c",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 0
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r305_mluyqgtw2d0599",
+            "cells": [
+              {
+                "id": "r305_mluyqgtw2d0599_lbl_mluyqgtw063564",
+                "valueType": "text",
+                "value": "Human Rights Due Diligence – Tier 2 Suppliers",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "r305_mluyqgtw2d0599_f1_mluyqgtw94601e",
+                "valueType": "boolean",
+                "value": false,
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Boolean indicator"
+                }
+              },
+              {
+                "id": "r305_mluyqgtw2d0599_f2_mluyqgtw7b2fa0",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 780000
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqgtv19cf38",
+            "type": "calculated",
+            "cells": [
+              {
+                "id": "c_mluyqgtv1b0689",
+                "valueType": "text",
+                "value": "Governance Standards",
+                "type": "header",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Dimension group label"
+                }
+              },
+              {
+                "id": "c_mluyqgtv7dc757",
+                "valueType": "formula",
+                "formula": "= IF({c_mluyqgtvdfe859}, 1, 0) + IF({c_mluyqgtvb4a079}, 1, 0)",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Sum of boolean values (true=1, false=0)"
+                }
+              },
+              {
+                "id": "c_mluyqgtv7b25fb",
+                "valueType": "formula",
+                "formula": "= {c_mluyqgtv107264} + {c_mluyqgtvbfbdc8}",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqgtv33c83a",
+            "cells": [
+              {
+                "id": "c_mluyqgtvacdf0b",
+                "valueType": "text",
+                "value": "Anti-Bribery & Corruption Policy (ISO 37001 Certified)",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluyqgtvdfe859",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Boolean indicator"
+                }
+              },
+              {
+                "id": "c_mluyqgtv107264",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 95000
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                },
+                "note": "†"
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqgtvc6b7ec",
+            "cells": [
+              {
+                "id": "c_mluyqgtv2ddfe9",
+                "valueType": "text",
+                "value": "Board Climate Scenario Analysis Training",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluyqgtvb4a079",
+                "valueType": "boolean",
+                "value": false,
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Boolean indicator"
+                }
+              },
+              {
+                "id": "c_mluyqgtvbfbdc8",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 210000
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "grp4_mluyqgtwc175f0",
+            "type": "calculated",
+            "cells": [
+              {
+                "id": "grp4_lbl_mluyqgtwf45a3d",
+                "valueType": "text",
+                "value": "Risk Management",
+                "type": "header",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Dimension group label"
+                }
+              },
+              {
+                "id": "grp4_f1_mluyqgtw4bba24",
+                "valueType": "formula",
+                "formula": "= IF({grp4_r1_mluyqgtw671ab8_f1_mluyqgtw37b966}, 1, 0) + IF({grp4_r2_mluyqgtwf6bd96_f1_mluyqgtwd8caaa}, 1, 0) + IF({grp4_r3_mluyqgtwf071b4_f1_mluyqgtwc3d62d}, 1, 0)",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Sum of boolean values (true=1, false=0)"
+                }
+              },
+              {
+                "id": "grp4_f2_mluyqgtwca7888",
+                "valueType": "formula",
+                "formula": "= {grp4_r1_mluyqgtw671ab8_f2_mluyqgtw84d8ab} + {grp4_r2_mluyqgtwf6bd96_f2_mluyqgtw61ea6c} + {grp4_r3_mluyqgtwf071b4_f2_mluyqgtwb2cf55}",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              }
+            ]
+          },
+          {
+            "id": "grp4_r1_mluyqgtw671ab8",
+            "cells": [
+              {
+                "id": "grp4_r1_mluyqgtw671ab8_lbl_mluyqgtw1c4757",
+                "valueType": "text",
+                "value": "Enterprise Climate Risk Assessment (TCFD Aligned)",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "grp4_r1_mluyqgtw671ab8_f1_mluyqgtw37b966",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Boolean indicator"
+                }
+              },
+              {
+                "id": "grp4_r1_mluyqgtw671ab8_f2_mluyqgtw84d8ab",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 460000
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Source data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "grp4_r2_mluyqgtwf6bd96",
+            "cells": [
+              {
+                "id": "grp4_r2_mluyqgtwf6bd96_lbl_mluyqgtw2d0b8b",
+                "valueType": "text",
+                "value": "ESG Data Management Platform Deployment",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "grp4_r2_mluyqgtwf6bd96_f1_mluyqgtwd8caaa",
+                "valueType": "boolean",
+                "value": false,
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Boolean indicator"
+                }
+              },
+              {
+                "id": "grp4_r2_mluyqgtwf6bd96_f2_mluyqgtw61ea6c",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 1350000
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "grp4_r3_mluyqgtwf071b4",
+            "cells": [
+              {
+                "id": "grp4_r3_mluyqgtwf071b4_lbl_mluyqgtwd50193",
+                "valueType": "text",
+                "value": "Cybersecurity & Data Privacy Risk Controls (ISO 27001)",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "grp4_r3_mluyqgtwf071b4_f1_mluyqgtwc3d62d",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Boolean indicator"
+                }
+              },
+              {
+                "id": "grp4_r3_mluyqgtwf071b4_f2_mluyqgtwb2cf55",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 520000
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Source data point"
+                }
+              }
+            ]
+          }
+        ],
+        "description": "This table presents GreenCore Industries' compliance status across 14 ESG governance criteria grouped into four pillars, recording the count of criteria met and total associated compliance costs. Binary (pass/fail) assessments and remediation expenditures are captured per criterion."
+      },
+      "width": "full"
+    },
+    {
+      "id": "table_pair_3",
+      "type": "table_pair",
+      "tables": [
+        {
+          "table_source": "table_4_mluz59nc.json",
+          "table_data": {
+            "title": "",
+            "columns": [
+              {
+                "id": "col_mluz59nc7b48ab",
+                "label": "Cost Category"
+              },
+              {
+                "id": "col_mluz59nc9fc4d0",
+                "label": "Amount (USD)"
+              }
+            ],
+            "rows": [
+              {
+                "id": "r_mluz59ncb71207",
+                "cells": [
+                  {
+                    "id": "c_mluz59ncbaf6a3",
+                    "valueType": "text",
+                    "value": "Renewable Energy Capital Expenditure",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nc6388f4",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 32500000.0,
+                      "format": "en-US",
+                      "unit": "$"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Financial data point"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nca0f0e4",
+                "cells": [
+                  {
+                    "id": "c_mluz59nce14e57",
+                    "valueType": "text",
+                    "value": "Water & Waste Management Infrastructure",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nce01ca3",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 8750000.0,
+                      "format": "en-US",
+                      "unit": "$"
+                    },
+                    "criticality": {
+                      "level": "critical",
+                      "reason": "Financial data point"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nc9941ff",
+                "cells": [
+                  {
+                    "id": "c_mluz59nc5987ea",
+                    "valueType": "text",
+                    "value": "Carbon Offset & Verified Credit Purchases",
+                    "type": "label",
+                    "note": "*",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Row label with note"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nc857dbc",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 17600000.0,
+                      "format": "en-US",
+                      "unit": "$"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Financial data point"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nc1def6f",
+                "type": "calculated",
+                "cells": [
+                  {
+                    "id": "c_mluz59nc9eddf7",
+                    "valueType": "text",
+                    "value": "Environmental Sub-Total",
+                    "type": "total",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Total label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59ncb063c2",
+                    "valueType": "formula",
+                    "formula": "= {c_mluz59nc6388f4} + {c_mluz59nce01ca3} + {c_mluz59nc857dbc}",
+                    "value": {
+                      "format": "en-US",
+                      "unit": "$"
+                    },
+                    "type": "total",
+                    "criticality": {
+                      "level": "critical",
+                      "reason": "Calculated subtotal"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nc6b3a75",
+                "cells": [
+                  {
+                    "id": "c_mluz59nc4035ec",
+                    "valueType": "text",
+                    "value": "DEI Training & Community Investment",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59ncca2cef",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 4200000.0,
+                      "format": "en-US",
+                      "unit": "$"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Financial data point"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59ncf6e28b",
+                "cells": [
+                  {
+                    "id": "c_mluz59nc7edafa",
+                    "valueType": "text",
+                    "value": "Supply Chain Audit & Supplier Capacity Building",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    },
+                    "note": "§"
+                  },
+                  {
+                    "id": "c_mluz59nc2af73b",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 24450000.0,
+                      "format": "en-US",
+                      "unit": "$"
+                    },
+                    "criticality": {
+                      "level": "critical",
+                      "reason": "Financial data point"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nc8dad03",
+                "type": "calculated",
+                "cells": [
+                  {
+                    "id": "c_mluz59nc84559e",
+                    "valueType": "text",
+                    "value": "Social Sub-Total",
+                    "type": "total",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Total label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nc38563c",
+                    "valueType": "formula",
+                    "formula": "= {c_mluz59ncca2cef} + {c_mluz59nc2af73b}",
+                    "value": {
+                      "format": "en-US",
+                      "unit": "$"
+                    },
+                    "type": "total",
+                    "criticality": {
+                      "level": "critical",
+                      "reason": "Calculated subtotal"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nc2402bf",
+                "cells": [
+                  {
+                    "id": "c_mluz59nc8aec1e",
+                    "valueType": "text",
+                    "value": "Governance, Assurance & ESG Reporting",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Total label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nc07ba15",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 2580000.0,
+                      "format": "en-US",
+                      "unit": "$"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Financial data point"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nc83fa36",
+                "type": "calculated",
+                "cells": [
+                  {
+                    "id": "c_mluz59nc1b228e",
+                    "valueType": "text",
+                    "value": "Governance Sub-Total",
+                    "type": "total",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Total label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nc8525a8",
+                    "valueType": "formula",
+                    "formula": "= {c_mluz59nc07ba15}",
+                    "value": {
+                      "format": "en-US",
+                      "unit": "$"
+                    },
+                    "type": "total",
+                    "criticality": {
+                      "level": "critical",
+                      "reason": "Calculated subtotal"
+                    }
+                  }
+                ]
+              }
+            ],
+            "footnotes": {
+              "§": "Includes costs related to third-party auditor fees, supplier training workshops, and digital supplier portal development. A portion of supply chain audit costs are recoverable through the Sustainable Supply Chain Finance Facility."
+            },
+            "description": "This table details GreenCore Industries' ESG-related expenditure by category, grouping costs into environmental investments, social programmes, and governance activities with corresponding subtotals."
+          },
+          "width": "half"
+        },
+        {
+          "table_source": "table_5_mluz359k.json",
+          "table_data": {
+            "title": "",
+            "columns": [
+              {
+                "id": "col_mluz359jaa2bf9",
+                "label": "Performance Indicator"
+              },
+              {
+                "id": "col_mluz359jbc5b39",
+                "label": "Trend"
+              },
+              {
+                "id": "col_mluz359j182bc8",
+                "label": "Target Achievement (%)"
+              }
+            ],
+            "rows": [
+              {
+                "id": "r_mluz359j3ce2ff",
+                "cells": [
+                  {
+                    "id": "c_mluz359j8881c2",
+                    "valueType": "text",
+                    "value": "Renewable Electricity Share",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Element identifier"
+                    }
+                  },
+                  {
+                    "id": "c_mluz359j5a240b",
+                    "valueType": "icon",
+                    "value": "decline",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  },
+                  {
+                    "id": "c_mluz359je981be",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 68.4,
+                      "format": "en-US",
+                      "unit": "%"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Cost data"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz359j34af3b",
+                "cells": [
+                  {
+                    "id": "c_mluz359j31536a",
+                    "valueType": "text",
+                    "value": "Women in Senior Leadership Roles",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Element identifier"
+                    }
+                  },
+                  {
+                    "id": "c_mluz359j111394",
+                    "valueType": "icon",
+                    "value": "growth",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    },
+                    "note": "‡"
+                  },
+                  {
+                    "id": "c_mluz359j506228",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 41.2,
+                      "format": "en-US",
+                      "unit": "%"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Cost data"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz359jbe8d4a",
+                "cells": [
+                  {
+                    "id": "c_mluz359jb49d13",
+                    "valueType": "text",
+                    "value": "Scope 1 & 2 Emissions Intensity Reduction",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Element identifier"
+                    },
+                    "note": "‡"
+                  },
+                  {
+                    "id": "c_mluz359j6d104f",
+                    "valueType": "icon",
+                    "value": "growth",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  },
+                  {
+                    "id": "c_mluz359j271d55",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 83.7,
+                      "format": "en-US",
+                      "unit": "%"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Cost data"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "s213",
+                "cells": [
+                  {
+                    "id": "s213_col_mluz359jaa2bf9_mluz359kc80740",
+                    "valueType": "text",
+                    "value": "Lost Time Injury Frequency Rate (LTIFR) Reduction",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "s213_col_mluz359jbc5b39_mluz359k331abd",
+                    "valueType": "icon",
+                    "value": "decline",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  },
+                  {
+                    "id": "s213_col_mluz359j182bc8_mluz359kbc6ee2",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 57.5,
+                      "format": "en-US",
+                      "unit": "%"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Financial data point"
+                    }
+                  }
+                ]
+              }
+            ],
+            "footnotes": {
+              "‡": "Figures are subject to limited external assurance by PwC. Baseline year is FY 2019 for all metrics."
+            },
+            "description": "This table provides a summary of key sustainability performance indicators for GreenCore Industries, showing the trend direction and year-end achievement rate against targets for four material ESG metrics."
+          },
+          "width": "half"
+        }
+      ]
+    }
+  ]
+}

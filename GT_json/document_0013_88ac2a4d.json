@@ -1,0 +1,416 @@
+{
+  "doc_id": "ESG-2024-013",
+  "file_name": "ghg_emissions_summary_fy2024.pdf",
+  "doc_category": "ESG_Report",
+  "language": "en",
+  "structure_type": 1,
+  "structure_name": "Title-Subtitle-Text-Table-Text",
+  "content": [
+    {
+      "id": "title_0",
+      "type": "title",
+      "text": "Annual GHG Emissions Summary – FY 2024"
+    },
+    {
+      "id": "subtitle_1",
+      "type": "subtitle",
+      "text": "Carbon Disclosure Report – GreenCore Industries plc"
+    },
+    {
+      "id": "narrative_2",
+      "type": "narrative",
+      "text": "GreenCore Industries is committed to transparent and rigorous disclosure of its greenhouse gas (GHG) emissions in accordance with the GHG Protocol Corporate Standard. This report presents the company's Scope 1, Scope 2, and Scope 3 emissions for the fiscal year ending 31 December 2024, covering all wholly owned and majority-controlled operations across 14 countries. Total absolute emissions declined by 8.3% year-over-year, driven primarily by the successful commissioning of three onsite solar installations at our European manufacturing campuses and a 12% improvement in fleet fuel efficiency following the partial electrification of our logistics network. Scope 2 market-based emissions fell by 19% following the procurement of renewable energy certificates (RECs) and power purchase agreements (PPAs) covering approximately 68% of global electricity consumption. Scope 3 remains the largest contributor at approximately 61% of total footprint, concentrated in upstream raw material processing and downstream product use. The company has set a science-based target to reach net-zero emissions by 2045, with an interim reduction of 42% by 2030 against a 2019 baseline, in line with a 1.5°C trajectory validated by the Science Based Targets initiative (SBTi). Third-party verification of all reported figures was conducted by Bureau Veritas under ISO 14064-3."
+    },
+    {
+      "id": "table_3",
+      "type": "table",
+      "table_source": "table_2_mluyqmnf.json",
+      "table_data": {
+        "title": "",
+        "columns": [
+          {
+            "id": "col_mluyqmne218978",
+            "label": null
+          },
+          {
+            "id": "col_mluyqmne1fc158",
+            "label": null
+          },
+          {
+            "id": "col_mluyqmnecb53fd",
+            "label": null
+          },
+          {
+            "id": "col_mluyqmne614e95",
+            "label": null
+          }
+        ],
+        "headerRows": [
+          {
+            "cells": [
+              {
+                "id": "h_mluyqmned8d6d2",
+                "label": "GreenCore Industries – FY 2024 GHG Emissions Disclosure (metric tons CO2e)",
+                "colspan": 4
+              }
+            ]
+          }
+        ],
+        "rows": [
+          {
+            "id": "row_mluyqmnf230494",
+            "cells": [
+              {
+                "id": "c_mluyqmnedff1b6",
+                "valueType": "formula",
+                "formula": "= {c_mluyqmne367ef9} + {c_mluyqmne8f086e} + {c_mluyqmne5c0023}",
+                "value": {
+                  "format": "en-US",
+                  "unit": null
+                },
+                "type": "total",
+                "rowspan": 15,
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              },
+              {
+                "id": "c_mluyqmne61381b",
+                "valueType": "text",
+                "value": "Scope 1 – Direct Emissions",
+                "type": "header",
+                "colspan": 3,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Section header"
+                }
+              }
+            ]
+          },
+          {
+            "id": "row_mluyqmnf7602f6",
+            "cells": [
+              {
+                "id": "c_mluyqmne367ef9",
+                "valueType": "formula",
+                "formula": "= {c_mluyqmnee36d47} + {c_mluyqmne7584c0}",
+                "value": {
+                  "format": "en-US",
+                  "unit": null
+                },
+                "type": "total",
+                "rowspan": 10,
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              },
+              {
+                "id": "c_mluyqmne0b3d85",
+                "valueType": "text",
+                "value": "Stationary & Process Sources",
+                "type": "header",
+                "colspan": 2,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Category header"
+                }
+              }
+            ]
+          },
+          {
+            "id": "row_mluyqmnfb98a41",
+            "cells": [
+              {
+                "id": "c_mluyqmnee36d47",
+                "valueType": "formula",
+                "formula": "= {c_mluyqmne4bacda} + {c_mluyqmne73b5ab}",
+                "value": {
+                  "format": "en-US",
+                  "unit": null
+                },
+                "type": "total",
+                "rowspan": 4,
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              },
+              {
+                "id": "c_mluyqmnebc2b52",
+                "valueType": "text",
+                "value": "Stationary Combustion (Natural Gas, Fuel Oil)",
+                "type": "label",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Field label"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqmne90b94b",
+            "cells": [
+              {
+                "id": "c_mluyqmne4bacda",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 45230.5,
+                  "format": "en-US"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Measured value"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqmne8b4f42",
+            "cells": [
+              {
+                "id": "c_mluyqmne233344",
+                "valueType": "text",
+                "value": "Industrial Process Emissions (Cement, Chemicals)",
+                "type": "label",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Field label"
+                },
+                "note": "‡"
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqmne97987a",
+            "cells": [
+              {
+                "id": "c_mluyqmne73b5ab",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 12849.5,
+                  "format": "en-US"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Measured value"
+                }
+              }
+            ]
+          },
+          {
+            "id": "row_mluyqmnfff4358",
+            "cells": [
+              {
+                "id": "c_mluyqmne13e1d4",
+                "valueType": "text",
+                "value": "Mobile Sources",
+                "type": "header",
+                "colspan": 2,
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Category header"
+                }
+              }
+            ]
+          },
+          {
+            "id": "row_mluyqmnf493028",
+            "cells": [
+              {
+                "id": "c_mluyqmne7584c0",
+                "valueType": "formula",
+                "formula": "= {c_mluyqmned482f7} + {c_mluyqmne53aea2}",
+                "value": {
+                  "format": "en-US",
+                  "unit": null
+                },
+                "type": "total",
+                "rowspan": 4,
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                },
+                "note": "‡"
+              },
+              {
+                "id": "c_mluyqmne91625c",
+                "valueType": "text",
+                "value": "Company Fleet Vehicles (Diesel & Petrol)",
+                "type": "label",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Field label"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqmnea822cc",
+            "cells": [
+              {
+                "id": "c_mluyqmned482f7",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 8920.0,
+                  "format": "en-US"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Measured value"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqmne602fe4",
+            "cells": [
+              {
+                "id": "c_mluyqmne88dd84",
+                "valueType": "text",
+                "value": "Business Air Travel",
+                "type": "label",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Field label"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqmnee66e4e",
+            "cells": [
+              {
+                "id": "c_mluyqmne53aea2",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 3450.0,
+                  "format": "en-US"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Measured value"
+                }
+              }
+            ]
+          },
+          {
+            "id": "row_mluyqmnf4ba1a1",
+            "cells": [
+              {
+                "id": "c_mluyqmne9dde19",
+                "valueType": "text",
+                "value": "Scope 2 – Indirect Energy Emissions",
+                "type": "header",
+                "colspan": 3,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Section header"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqmne35aec7",
+            "cells": [
+              {
+                "id": "c_mluyqmne8f086e",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 28600.0,
+                  "format": "en-US"
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Social dimension score"
+                }
+              },
+              {
+                "id": "c_mluyqmne500615",
+                "valueType": "text",
+                "value": "Market-Based Method (incl. RECs & PPAs)",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Empty"
+                }
+              },
+              {
+                "id": "c_mluyqmne06b411",
+                "valueType": "text",
+                "value": "Location-Based Reference: 34,200.00 tCO2e",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Empty"
+                }
+              }
+            ]
+          },
+          {
+            "id": "row_mluyqmnfa4620b",
+            "cells": [
+              {
+                "id": "c_mluyqmne78557c",
+                "valueType": "text",
+                "value": "Scope 3 – Value Chain Emissions",
+                "type": "header",
+                "colspan": 3,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Section header"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqmneb6106d",
+            "cells": [
+              {
+                "id": "c_mluyqmne5c0023",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 156800.0,
+                  "format": "en-US"
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Governance dimension score"
+                }
+              },
+              {
+                "id": "c_mluyqmneb14368",
+                "valueType": "text",
+                "value": "Upstream Supply Chain & Raw Materials",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Empty"
+                }
+              },
+              {
+                "id": "c_mluyqmne2ad251",
+                "valueType": "text",
+                "value": "Product Use, Distribution & End-of-Life",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Empty"
+                }
+              }
+            ]
+          }
+        ],
+        "footnotes": {
+          "‡": "Figures have been independently verified by Bureau Veritas in accordance with ISO 14064-3. Process emission factors are derived from IPCC AR6 Global Warming Potential values (100-year)."
+        },
+        "description": "This table presents GreenCore Industries' consolidated GHG emissions disaggregated by Scope 1, Scope 2, and Scope 3 categories for FY 2024. Subtotals and a grand total are provided to facilitate year-on-year comparisons and SBTi progress tracking."
+      },
+      "width": "full"
+    },
+    {
+      "id": "narrative_4",
+      "type": "narrative",
+      "text": "GreenCore Industries' total GHG footprint for FY 2024 stands at approximately 255,850 metric tons CO2e, representing an 8.3% reduction compared to FY 2023 (279,000 tCO2e). Scope 1 direct emissions account for 70,450 tCO2e, reduced by 5.1% as a result of fuel-switching initiatives and improved energy management at our flagship manufacturing sites in Germany and Mexico. Scope 2 market-based emissions of 28,600 tCO2e reflect a significant 19% decline, attributable to the execution of long-term PPAs in Spain and Australia covering a combined capacity of 85 MW. Scope 3 emissions of 156,800 tCO2e remain the dominant category, underscoring the strategic importance of supplier engagement and product stewardship programmes. The company launched a Supplier Decarbonisation Programme in Q2 2024, engaging 120 Tier 1 suppliers representing 74% of upstream spend. Targets for Scope 3 reduction of 25% by 2030 have been formally submitted to the SBTi for approval. Looking ahead, GreenCore will prioritise capital allocation toward green hydrogen feasibility studies, further fleet electrification, and circular economy investments to accelerate progress toward its 2045 net-zero commitment."
+    }
+  ]
+}

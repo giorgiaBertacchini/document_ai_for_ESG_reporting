@@ -1,0 +1,970 @@
+{
+  "doc_id": "ESG-2024-006",
+  "file_name": "climate_environmental_risk_report_2024.pdf",
+  "doc_category": "ESG_Report",
+  "language": "en",
+  "structure_type": 2,
+  "structure_name": "Title-Text-TablePair-Text-TablePair",
+  "content": [
+    {
+      "id": "title_0",
+      "type": "title",
+      "text": "Climate Risk & Environmental Performance Report 2024"
+    },
+    {
+      "id": "narrative_1",
+      "type": "narrative",
+      "text": "This report presents a comprehensive review of our environmental performance and climate-related risk management activities for the fiscal year ending December 31, 2024. Our operations span 18 countries across four continents, and we remain committed to achieving net-zero greenhouse gas emissions by 2040 in alignment with the Paris Agreement's 1.5°C pathway. During 2024, we achieved a 14% reduction in absolute Scope 1 and Scope 2 emissions compared to our 2019 baseline, driven primarily by a significant transition to renewable energy sources and the implementation of energy efficiency programs across our manufacturing facilities.\n\nWater stewardship continued to be a strategic priority, with total water withdrawals declining by 8% year-over-year. Our waste diversion rate reached 85%, exceeding our 2024 target of 80%, and we successfully eliminated single-use plastics across all owned facilities. Investment in environmental programs totaled over $33.9 million, reflecting our ongoing commitment to responsible resource management. We also extended our Science-Based Targets initiative (SBTi) certification through Q2 2027 following a rigorous third-party verification process. Looking ahead, we will accelerate our clean energy transition, deepen supply chain engagement, and strengthen climate-related financial disclosures in accordance with the TCFD framework and emerging ISSB standards."
+    },
+    {
+      "id": "table_pair_2",
+      "type": "table_pair",
+      "tables": [
+        {
+          "table_source": "table_4_mluz59nm.json",
+          "table_data": {
+            "title": "",
+            "columns": [
+              {
+                "id": "col_mluz59nm1aa585",
+                "label": "Category"
+              },
+              {
+                "id": "col_mluz59nmf0db23",
+                "label": "Amount"
+              }
+            ],
+            "rows": [
+              {
+                "id": "r_mluz59nm77c545",
+                "cells": [
+                  {
+                    "id": "c_mluz59nmb24a2a",
+                    "valueType": "text",
+                    "value": "Carbon Offset Procurement",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    },
+                    "note": "‡"
+                  },
+                  {
+                    "id": "c_mluz59nmc1b92d",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 8500000.0,
+                      "format": "it-IT",
+                      "unit": "$"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Financial data point"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nmbe167b",
+                "cells": [
+                  {
+                    "id": "c_mluz59nm77cfb6",
+                    "valueType": "text",
+                    "value": "Renewable Energy Investment",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nm4a0430",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 12300000.0,
+                      "format": "it-IT",
+                      "unit": "$"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Financial data point"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nm378684",
+                "type": "calculated",
+                "cells": [
+                  {
+                    "id": "c_mluz59nm4b31e1",
+                    "valueType": "text",
+                    "value": "Total Environmental Investment",
+                    "type": "total",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Total label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nmd0a876",
+                    "valueType": "formula",
+                    "formula": "= {c_mluz59nmc1b92d} + {c_mluz59nm4a0430}",
+                    "value": {
+                      "format": "it-IT",
+                      "unit": "$"
+                    },
+                    "type": "total",
+                    "criticality": {
+                      "level": "critical",
+                      "reason": "Calculated subtotal"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nm2a9e5c",
+                "cells": [
+                  {
+                    "id": "c_mluz59nmcfa558",
+                    "valueType": "text",
+                    "value": "Regulatory Compliance Costs",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nm635cb5",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 3200000.0,
+                      "format": "it-IT",
+                      "unit": "$"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Financial data point"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nmb96add",
+                "cells": [
+                  {
+                    "id": "c_mluz59nm01a03b",
+                    "valueType": "text",
+                    "value": "Energy Efficiency Programs",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nmb2299c",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 5750000.0,
+                      "format": "it-IT",
+                      "unit": "$"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Financial data point"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nm1e5b87",
+                "cells": [
+                  {
+                    "id": "c_mluz59nm28bd31",
+                    "valueType": "text",
+                    "value": "Waste Management & Recycling",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Total label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nm7039c3",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 2100000.0,
+                      "format": "it-IT",
+                      "unit": "$"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Financial data point"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nm3365f1",
+                "type": "calculated",
+                "cells": [
+                  {
+                    "id": "c_mluz59nm34d364",
+                    "valueType": "text",
+                    "value": "Total Operational ESG Costs",
+                    "type": "total",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Total label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nm5f1289",
+                    "valueType": "formula",
+                    "formula": "= {c_mluz59nm635cb5} + {c_mluz59nmb2299c} + {c_mluz59nm7039c3}",
+                    "value": {
+                      "format": "it-IT",
+                      "unit": "$"
+                    },
+                    "type": "total",
+                    "criticality": {
+                      "level": "critical",
+                      "reason": "Calculated subtotal"
+                    }
+                  }
+                ]
+              }
+            ],
+            "footnotes": {
+              "‡": "Includes voluntary carbon credits from verified offset projects aligned with Verra Verified Carbon Standard (VCS) and Gold Standard protocols."
+            },
+            "description": "This table summarizes the organization's environmental expenditures across carbon management and operational ESG programs for fiscal year 2024. All amounts are expressed in US dollars."
+          },
+          "width": "half"
+        },
+        {
+          "table_source": "table_4_mluz59nj.json",
+          "table_data": {
+            "title": "",
+            "columns": [
+              {
+                "id": "col_mluz59ni0f33ea",
+                "label": "ESG Criterion"
+              },
+              {
+                "id": "col_mluz59nif837fb",
+                "label": "2023 Status"
+              },
+              {
+                "id": "col_mluz59niccc622",
+                "label": "2024 Status"
+              }
+            ],
+            "rows": [
+              {
+                "id": "r_mluz59ni5fecd5",
+                "cells": [
+                  {
+                    "id": "c_mluz59nicb2dc7",
+                    "valueType": "text",
+                    "value": "GHG Emissions Reduction Target Met",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59ni2dfe5b",
+                    "valueType": "boolean",
+                    "value": false,
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Status indicator"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59ni8e2f40",
+                    "valueType": "boolean",
+                    "value": true,
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Status indicator"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nidd5dfd",
+                "cells": [
+                  {
+                    "id": "c_mluz59ni9185b5",
+                    "valueType": "text",
+                    "value": "Renewable Energy Share >50% of Mix",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59ni07719e",
+                    "valueType": "boolean",
+                    "value": false,
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Status indicator"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59ni835ec2",
+                    "valueType": "boolean",
+                    "value": true,
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Status indicator"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nic98d36",
+                "cells": [
+                  {
+                    "id": "c_mluz59ni928287",
+                    "valueType": "text",
+                    "value": "Science-Based Targets Certification Active",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59ni50d390",
+                    "valueType": "boolean",
+                    "value": true,
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Status indicator"
+                    },
+                    "note": "†"
+                  },
+                  {
+                    "id": "c_mluz59ni9e47f8",
+                    "valueType": "boolean",
+                    "value": true,
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Status indicator"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59niba3002",
+                "type": "calculated",
+                "cells": [
+                  {
+                    "id": "c_mluz59ni2f30fa",
+                    "valueType": "text",
+                    "value": "Total Criteria Met",
+                    "type": "total",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Total label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59ni38caaf",
+                    "valueType": "formula",
+                    "formula": "= IF({c_mluz59ni2dfe5b}, 1, 0) + IF({c_mluz59ni07719e}, 1, 0) + IF({c_mluz59ni50d390}, 1, 0)",
+                    "value": {
+                      "format": null,
+                      "unit": null
+                    },
+                    "type": "total",
+                    "criticality": {
+                      "level": "critical",
+                      "reason": "Calculated subtotal"
+                    },
+                    "note": "†"
+                  },
+                  {
+                    "id": "c_mluz59nic317ab",
+                    "valueType": "formula",
+                    "formula": "= IF({c_mluz59ni8e2f40}, 1, 0) + IF({c_mluz59ni835ec2}, 1, 0) + IF({c_mluz59ni9e47f8}, 1, 0)",
+                    "value": {
+                      "format": null,
+                      "unit": null
+                    },
+                    "type": "total",
+                    "criticality": {
+                      "level": "critical",
+                      "reason": "Calculated subtotal"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59ni4d83af",
+                "cells": [
+                  {
+                    "id": "c_mluz59ni990bf2",
+                    "valueType": "text",
+                    "value": "Third-Party ESG Audit Completed",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Total label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nia42be6",
+                    "valueType": "boolean",
+                    "value": true,
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Status indicator"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nibfad8b",
+                    "valueType": "boolean",
+                    "value": true,
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Status indicator"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nie614c3",
+                "type": "calculated",
+                "cells": [
+                  {
+                    "id": "c_mluz59ni4a47d8",
+                    "valueType": "text",
+                    "value": "Total Audits Completed",
+                    "type": "total",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Total label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nic79710",
+                    "valueType": "formula",
+                    "formula": "= IF({c_mluz59nia42be6}, 1, 0)",
+                    "value": {
+                      "format": null,
+                      "unit": null
+                    },
+                    "type": "total",
+                    "criticality": {
+                      "level": "critical",
+                      "reason": "Calculated subtotal"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59ni28e807",
+                    "valueType": "formula",
+                    "formula": "= IF({c_mluz59nibfad8b}, 1, 0)",
+                    "value": {
+                      "format": null,
+                      "unit": null
+                    },
+                    "type": "total",
+                    "criticality": {
+                      "level": "critical",
+                      "reason": "Calculated subtotal"
+                    }
+                  }
+                ]
+              }
+            ],
+            "footnotes": {
+              "†": "SBTi certification renewed in Q2 2024 following third-party verification conducted by Bureau Veritas; next renewal due Q2 2027."
+            },
+            "description": "This table tracks the organization's compliance status against key ESG criteria for fiscal years 2023 and 2024, enabling year-over-year progress comparison."
+          },
+          "width": "half"
+        }
+      ]
+    },
+    {
+      "id": "narrative_3",
+      "type": "narrative",
+      "text": "Our governance framework for climate and environmental risk has been substantially strengthened in 2024. The Board's Sustainability & Risk Committee now convenes quarterly to review progress against our environmental targets, oversee climate-related financial disclosures, and approve capital allocation for green initiatives. We completed a full Task Force on Climate-related Financial Disclosures (TCFD) assessment, identifying transition risks related to carbon pricing legislation in the European Union and the United States, as well as physical risks stemming from increasing frequency of extreme weather events across our key supply chain nodes in Southeast Asia and Central America.\n\nCapital investment in clean energy infrastructure totaled $14.8 million, spanning solar installations, wind power purchase agreements, and battery storage systems. Our green building retrofit program delivered a 22% average reduction in energy intensity per square meter across six facilities. The Hydrogen Fuel Cell Pilot Program, launched in partnership with three regional logistics providers, is on track to replace 15% of heavy-vehicle fleet emissions by 2026. We remain committed to publishing our first ISSB-aligned sustainability disclosure in Q2 2025, further enhancing transparency and comparability for our investors and other stakeholders."
+    },
+    {
+      "id": "table_pair_4",
+      "type": "table_pair",
+      "tables": [
+        {
+          "table_source": "table_5_mluz359k.json",
+          "table_data": {
+            "title": "",
+            "columns": [
+              {
+                "id": "col_mluz359jaa2bf9",
+                "label": "ESG Indicator"
+              },
+              {
+                "id": "col_mluz359jbc5b39",
+                "label": "Trend"
+              },
+              {
+                "id": "col_mluz359j182bc8",
+                "label": "Progress (%)"
+              }
+            ],
+            "rows": [
+              {
+                "id": "r_mluz359j3ce2ff",
+                "cells": [
+                  {
+                    "id": "c_mluz359j8881c2",
+                    "valueType": "text",
+                    "value": "Carbon Intensity Reduction",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Element identifier"
+                    }
+                  },
+                  {
+                    "id": "c_mluz359j5a240b",
+                    "valueType": "icon",
+                    "value": "growth",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  },
+                  {
+                    "id": "c_mluz359je981be",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 72.0,
+                      "format": "it-IT",
+                      "unit": "%"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Cost data"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz359j34af3b",
+                "cells": [
+                  {
+                    "id": "c_mluz359j31536a",
+                    "valueType": "text",
+                    "value": "Water Usage Efficiency",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Element identifier"
+                    }
+                  },
+                  {
+                    "id": "c_mluz359j111394",
+                    "valueType": "icon",
+                    "value": "flat",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    },
+                    "note": "‡"
+                  },
+                  {
+                    "id": "c_mluz359j506228",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 48.0,
+                      "format": "it-IT",
+                      "unit": "%"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Cost data"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz359jbe8d4a",
+                "cells": [
+                  {
+                    "id": "c_mluz359jb49d13",
+                    "valueType": "text",
+                    "value": "Waste Diversion Rate",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Element identifier"
+                    },
+                    "note": "‡"
+                  },
+                  {
+                    "id": "c_mluz359j6d104f",
+                    "valueType": "icon",
+                    "value": "growth",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  },
+                  {
+                    "id": "c_mluz359j271d55",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 85.0,
+                      "format": "it-IT",
+                      "unit": "%"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Cost data"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "s213",
+                "cells": [
+                  {
+                    "id": "s213_col_mluz359jaa2bf9_mluz359kc80740",
+                    "valueType": "text",
+                    "value": "Supplier ESG Compliance Rate",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "s213_col_mluz359jbc5b39_mluz359k331abd",
+                    "valueType": "icon",
+                    "value": "growth",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  },
+                  {
+                    "id": "s213_col_mluz359j182bc8_mluz359kbc6ee2",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 63.0,
+                      "format": "it-IT",
+                      "unit": "%"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Financial data point"
+                    }
+                  }
+                ]
+              }
+            ],
+            "footnotes": {
+              "‡": "Target revised upward following operational expansion at two manufacturing sites in 2024; baseline recalculated accordingly."
+            },
+            "description": "This table presents key environmental performance indicators with trend direction and percentage progress toward annual 2024 targets."
+          },
+          "width": "half"
+        },
+        {
+          "table_source": "table_4_mluz59nc.json",
+          "table_data": {
+            "title": "",
+            "columns": [
+              {
+                "id": "col_mluz59nc7b48ab",
+                "label": "Investment Category"
+              },
+              {
+                "id": "col_mluz59nc9fc4d0",
+                "label": "Amount"
+              }
+            ],
+            "rows": [
+              {
+                "id": "r_mluz59ncb71207",
+                "cells": [
+                  {
+                    "id": "c_mluz59ncbaf6a3",
+                    "valueType": "text",
+                    "value": "Solar Panel Installation",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nc6388f4",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 7200000,
+                      "format": "it-IT",
+                      "unit": "$"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Financial data point"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nca0f0e4",
+                "cells": [
+                  {
+                    "id": "c_mluz59nce14e57",
+                    "valueType": "text",
+                    "value": "Wind Power Purchase Agreements",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nce01ca3",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 4500000,
+                      "format": "it-IT",
+                      "unit": "$"
+                    },
+                    "criticality": {
+                      "level": "critical",
+                      "reason": "Financial data point"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nc9941ff",
+                "cells": [
+                  {
+                    "id": "c_mluz59nc5987ea",
+                    "valueType": "text",
+                    "value": "Battery Storage Systems",
+                    "type": "label",
+                    "note": "*",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Row label with note"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nc857dbc",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 3100000,
+                      "format": "it-IT",
+                      "unit": "$"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Financial data point"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nc1def6f",
+                "type": "calculated",
+                "cells": [
+                  {
+                    "id": "c_mluz59nc9eddf7",
+                    "valueType": "text",
+                    "value": "Total Clean Energy Capex",
+                    "type": "total",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Total label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59ncb063c2",
+                    "valueType": "formula",
+                    "formula": "= {c_mluz59nc6388f4} + {c_mluz59nce01ca3} + {c_mluz59nc857dbc}",
+                    "value": {
+                      "format": "it-IT",
+                      "unit": "$"
+                    },
+                    "type": "total",
+                    "criticality": {
+                      "level": "critical",
+                      "reason": "Calculated subtotal"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nc6b3a75",
+                "cells": [
+                  {
+                    "id": "c_mluz59nc4035ec",
+                    "valueType": "text",
+                    "value": "EV Fleet Transition Program",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59ncca2cef",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 2800000,
+                      "format": "it-IT",
+                      "unit": "$"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Financial data point"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59ncf6e28b",
+                "cells": [
+                  {
+                    "id": "c_mluz59nc7edafa",
+                    "valueType": "text",
+                    "value": "Hydrogen Fuel Cell Pilot Program",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    },
+                    "note": "§"
+                  },
+                  {
+                    "id": "c_mluz59nc2af73b",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 1500000,
+                      "format": "it-IT",
+                      "unit": "$"
+                    },
+                    "criticality": {
+                      "level": "critical",
+                      "reason": "Financial data point"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nc8dad03",
+                "type": "calculated",
+                "cells": [
+                  {
+                    "id": "c_mluz59nc84559e",
+                    "valueType": "text",
+                    "value": "Total Mobility Investments",
+                    "type": "total",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Total label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nc38563c",
+                    "valueType": "formula",
+                    "formula": "= {c_mluz59ncca2cef} + {c_mluz59nc2af73b}",
+                    "value": {
+                      "format": "it-IT",
+                      "unit": "$"
+                    },
+                    "type": "total",
+                    "criticality": {
+                      "level": "critical",
+                      "reason": "Calculated subtotal"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nc2402bf",
+                "cells": [
+                  {
+                    "id": "c_mluz59nc8aec1e",
+                    "valueType": "text",
+                    "value": "Green Building Retrofits",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Total label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nc07ba15",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 6300000,
+                      "format": "it-IT",
+                      "unit": "$"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Financial data point"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nc83fa36",
+                "type": "calculated",
+                "cells": [
+                  {
+                    "id": "c_mluz59nc1b228e",
+                    "valueType": "text",
+                    "value": "Total Facility Investments",
+                    "type": "total",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Total label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nc8525a8",
+                    "valueType": "formula",
+                    "formula": "= {c_mluz59nc07ba15}",
+                    "value": {
+                      "format": "it-IT",
+                      "unit": "$"
+                    },
+                    "type": "total",
+                    "criticality": {
+                      "level": "critical",
+                      "reason": "Calculated subtotal"
+                    }
+                  }
+                ]
+              }
+            ],
+            "footnotes": {
+              "§": "Pilot program conducted in collaboration with three regional logistics partners; full commercial rollout planned for 2026 subject to performance review."
+            },
+            "description": "This table details capital investments in clean energy, green mobility, and facility sustainability upgrades during fiscal year 2024, expressed in US dollars."
+          },
+          "width": "half"
+        }
+      ]
+    }
+  ]
+}

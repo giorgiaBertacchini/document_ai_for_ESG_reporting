@@ -1,0 +1,402 @@
+{
+  "doc_id": "ESG-2024-025",
+  "file_name": "diversity_equity_inclusion_dashboard_2024.pdf",
+  "doc_category": "Sustainability_Report",
+  "language": "en",
+  "structure_type": 1,
+  "structure_name": "Title-Subtitle-Text-Table-Text",
+  "content": [
+    {
+      "id": "title_0",
+      "type": "title",
+      "text": "Diversity, Equity & Inclusion Dashboard 2024"
+    },
+    {
+      "id": "subtitle_1",
+      "type": "subtitle",
+      "text": "Workforce Representation, Pay Equity, and Inclusion Programme Performance"
+    },
+    {
+      "id": "narrative_2",
+      "type": "narrative",
+      "text": "This dashboard provides a comprehensive overview of our Diversity, Equity, and Inclusion (DEI) performance across all dimensions tracked under our 2022–2027 People Strategy. Building an inclusive, representative workforce is a core pillar of our ESG agenda and a foundational element of long-term business resilience. In 2024, we achieved record levels of gender representation in senior leadership, with women now comprising 41% of our Executive Committee, up from 35% in 2022. Ethnic minority representation across all management grades reached 28%, supported by our targeted development programmes and inclusive recruitment practices. Our adjusted gender pay gap narrowed to 3.2%, reflecting the impact of our Pay Equity Review conducted biennially by independent consultants. This year, we launched three new inclusion initiatives: the Neurodiversity at Work programme, the Cross-Cultural Mentoring Exchange, and a revised Reasonable Adjustments Passport for employees with disabilities. Employee participation in inclusion training reached 94% globally, and our annual Inclusion Index survey recorded an all-time high satisfaction score of 78 out of 100. We continue to hold ourselves publicly accountable through our Inclusion Commitments Charter, which is reviewed and reaffirmed by the Board annually."
+    },
+    {
+      "id": "table_3",
+      "type": "table",
+      "table_source": "table_5_mluyqwni.json",
+      "table_data": {
+        "title": "",
+        "columns": [
+          {
+            "id": "col_mluyqwnf463158",
+            "label": "Programme Name"
+          },
+          {
+            "id": "col_mluyqwnfdf09e5",
+            "label": "Trend"
+          },
+          {
+            "id": "col_mluyqwnfb0ebd0",
+            "label": "Target Achieved"
+          },
+          {
+            "id": "col_mluyqwnff73071",
+            "label": "Annual Investment (USD)"
+          }
+        ],
+        "rows": [
+          {
+            "id": "r_mluyqwnf4668f2",
+            "cells": [
+              {
+                "id": "c_mluyqwnf46cf65",
+                "valueType": "text",
+                "value": "Gender Representation in Leadership",
+                "type": "label",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Element identifier"
+                }
+              },
+              {
+                "id": "c_mluyqwnf27c61e",
+                "valueType": "icon",
+                "value": "growth",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Visual indicator"
+                }
+              },
+              {
+                "id": "c_mluyqwnf44c2b4",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Status indicator"
+                }
+              },
+              {
+                "id": "c_mluyqwnf6a76de",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 4200000.0,
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Financial data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqwnf088a9a",
+            "cells": [
+              {
+                "id": "c_mluyqwnf6fe50c",
+                "valueType": "text",
+                "value": "Ethnic Minority Advancement Programme",
+                "type": "label",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Element identifier"
+                }
+              },
+              {
+                "id": "c_mluyqwnf21e1a4",
+                "valueType": "icon",
+                "value": "growth",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Visual indicator"
+                }
+              },
+              {
+                "id": "c_mluyqwnf4d92a4",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Status indicator"
+                }
+              },
+              {
+                "id": "c_mluyqwnf133160",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 3750000.0,
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqwnff71691",
+            "cells": [
+              {
+                "id": "c_mluyqwnf1d7bdd",
+                "valueType": "text",
+                "value": "Pay Equity Review & Remediation",
+                "type": "label",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Element identifier"
+                }
+              },
+              {
+                "id": "c_mluyqwnfb814c2",
+                "valueType": "icon",
+                "value": "flat",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Visual indicator"
+                }
+              },
+              {
+                "id": "c_mluyqwnf371f03",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Status indicator"
+                }
+              },
+              {
+                "id": "c_mluyqwnf544e51",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 2900000.0,
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Financial data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "t287",
+            "type": "calculated",
+            "cells": [
+              {
+                "id": "t287_col_mluyqwnf463158_mluyqwnf87891b",
+                "valueType": "text",
+                "value": "Core Programmes Subtotal",
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Total label"
+                }
+              },
+              {
+                "id": "t287_col_mluyqwnfdf09e5_mluyqwnffdd842",
+                "valueType": "icon",
+                "value": "growth",
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Visual indicator"
+                }
+              },
+              {
+                "id": "t287_col_mluyqwnfb0ebd0_mluyqwnf0fea97",
+                "valueType": "formula",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Boolean sum formula"
+                },
+                "formula": "= IF({c_mluyqwnf44c2b4}, 1, 0) + IF({c_mluyqwnf4d92a4}, 1, 0) + IF({c_mluyqwnf371f03}, 1, 0)"
+              },
+              {
+                "id": "t287_col_mluyqwnff73071_mluyqwnfd645a7",
+                "valueType": "formula",
+                "formula": "= {c_mluyqwnf6a76de} + {c_mluyqwnf133160} + {c_mluyqwnf544e51}",
+                "value": {
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Boolean sum formula"
+                }
+              }
+            ]
+          },
+          {
+            "id": "s618",
+            "cells": [
+              {
+                "id": "s618_col_mluyqwnf463158_mluyqwnff58017",
+                "valueType": "text",
+                "value": "Neurodiversity at Work Initiative",
+                "type": "label",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Row label"
+                },
+                "note": "‡"
+              },
+              {
+                "id": "s618_col_mluyqwnfdf09e5_mluyqwng3e978e",
+                "valueType": "icon",
+                "value": "flat",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Visual indicator"
+                }
+              },
+              {
+                "id": "s618_col_mluyqwnfb0ebd0_mluyqwng1db5dd",
+                "valueType": "boolean",
+                "value": false,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Status indicator"
+                }
+              },
+              {
+                "id": "s618_col_mluyqwnff73071_mluyqwng40d572",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 1100000.0,
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "s583",
+            "cells": [
+              {
+                "id": "s583_col_mluyqwnf463158_mluyqwng269cb2",
+                "valueType": "text",
+                "value": "Cross-Cultural Mentoring Exchange",
+                "type": "label",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "s583_col_mluyqwnfdf09e5_mluyqwng64d1d9",
+                "valueType": "icon",
+                "value": "growth",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Visual indicator"
+                }
+              },
+              {
+                "id": "s583_col_mluyqwnfb0ebd0_mluyqwngfa2e73",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Status indicator"
+                }
+              },
+              {
+                "id": "s583_col_mluyqwnff73071_mluyqwng7bf209",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 850000.0,
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "t153",
+            "type": "calculated",
+            "cells": [
+              {
+                "id": "t153_col_mluyqwnf463158_mluyqwnh01fa92",
+                "valueType": "text",
+                "value": "Supplementary Programmes Subtotal",
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Total label"
+                }
+              },
+              {
+                "id": "t153_col_mluyqwnfdf09e5_mluyqwnh3d71a8",
+                "valueType": "icon",
+                "value": "growth",
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Visual indicator"
+                }
+              },
+              {
+                "id": "t153_col_mluyqwnfb0ebd0_mluyqwnhe653a6",
+                "valueType": "formula",
+                "formula": "= IF({s618_col_mluyqwnfb0ebd0_mluyqwng1db5dd}, 1, 0) + IF({s583_col_mluyqwnfb0ebd0_mluyqwngfa2e73}, 1, 0)",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Boolean sum formula"
+                }
+              },
+              {
+                "id": "t153_col_mluyqwnff73071_mluyqwnhb21367",
+                "valueType": "formula",
+                "formula": "= {s618_col_mluyqwnff73071_mluyqwng40d572} + {s583_col_mluyqwnff73071_mluyqwng7bf209}",
+                "value": {
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Calculated subtotal"
+                }
+              }
+            ]
+          }
+        ],
+        "footnotes": {
+          "‡": "The Neurodiversity at Work Initiative was launched in Q3 2024 and is currently in its pilot phase across three regional offices; full global rollout is targeted for H1 2025, at which point annual targets will be formally established."
+        },
+        "description": "This table tracks the status, achievement, and financial investment across active DEI programmes, split into core workforce representation initiatives and supplementary inclusion programmes with formula-driven totals."
+      },
+      "width": "full"
+    },
+    {
+      "id": "narrative_4",
+      "type": "narrative",
+      "text": "The performance data presented in this dashboard reflects meaningful progress across our core DEI dimensions while also highlighting areas where further acceleration is required. Our three core workforce representation programmes — gender leadership parity, ethnic minority advancement, and pay equity remediation — all achieved their 2024 targets, demonstrating the effectiveness of sustained, structured investment in inclusion infrastructure. The aggregate investment of approximately $10.85 million in core programmes represents a 14% year-over-year increase and is expected to grow further as we expand scope in 2025. The Neurodiversity at Work Initiative, while not yet meeting its first-year targets given its mid-year launch, has already generated strong employee engagement signals, with 1,200 employees voluntarily registering for neurodiversity awareness training in its first quarter of availability. The Cross-Cultural Mentoring Exchange surpassed its participation target, pairing 840 mentor–mentee relationships across 22 countries. Looking ahead, we will introduce two new supplementary DEI programmes in 2025 focused on socioeconomic background inclusion and LGBTQ+ leadership visibility, further broadening the scope of our People Strategy commitments."
+    }
+  ]
+}

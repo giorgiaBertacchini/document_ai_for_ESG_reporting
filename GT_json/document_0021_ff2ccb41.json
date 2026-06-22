@@ -1,0 +1,960 @@
+{
+  "doc_id": "ESG-2024-021",
+  "file_name": "esg_portfolio_allocation_2024.pdf",
+  "doc_category": "Financial_Report",
+  "language": "en",
+  "structure_type": 3,
+  "structure_name": "Title-Subtitle-TextTable-Table",
+  "content": [
+    {
+      "id": "title_0",
+      "type": "title",
+      "text": "ESG Portfolio Allocation & Investment Performance Report 2024"
+    },
+    {
+      "id": "subtitle_1",
+      "type": "subtitle",
+      "text": "Annual Breakdown of ESG-Aligned Capital Deployment by Theme and Asset Class"
+    },
+    {
+      "id": "text_table_sidebyside_2",
+      "type": "text_table_sidebyside",
+      "narrative": "GlobeCorp's ESG-aligned investment portfolio reflects a deliberate strategy to deploy capital across green bonds, sustainability-linked instruments, and impact equity, in support of our long-term sustainability financing targets. Total ESG assets under management reached $347 million at year-end FY2024, representing a 22% increase over FY2023 and reflecting strong institutional demand for credible transition finance instruments. Green bonds constitute the largest allocation, funding renewable energy installations, sustainable building certifications, and clean transportation infrastructure across our operating geographies. Sustainability-linked loans are structured with performance covenants tied to emissions intensity reduction, renewable electricity procurement, and gender diversity milestones at the executive level. The impact equity segment is concentrated in listed companies with independently verified positive environmental or social outcomes, assessed against the GlobeCorp ESG Materiality Framework. A dedicated ESG Risk and Governance Reserve ensures sufficient liquidity for ongoing reporting, assurance, and stakeholder engagement obligations. All portfolio instruments are assessed annually for alignment with the EU Taxonomy, ICMA Green Bond Principles, and the Loan Market Association's Sustainability-Linked Loan Principles.",
+      "table_source": "table_4_mluz59nc.json",
+      "table_data": {
+        "title": "",
+        "columns": [
+          {
+            "id": "col_mluz59nc7b48ab",
+            "label": "Instrument Category"
+          },
+          {
+            "id": "col_mluz59nc9fc4d0",
+            "label": "Allocated Value (USD)"
+          }
+        ],
+        "rows": [
+          {
+            "id": "r_mluz59ncb71207",
+            "cells": [
+              {
+                "id": "c_mluz59ncbaf6a3",
+                "valueType": "text",
+                "value": "Green Bonds Issued",
+                "type": "label",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluz59nc6388f4",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 95000000,
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluz59nca0f0e4",
+            "cells": [
+              {
+                "id": "c_mluz59nce14e57",
+                "valueType": "text",
+                "value": "Sustainability-Linked Loans",
+                "type": "label",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluz59nce01ca3",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 128000000,
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Financial data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluz59nc9941ff",
+            "cells": [
+              {
+                "id": "c_mluz59nc5987ea",
+                "valueType": "text",
+                "value": "ESG Index Fund Holdings",
+                "type": "label",
+                "note": "*",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Row label with note"
+                }
+              },
+              {
+                "id": "c_mluz59nc857dbc",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 52000000,
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluz59nc1def6f",
+            "type": "calculated",
+            "cells": [
+              {
+                "id": "c_mluz59nc9eddf7",
+                "valueType": "text",
+                "value": "Total Fixed Income & Fund Instruments",
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Total label"
+                }
+              },
+              {
+                "id": "c_mluz59ncb063c2",
+                "valueType": "formula",
+                "formula": "= {c_mluz59nc6388f4} + {c_mluz59nce01ca3} + {c_mluz59nc857dbc}",
+                "value": {
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Calculated subtotal"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluz59nc6b3a75",
+            "cells": [
+              {
+                "id": "c_mluz59nc4035ec",
+                "valueType": "text",
+                "value": "Impact Investing — Equity",
+                "type": "label",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluz59ncca2cef",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 35000000,
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluz59ncf6e28b",
+            "cells": [
+              {
+                "id": "c_mluz59nc7edafa",
+                "valueType": "text",
+                "value": "Climate Transition Thematic Funds",
+                "type": "label",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Row label"
+                },
+                "note": "§"
+              },
+              {
+                "id": "c_mluz59nc2af73b",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 25000000,
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Financial data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluz59nc8dad03",
+            "type": "calculated",
+            "cells": [
+              {
+                "id": "c_mluz59nc84559e",
+                "valueType": "text",
+                "value": "Total Equity & Thematic Instruments",
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Total label"
+                }
+              },
+              {
+                "id": "c_mluz59nc38563c",
+                "valueType": "formula",
+                "formula": "= {c_mluz59ncca2cef} + {c_mluz59nc2af73b}",
+                "value": {
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Calculated subtotal"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluz59nc2402bf",
+            "cells": [
+              {
+                "id": "c_mluz59nc8aec1e",
+                "valueType": "text",
+                "value": "ESG Risk & Governance Reserve",
+                "type": "label",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Total label"
+                }
+              },
+              {
+                "id": "c_mluz59nc07ba15",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 12000000,
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluz59nc83fa36",
+            "type": "calculated",
+            "cells": [
+              {
+                "id": "c_mluz59nc1b228e",
+                "valueType": "text",
+                "value": "Total Reserve Allocation",
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Total label"
+                }
+              },
+              {
+                "id": "c_mluz59nc8525a8",
+                "valueType": "formula",
+                "formula": "= {c_mluz59nc07ba15}",
+                "value": {
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Calculated subtotal"
+                }
+              }
+            ]
+          }
+        ],
+        "footnotes": {
+          "§": "Includes thematic funds focused on clean energy transition, sustainable infrastructure, and climate adaptation technologies"
+        },
+        "description": "Breakdown of GlobeCorp's ESG-aligned investment instruments by category, including green bonds, sustainability-linked loans, impact equity, and reserve allocations as of December 31, 2024."
+      },
+      "table_width": "half"
+    },
+    {
+      "id": "table_3",
+      "type": "table",
+      "table_source": "table_2_mluyqmmk.json",
+      "table_data": {
+        "title": "",
+        "columns": [
+          {
+            "id": "col_mluyqmmi7bfd7e",
+            "label": null
+          },
+          {
+            "id": "col_mluyqmmi7a211e",
+            "label": null
+          },
+          {
+            "id": "col_mluyqmmi275b16",
+            "label": null
+          },
+          {
+            "id": "col_mluyqmmi330dc4",
+            "label": null
+          }
+        ],
+        "headerRows": [
+          {
+            "cells": [
+              {
+                "id": "h_mluyqmmid99b59",
+                "label": "ESG Portfolio Allocation by Investment Theme (%)",
+                "colspan": 4
+              }
+            ]
+          }
+        ],
+        "rows": [
+          {
+            "id": "row_mluyqmmj089eb6",
+            "cells": [
+              {
+                "id": "c_mluyqmmi6f77a4",
+                "valueType": "formula",
+                "formula": "= {c_mluyqmmi5e9db9} + {c_mluyqmmi8aa941} + {c_mluyqmmia601f3}",
+                "value": {
+                  "format": "en-US",
+                  "unit": "%"
+                },
+                "type": "total",
+                "rowspan": 30,
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              },
+              {
+                "id": "c_mluyqmmi9f4802",
+                "valueType": "text",
+                "value": "Total ESG Portfolio Allocation",
+                "type": "header",
+                "colspan": 3,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Section header"
+                }
+              }
+            ]
+          },
+          {
+            "id": "row_mluyqmmjafab0b",
+            "cells": [
+              {
+                "id": "c_mluyqmmi5e9db9",
+                "valueType": "formula",
+                "formula": "= {c_mluyqmmi9d50c9} + {c_mluyqmmi127541} + {cattot_mluyqmmj99100e}",
+                "value": {
+                  "format": "en-US",
+                  "unit": "%"
+                },
+                "type": "total",
+                "rowspan": 25,
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              },
+              {
+                "id": "c_mluyqmmiae9757",
+                "valueType": "text",
+                "value": "Environmental Impact Investments",
+                "type": "header",
+                "colspan": 2,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Category header"
+                },
+                "note": "†"
+              }
+            ]
+          },
+          {
+            "id": "row_mluyqmmj120f29",
+            "cells": [
+              {
+                "id": "c_mluyqmmi9d50c9",
+                "valueType": "formula",
+                "formula": "= {c_mluyqmmi1c04dd} + {c_mluyqmmi611c51} + {c_mluyqmmid060ff}",
+                "value": {
+                  "format": "en-US",
+                  "unit": "%"
+                },
+                "type": "total",
+                "rowspan": 6,
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              },
+              {
+                "id": "c_mluyqmmi405c48",
+                "valueType": "text",
+                "value": "Solar Power",
+                "type": "label",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Field label"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqmmibb4f32",
+            "cells": [
+              {
+                "id": "c_mluyqmmi1c04dd",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 14.5,
+                  "format": "en-US",
+                  "unit": "%"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Measured value"
+                },
+                "note": "†"
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqmmib9bcc8",
+            "cells": [
+              {
+                "id": "c_mluyqmmi86aaf0",
+                "valueType": "text",
+                "value": "Wind Energy",
+                "type": "label",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Field label"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqmmi108fce",
+            "cells": [
+              {
+                "id": "c_mluyqmmi611c51",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 12.0,
+                  "format": "en-US",
+                  "unit": "%"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Measured value"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqmmi7267b8",
+            "cells": [
+              {
+                "id": "c_mluyqmmi6a6b7e",
+                "valueType": "text",
+                "value": "Hydroelectric Power",
+                "type": "label",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Field label"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqmmi4b975e",
+            "cells": [
+              {
+                "id": "c_mluyqmmid060ff",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 8.0,
+                  "format": "en-US",
+                  "unit": "%"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Measured value"
+                }
+              }
+            ]
+          },
+          {
+            "id": "row_mluyqmmj753235",
+            "cells": [
+              {
+                "id": "c_mluyqmmid7ef81",
+                "valueType": "text",
+                "value": "Energy Efficiency & Technology",
+                "type": "header",
+                "colspan": 2,
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Category header"
+                }
+              }
+            ]
+          },
+          {
+            "id": "row_mluyqmmj870179",
+            "cells": [
+              {
+                "id": "c_mluyqmmi127541",
+                "valueType": "formula",
+                "formula": "= {c_mluyqmmife5b1a} + {c_mluyqmmi1a73e2} + {c_mluyqmmieb0094} + {val_mluyqmmj972363}",
+                "value": {
+                  "format": "en-US",
+                  "unit": "%"
+                },
+                "type": "total",
+                "rowspan": 8,
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              },
+              {
+                "id": "c_mluyqmmibc6fb9",
+                "valueType": "text",
+                "value": "Buildings & Real Estate Retrofit",
+                "type": "label",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Field label"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqmmi6f9e3f",
+            "cells": [
+              {
+                "id": "c_mluyqmmife5b1a",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 6.5,
+                  "format": "en-US",
+                  "unit": "%"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Measured value"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqmmi8d83aa",
+            "cells": [
+              {
+                "id": "c_mluyqmmia8a325",
+                "valueType": "text",
+                "value": "Smart Grid Technology",
+                "type": "label",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Field label"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqmmif42c1f",
+            "cells": [
+              {
+                "id": "c_mluyqmmi1a73e2",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 4.8,
+                  "format": "en-US",
+                  "unit": "%"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Measured value"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqmmi283743",
+            "cells": [
+              {
+                "id": "c_mluyqmmi7d1bf0",
+                "valueType": "text",
+                "value": "Electric Vehicle Infrastructure",
+                "type": "label",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Field label"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqmmi8f9acc",
+            "cells": [
+              {
+                "id": "c_mluyqmmieb0094",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 3.7,
+                  "format": "en-US",
+                  "unit": "%"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Measured value"
+                }
+              }
+            ]
+          },
+          {
+            "id": "row_mluyqmmja07b8c",
+            "cells": [
+              {
+                "id": "lbl_mluyqmmj9bffe8",
+                "valueType": "text",
+                "value": "Green Data Centres",
+                "type": "label",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Descriptive field"
+                }
+              }
+            ]
+          },
+          {
+            "id": "row_mluyqmmj513bc1",
+            "cells": [
+              {
+                "id": "val_mluyqmmj972363",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 3.0,
+                  "format": "en-US",
+                  "unit": "%"
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Measured value"
+                }
+              }
+            ]
+          },
+          {
+            "id": "row_mluyqmmk0b609f",
+            "cells": [
+              {
+                "id": "cathdr_mluyqmmj16edee",
+                "valueType": "text",
+                "value": "Nature-Based Solutions",
+                "type": "header",
+                "colspan": 2,
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Descriptive field"
+                }
+              }
+            ]
+          },
+          {
+            "id": "row_mluyqmmk78724f",
+            "cells": [
+              {
+                "id": "cattot_mluyqmmj99100e",
+                "valueType": "formula",
+                "formula": "= {val_mluyqmmj4e5665} + {val_mluyqmmj51be71} + {val_mluyqmmj9b5701} + {val_mluyqmmjec4260}",
+                "value": {
+                  "format": "en-US",
+                  "unit": "%"
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                },
+                "rowspan": 8
+              },
+              {
+                "id": "lbl_mluyqmmj62d1db",
+                "valueType": "text",
+                "value": "Sustainable Forestry & Reforestation",
+                "type": "label",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Descriptive field"
+                }
+              }
+            ]
+          },
+          {
+            "id": "row_mluyqmmj7b4192",
+            "cells": [
+              {
+                "id": "val_mluyqmmj4e5665",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 3.0,
+                  "format": "en-US",
+                  "unit": "%"
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Measured value"
+                }
+              }
+            ]
+          },
+          {
+            "id": "row_mluyqmmj321a60",
+            "cells": [
+              {
+                "id": "lbl_mluyqmmj6285a5",
+                "valueType": "text",
+                "value": "Ocean & Coastal Conservation",
+                "type": "label",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Descriptive field"
+                }
+              }
+            ]
+          },
+          {
+            "id": "row_mluyqmmjed4158",
+            "cells": [
+              {
+                "id": "val_mluyqmmj51be71",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 2.5,
+                  "format": "en-US",
+                  "unit": "%"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Measured value"
+                }
+              }
+            ]
+          },
+          {
+            "id": "row_mluyqmmj9c25df",
+            "cells": [
+              {
+                "id": "lbl_mluyqmmjdbdba9",
+                "valueType": "text",
+                "value": "Biodiversity & Habitat Credits",
+                "type": "label",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Descriptive field"
+                }
+              }
+            ]
+          },
+          {
+            "id": "row_mluyqmmj5f2ee0",
+            "cells": [
+              {
+                "id": "val_mluyqmmj9b5701",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 2.0,
+                  "format": "en-US",
+                  "unit": "%"
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Measured value"
+                }
+              }
+            ]
+          },
+          {
+            "id": "row_mluyqmmj47f564",
+            "cells": [
+              {
+                "id": "lbl_mluyqmmjf00d0f",
+                "valueType": "text",
+                "value": "Carbon Sequestration Projects",
+                "type": "label",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Descriptive field"
+                }
+              }
+            ]
+          },
+          {
+            "id": "row_mluyqmmj5f85ae",
+            "cells": [
+              {
+                "id": "val_mluyqmmjec4260",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 1.5,
+                  "format": "en-US",
+                  "unit": "%"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Measured value"
+                }
+              }
+            ]
+          },
+          {
+            "id": "row_mluyqmmk4fd3c6",
+            "cells": [
+              {
+                "id": "c_mluyqmmi6fa159",
+                "valueType": "text",
+                "value": "Social Impact Investments",
+                "type": "header",
+                "colspan": 3,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Section header"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqmmi488764",
+            "cells": [
+              {
+                "id": "c_mluyqmmi8aa941",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 22.0,
+                  "format": "en-US",
+                  "unit": "%"
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Social dimension score"
+                }
+              },
+              {
+                "id": "c_mluyqmmi3088bf",
+                "valueType": "text",
+                "value": "Green & Social Bond Programmes",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Empty"
+                }
+              },
+              {
+                "id": "c_mluyqmmibb1b48",
+                "valueType": "text",
+                "value": "Includes ESG-linked credit and community development finance instruments",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Empty"
+                }
+              }
+            ]
+          },
+          {
+            "id": "row_mluyqmmk2433fe",
+            "cells": [
+              {
+                "id": "c_mluyqmmi7eaf45",
+                "valueType": "text",
+                "value": "Governance & Compliance Investments",
+                "type": "header",
+                "colspan": 3,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Section header"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqmmi0aa3fe",
+            "cells": [
+              {
+                "id": "c_mluyqmmia601f3",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 16.5,
+                  "format": "en-US",
+                  "unit": "%"
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Governance dimension score"
+                }
+              },
+              {
+                "id": "c_mluyqmmi669955",
+                "valueType": "text",
+                "value": "Board & Enterprise Risk Management Funds",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Empty"
+                }
+              },
+              {
+                "id": "c_mluyqmmj4411c9",
+                "valueType": "text",
+                "value": "Includes audit infrastructure, compliance systems, and ESG assurance reserves",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Empty"
+                }
+              }
+            ]
+          }
+        ],
+        "footnotes": {
+          "†": "Environmental investments include both direct asset holdings and fund-based exposures; figures reflect fair value as a proportion of total ESG portfolio"
+        },
+        "description": "Percentage breakdown of total ESG portfolio allocation across environmental, social, and governance investment themes, with granular sub-category detail for environmental investments."
+      },
+      "width": "full"
+    }
+  ]
+}

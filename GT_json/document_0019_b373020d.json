@@ -1,0 +1,901 @@
+{
+  "doc_id": "ESG-2024-019",
+  "file_name": "emissions_energy_asset_report_2024.pdf",
+  "doc_category": "Sustainability_Report",
+  "language": "en",
+  "structure_type": 2,
+  "structure_name": "Title-Text-TablePair-Text-TablePair",
+  "content": [
+    {
+      "id": "title_0",
+      "type": "title",
+      "text": "Greenhouse Gas Emissions & Clean Energy Asset Report 2024"
+    },
+    {
+      "id": "narrative_1",
+      "type": "narrative",
+      "text": "GlobeCorp's greenhouse gas emissions profile reflects the complexity of managing decarbonization across diverse industrial and commercial operations. In fiscal year 2024, total Scope 1 direct emissions reached 2.4 million metric tons of CO₂ equivalent (MtCO₂e), a 4.2% increase driven by expanded manufacturing capacity in Southeast Asia. Scope 2 market-based emissions declined by 11.8% to 1.1 MtCO₂e, underpinned by long-term renewable power purchase agreements (PPAs) covering 68% of total electricity consumption across our global portfolio. Scope 3 value chain emissions remained broadly stable at 8.7 MtCO₂e, as logistics efficiency improvements offset rising customer-use phase emissions from a growing product user base. Our Science-Based Target, validated by the SBTi, commits GlobeCorp to a 42% absolute reduction in Scope 1 and 2 emissions by 2030 against a 2019 baseline. Clean energy capital expenditure reached $61 million in FY2024, supporting new solar and wind installations in Australia, Germany, and California. Battery storage capacity grew by 34%, and our clean energy asset base on the balance sheet reached $136.3 million at year-end. Carbon offset procurement was aligned with Gold Standard and Verified Carbon Standard criteria, prioritising nature-based solutions including reforestation and improved forest management. Full TCFD-aligned disclosure was maintained for the fourth consecutive year, and the company retained its CDP A-List rating for climate transparency."
+    },
+    {
+      "id": "table_pair_2",
+      "type": "table_pair",
+      "tables": [
+        {
+          "table_source": "table_4_mluz59nm.json",
+          "table_data": {
+            "title": "",
+            "columns": [
+              {
+                "id": "col_mluz59nm1aa585",
+                "label": "Expenditure Category"
+              },
+              {
+                "id": "col_mluz59nmf0db23",
+                "label": "FY2024 Amount (USD)"
+              }
+            ],
+            "rows": [
+              {
+                "id": "r_mluz59nm77c545",
+                "cells": [
+                  {
+                    "id": "c_mluz59nmb24a2a",
+                    "valueType": "text",
+                    "value": "Direct Carbon Compliance Costs",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    },
+                    "note": "‡"
+                  },
+                  {
+                    "id": "c_mluz59nmc1b92d",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 12500000,
+                      "format": "en-US",
+                      "unit": "$"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Financial data point"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nmbe167b",
+                "cells": [
+                  {
+                    "id": "c_mluz59nm77cfb6",
+                    "valueType": "text",
+                    "value": "Scope 2 Electricity Procurement Costs",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nm4a0430",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 8300000,
+                      "format": "en-US",
+                      "unit": "$"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Financial data point"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nm378684",
+                "type": "calculated",
+                "cells": [
+                  {
+                    "id": "c_mluz59nm4b31e1",
+                    "valueType": "text",
+                    "value": "Total Carbon & Energy Costs",
+                    "type": "total",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Total label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nmd0a876",
+                    "valueType": "formula",
+                    "formula": "= {c_mluz59nmc1b92d} + {c_mluz59nm4a0430}",
+                    "value": {
+                      "format": "en-US",
+                      "unit": "$"
+                    },
+                    "type": "total",
+                    "criticality": {
+                      "level": "critical",
+                      "reason": "Calculated subtotal"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nm2a9e5c",
+                "cells": [
+                  {
+                    "id": "c_mluz59nmcfa558",
+                    "valueType": "text",
+                    "value": "Renewable Energy Capital Expenditure",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nm635cb5",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 22000000,
+                      "format": "en-US",
+                      "unit": "$"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Financial data point"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nmb96add",
+                "cells": [
+                  {
+                    "id": "c_mluz59nm01a03b",
+                    "valueType": "text",
+                    "value": "Energy Efficiency Retrofit Programs",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nmb2299c",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 9500000,
+                      "format": "en-US",
+                      "unit": "$"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Financial data point"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nm1e5b87",
+                "cells": [
+                  {
+                    "id": "c_mluz59nm28bd31",
+                    "valueType": "text",
+                    "value": "Carbon Offset Purchases",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Total label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nm7039c3",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 6200000,
+                      "format": "en-US",
+                      "unit": "$"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Financial data point"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nm3365f1",
+                "type": "calculated",
+                "cells": [
+                  {
+                    "id": "c_mluz59nm34d364",
+                    "valueType": "text",
+                    "value": "Total Clean Energy Investment",
+                    "type": "total",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Total label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nm5f1289",
+                    "valueType": "formula",
+                    "formula": "= {c_mluz59nm635cb5} + {c_mluz59nmb2299c} + {c_mluz59nm7039c3}",
+                    "value": {
+                      "format": "en-US",
+                      "unit": "$"
+                    },
+                    "type": "total",
+                    "criticality": {
+                      "level": "critical",
+                      "reason": "Calculated subtotal"
+                    }
+                  }
+                ]
+              }
+            ],
+            "footnotes": {
+              "‡": "Includes emissions allowance purchase costs under the EU Emissions Trading System (EU ETS) and equivalent regional carbon pricing schemes"
+            },
+            "description": "Summary of carbon compliance costs and clean energy investment expenditures for fiscal year 2024, expressed in USD using European number formatting."
+          },
+          "width": "half"
+        },
+        {
+          "table_source": "table_4_mluz59nc.json",
+          "table_data": {
+            "title": "",
+            "columns": [
+              {
+                "id": "col_mluz59nc7b48ab",
+                "label": "Asset Category"
+              },
+              {
+                "id": "col_mluz59nc9fc4d0",
+                "label": "Book Value (USD)"
+              }
+            ],
+            "rows": [
+              {
+                "id": "r_mluz59ncb71207",
+                "cells": [
+                  {
+                    "id": "c_mluz59ncbaf6a3",
+                    "valueType": "text",
+                    "value": "Solar Power Installations",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nc6388f4",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 48500000,
+                      "format": "en-US",
+                      "unit": "$"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Financial data point"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nca0f0e4",
+                "cells": [
+                  {
+                    "id": "c_mluz59nce14e57",
+                    "valueType": "text",
+                    "value": "Wind Turbine Assets",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nce01ca3",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 35200000,
+                      "format": "en-US",
+                      "unit": "$"
+                    },
+                    "criticality": {
+                      "level": "critical",
+                      "reason": "Financial data point"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nc9941ff",
+                "cells": [
+                  {
+                    "id": "c_mluz59nc5987ea",
+                    "valueType": "text",
+                    "value": "Hydroelectric Infrastructure",
+                    "type": "label",
+                    "note": "*",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Row label with note"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nc857dbc",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 21800000,
+                      "format": "en-US",
+                      "unit": "$"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Financial data point"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nc1def6f",
+                "type": "calculated",
+                "cells": [
+                  {
+                    "id": "c_mluz59nc9eddf7",
+                    "valueType": "text",
+                    "value": "Total Renewable Energy Assets",
+                    "type": "total",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Total label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59ncb063c2",
+                    "valueType": "formula",
+                    "formula": "= {c_mluz59nc6388f4} + {c_mluz59nce01ca3} + {c_mluz59nc857dbc}",
+                    "value": {
+                      "format": "en-US",
+                      "unit": "$"
+                    },
+                    "type": "total",
+                    "criticality": {
+                      "level": "critical",
+                      "reason": "Calculated subtotal"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nc6b3a75",
+                "cells": [
+                  {
+                    "id": "c_mluz59nc4035ec",
+                    "valueType": "text",
+                    "value": "Battery Storage Systems",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59ncca2cef",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 14500000,
+                      "format": "en-US",
+                      "unit": "$"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Financial data point"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59ncf6e28b",
+                "cells": [
+                  {
+                    "id": "c_mluz59nc7edafa",
+                    "valueType": "text",
+                    "value": "Smart Grid & AI-Enabled Infrastructure",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    },
+                    "note": "§"
+                  },
+                  {
+                    "id": "c_mluz59nc2af73b",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 9800000,
+                      "format": "en-US",
+                      "unit": "$"
+                    },
+                    "criticality": {
+                      "level": "critical",
+                      "reason": "Financial data point"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nc8dad03",
+                "type": "calculated",
+                "cells": [
+                  {
+                    "id": "c_mluz59nc84559e",
+                    "valueType": "text",
+                    "value": "Total Storage & Grid Assets",
+                    "type": "total",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Total label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nc38563c",
+                    "valueType": "formula",
+                    "formula": "= {c_mluz59ncca2cef} + {c_mluz59nc2af73b}",
+                    "value": {
+                      "format": "en-US",
+                      "unit": "$"
+                    },
+                    "type": "total",
+                    "criticality": {
+                      "level": "critical",
+                      "reason": "Calculated subtotal"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nc2402bf",
+                "cells": [
+                  {
+                    "id": "c_mluz59nc8aec1e",
+                    "valueType": "text",
+                    "value": "Carbon Credits Portfolio",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Total label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nc07ba15",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 6300000,
+                      "format": "en-US",
+                      "unit": "$"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Financial data point"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nc83fa36",
+                "type": "calculated",
+                "cells": [
+                  {
+                    "id": "c_mluz59nc1b228e",
+                    "valueType": "text",
+                    "value": "Total Carbon Assets",
+                    "type": "total",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Total label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nc8525a8",
+                    "valueType": "formula",
+                    "formula": "= {c_mluz59nc07ba15}",
+                    "value": {
+                      "format": "en-US",
+                      "unit": "$"
+                    },
+                    "type": "total",
+                    "criticality": {
+                      "level": "critical",
+                      "reason": "Calculated subtotal"
+                    }
+                  }
+                ]
+              }
+            ],
+            "footnotes": {
+              "§": "Includes investments in AI-enabled grid optimisation platforms and demand response management technology deployed across six markets"
+            },
+            "description": "Book value of renewable energy assets, storage infrastructure, and carbon credit holdings on the GlobeCorp balance sheet as of December 31, 2024."
+          },
+          "width": "half"
+        }
+      ]
+    },
+    {
+      "id": "narrative_3",
+      "type": "narrative",
+      "text": "Our emissions reduction trajectory is supported by a multi-year decarbonisation investment plan prioritising scalable renewable energy deployment and deep energy efficiency improvements across our real estate and operational footprint. In FY2024, renewable electricity accounted for 68% of total purchased power, up from 54% in FY2023. Our green building portfolio expanded with the certification of three new LEED Platinum facilities, contributing to a 9% reduction in energy intensity per square metre. The carbon offset portfolio was actively managed against Gold Standard and VCS criteria, with a growing focus on nature-based solutions including reforestation and improved forest management projects across South America and Southeast Asia. Looking ahead, Scope 1 emissions are forecast to decline as we progress a fleet electrification programme targeting 80% of our light vehicle fleet by 2027, and complete the conversion of two coal-fired process boilers to low-carbon alternatives by FY2026. Scope 3 engagement with our top 50 suppliers through our Supplier Sustainability Charter, launched in Q1 2025, is expected to yield measurable value chain reductions by 2026. Our transition finance strategy aligns with the EU Taxonomy and ICMA Green Bond Principles, ensuring that capital flows support verified environmental objectives across all three ESG dimensions."
+    },
+    {
+      "id": "table_pair_4",
+      "type": "table_pair",
+      "tables": [
+        {
+          "table_source": "table_5_mluyqwoh.json",
+          "table_data": {
+            "title": "",
+            "columns": [
+              {
+                "id": "col_mluyqwog1b587f",
+                "label": "Emissions Category"
+              },
+              {
+                "id": "col_mluyqwog019333",
+                "label": "Trend"
+              },
+              {
+                "id": "col_mluyqwog347cf4",
+                "label": "Performance Commentary"
+              }
+            ],
+            "rows": [
+              {
+                "id": "r_mluyqwog087a88",
+                "cells": [
+                  {
+                    "id": "c_mluyqwoga21522",
+                    "valueType": "text",
+                    "value": "Scope 1 — Direct Emissions",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Element identifier"
+                    }
+                  },
+                  {
+                    "id": "c_mluyqwog9b7aa2",
+                    "valueType": "icon",
+                    "value": "growth",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  },
+                  {
+                    "id": "c_mluyqwogf66019",
+                    "valueType": "text",
+                    "value": "Increased 4.2% due to expanded manufacturing operations in Southeast Asia; fleet electrification programme initiated",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Text field"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluyqwog66006e",
+                "cells": [
+                  {
+                    "id": "c_mluyqwog61ec13",
+                    "valueType": "text",
+                    "value": "Scope 2 — Purchased Energy Emissions",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Element identifier"
+                    }
+                  },
+                  {
+                    "id": "c_mluyqwog7c0d24",
+                    "valueType": "icon",
+                    "value": "decline",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  },
+                  {
+                    "id": "c_mluyqwogcdf873",
+                    "valueType": "text",
+                    "value": "Reduced 11.8% through new renewable PPAs covering 68% of electricity demand across global portfolio",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Text field"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r234",
+                "cells": [
+                  {
+                    "id": "r234_col_mluyqwog1b587f_mluyqwogfbfdbe",
+                    "valueType": "text",
+                    "value": "Scope 3 — Value Chain Emissions",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "r234_col_mluyqwog019333_mluyqwog4711b5",
+                    "valueType": "icon",
+                    "value": "flat",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Visual indicator"
+                    }
+                  },
+                  {
+                    "id": "r234_col_mluyqwog347cf4_mluyqwog864b93",
+                    "valueType": "text",
+                    "value": "Broadly stable; logistics efficiency gains offset rising customer-use phase emissions from growing user base",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Text field"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "t189",
+                "type": "calculated",
+                "cells": [
+                  {
+                    "id": "t189_col_mluyqwog1b587f_mluyqwog89e8bb",
+                    "valueType": "text",
+                    "value": "Overall GHG Emissions Status",
+                    "type": "total",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Total label"
+                    }
+                  },
+                  {
+                    "id": "t189_col_mluyqwog019333_mluyqwog842a9c",
+                    "valueType": "icon",
+                    "value": "flat",
+                    "type": "total",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Visual indicator"
+                    },
+                    "note": "†"
+                  },
+                  {
+                    "id": "t189_col_mluyqwog347cf4_mluyqwog8bb7e7",
+                    "valueType": "text",
+                    "value": "Net emissions broadly flat; trajectory remains aligned with validated SBTi 2030 reduction pathway",
+                    "type": "total",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Converted total label"
+                    }
+                  }
+                ]
+              }
+            ],
+            "footnotes": {
+              "†": "Overall trend reflects scope-weighted average; Scope 3 estimated using a spend-based methodology consistent with GHG Protocol guidance"
+            },
+            "description": "Qualitative assessment of GHG emissions trends across Scope 1, 2, and 3, with commentary on key performance drivers for FY2024."
+          },
+          "width": "half"
+        },
+        {
+          "table_source": "table_5_mluyqwoq.json",
+          "table_data": {
+            "title": "",
+            "columns": [
+              {
+                "id": "col_mluyqwopa7db42",
+                "label": "Climate Commitment"
+              },
+              {
+                "id": "col_mluyqwop469b8e",
+                "label": "Status"
+              },
+              {
+                "id": "col_mluyqwopada95d",
+                "label": "Externally Verified"
+              }
+            ],
+            "rows": [
+              {
+                "id": "r_mluyqwop98a472",
+                "cells": [
+                  {
+                    "id": "c_mluyqwopb80635",
+                    "valueType": "text",
+                    "value": "Science-Based Targets Initiative (SBTi)",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Element identifier"
+                    }
+                  },
+                  {
+                    "id": "c_mluyqwop51a41a",
+                    "valueType": "icon",
+                    "value": "check",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  },
+                  {
+                    "id": "c_mluyqwop324437",
+                    "valueType": "boolean",
+                    "value": true,
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Presence status"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluyqwop281a95",
+                "cells": [
+                  {
+                    "id": "c_mluyqwop132eb6",
+                    "valueType": "text",
+                    "value": "Net Zero by 2050 Pledge",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Element identifier"
+                    }
+                  },
+                  {
+                    "id": "c_mluyqwop725ffe",
+                    "valueType": "icon",
+                    "value": "check",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  },
+                  {
+                    "id": "c_mluyqwopef780e",
+                    "valueType": "boolean",
+                    "value": true,
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Presence status"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluyqwop5ea9a4",
+                "cells": [
+                  {
+                    "id": "c_mluyqwop50c0fb",
+                    "valueType": "text",
+                    "value": "RE100 Renewable Energy Membership",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Element identifier"
+                    }
+                  },
+                  {
+                    "id": "c_mluyqwop6d4464",
+                    "valueType": "icon",
+                    "value": "pending",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    },
+                    "note": "*"
+                  },
+                  {
+                    "id": "c_mluyqwopad221e",
+                    "valueType": "boolean",
+                    "value": false,
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Presence status"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "s149",
+                "cells": [
+                  {
+                    "id": "s149_col_mluyqwopa7db42_mluyqwoqf9a929",
+                    "valueType": "text",
+                    "value": "CDP Climate Disclosure (A-List Rating)",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "s149_col_mluyqwop469b8e_mluyqwoq7cf400",
+                    "valueType": "icon",
+                    "value": "warning",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Visual indicator"
+                    },
+                    "note": "*"
+                  },
+                  {
+                    "id": "s149_col_mluyqwopada95d_mluyqwoq7beaef",
+                    "valueType": "boolean",
+                    "value": true,
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Status indicator"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r456",
+                "cells": [
+                  {
+                    "id": "r456_col_mluyqwopa7db42_mluyqwoq93ed6a",
+                    "valueType": "text",
+                    "value": "TCFD-Aligned Climate Reporting",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "r456_col_mluyqwop469b8e_mluyqwoq9a64d4",
+                    "valueType": "icon",
+                    "value": "check",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  },
+                  {
+                    "id": "r456_col_mluyqwopada95d_mluyqwoq6fb032",
+                    "valueType": "boolean",
+                    "value": true,
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Status indicator"
+                    }
+                  }
+                ]
+              }
+            ],
+            "footnotes": {
+              "*": "Assessment or formal enrolment in progress; full compliance and verification expected by Q2 2025"
+            },
+            "description": "Status of GlobeCorp's participation in major international climate frameworks and third-party verification programmes as of December 31, 2024."
+          },
+          "width": "half"
+        }
+      ]
+    }
+  ]
+}

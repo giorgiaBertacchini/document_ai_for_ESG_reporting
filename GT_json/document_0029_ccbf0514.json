@@ -1,0 +1,708 @@
+{
+  "doc_id": "ESG-CLM-2024-029",
+  "file_name": "carbon_emissions_climate_targets_2024.json",
+  "doc_category": "Sustainability_Report",
+  "language": "en",
+  "structure_type": 3,
+  "structure_name": "Title-Subtitle-TextTable-Table",
+  "content": [
+    {
+      "id": "title_0",
+      "type": "title",
+      "text": "Carbon Emissions & Climate Target Performance Report 2024"
+    },
+    {
+      "id": "subtitle_1",
+      "type": "subtitle",
+      "text": "Scope 1, 2 & 3 Greenhouse Gas Inventory – Fiscal Year 2024 vs. 2023"
+    },
+    {
+      "id": "text_table_sidebyside_2",
+      "type": "text_table_sidebyside",
+      "narrative": "Veridian Industries has made measurable progress in reducing its absolute greenhouse gas emissions across all three Scopes in FY2024. Scope 1 direct emissions declined by 9.3% year-over-year, driven primarily by the phased retirement of legacy fossil-fuel-powered equipment in our manufacturing operations and the accelerated adoption of electrified fleet vehicles. Scope 2 market-based emissions fell by 21.4%, reflecting the impact of renewable energy procurement agreements and green tariff subscriptions entered during the period. Scope 3 emissions, which represent the majority of the company's total footprint, remain under active management through supplier engagement programs and product lifecycle redesign initiatives. The company's science-based target, validated by the SBTi, commits to a 46% reduction in Scope 1 and 2 emissions by 2030 against a 2019 baseline. This report confirms that FY2024 results are consistent with the required annual reduction trajectory. Third-party assurance of the GHG inventory was conducted in accordance with ISO 14064-3.",
+      "table_source": "table_5_mluyqwoq.json",
+      "table_data": {
+        "title": "",
+        "columns": [
+          {
+            "id": "col_mluyqwopa7db42",
+            "label": "Emission Category"
+          },
+          {
+            "id": "col_mluyqwop469b8e",
+            "label": "YoY Trend"
+          },
+          {
+            "id": "col_mluyqwopada95d",
+            "label": "Annual Target Achieved"
+          }
+        ],
+        "rows": [
+          {
+            "id": "r_mluyqwop98a472",
+            "cells": [
+              {
+                "id": "c_mluyqwopb80635",
+                "valueType": "text",
+                "value": "Scope 1 – Direct Emissions (tCO₂e)",
+                "type": "label",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Element identifier"
+                }
+              },
+              {
+                "id": "c_mluyqwop51a41a",
+                "valueType": "icon",
+                "value": "decline",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Visual indicator"
+                }
+              },
+              {
+                "id": "c_mluyqwop324437",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Presence status"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqwop281a95",
+            "cells": [
+              {
+                "id": "c_mluyqwop132eb6",
+                "valueType": "text",
+                "value": "Scope 2 – Indirect Emissions, Market-Based (tCO₂e)",
+                "type": "label",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Element identifier"
+                }
+              },
+              {
+                "id": "c_mluyqwop725ffe",
+                "valueType": "icon",
+                "value": "decline",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Visual indicator"
+                }
+              },
+              {
+                "id": "c_mluyqwopef780e",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Presence status"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqwop5ea9a4",
+            "cells": [
+              {
+                "id": "c_mluyqwop50c0fb",
+                "valueType": "text",
+                "value": "Scope 2 – Indirect Emissions, Location-Based (tCO₂e)",
+                "type": "label",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Element identifier"
+                }
+              },
+              {
+                "id": "c_mluyqwop6d4464",
+                "valueType": "icon",
+                "value": "decline",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Visual indicator"
+                },
+                "note": "*"
+              },
+              {
+                "id": "c_mluyqwopad221e",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Presence status"
+                }
+              }
+            ]
+          },
+          {
+            "id": "s149",
+            "cells": [
+              {
+                "id": "s149_col_mluyqwopa7db42_mluyqwoqf9a929",
+                "valueType": "text",
+                "value": "Scope 3 – Value Chain Emissions (tCO₂e)",
+                "type": "label",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "s149_col_mluyqwop469b8e_mluyqwoq7cf400",
+                "valueType": "icon",
+                "value": "flat",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Visual indicator"
+                },
+                "note": "*"
+              },
+              {
+                "id": "s149_col_mluyqwopada95d_mluyqwoq7beaef",
+                "valueType": "boolean",
+                "value": false,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Status indicator"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r456",
+            "cells": [
+              {
+                "id": "r456_col_mluyqwopa7db42_mluyqwoq93ed6a",
+                "valueType": "text",
+                "value": "Transport & Logistics Emissions (tCO₂e)",
+                "type": "label",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "r456_col_mluyqwop469b8e_mluyqwoq9a64d4",
+                "valueType": "icon",
+                "value": "growth",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Visual indicator"
+                }
+              },
+              {
+                "id": "r456_col_mluyqwopada95d_mluyqwoq6fb032",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Status indicator"
+                }
+              }
+            ]
+          }
+        ],
+        "footnotes": {
+          "*": "Market-based accounting methodology applied in accordance with the GHG Protocol Corporate Accounting and Reporting Standard (Scope 2 Guidance)."
+        },
+        "description": "Summary of greenhouse gas emission categories, trend indicators, and whether annual reduction targets have been achieved for the reporting period."
+      },
+      "table_width": "half"
+    },
+    {
+      "id": "table_3",
+      "type": "table",
+      "table_source": "table_4_mluz59n9.json",
+      "table_data": {
+        "title": "",
+        "columns": [
+          {
+            "id": "col_mluz59n9e6aa79",
+            "label": "Financial Item"
+          },
+          {
+            "id": "col_mluz59n9327aef",
+            "label": "FY2024 (USD)"
+          },
+          {
+            "id": "y2023",
+            "label": "FY2023 (USD)"
+          }
+        ],
+        "rows": [
+          {
+            "id": "r_mluz59n9e2c352",
+            "cells": [
+              {
+                "id": "c_mluz59n9be5f2d",
+                "valueType": "text",
+                "value": "Product Sales Revenue",
+                "type": "label",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluz59n97dd940",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 4120000000.0,
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              },
+              {
+                "id": "r_mluz59n9e2c352_y2023_mluz59n9c4eb20",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 3875000000.0,
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Financial data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluz59n969a43b",
+            "cells": [
+              {
+                "id": "c_mluz59n902258f",
+                "valueType": "text",
+                "value": "Service & Maintenance Revenue",
+                "type": "label",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluz59n972547a",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 680000000.0,
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              },
+              {
+                "id": "r_mluz59n969a43b_y2023_mluz59n9e7cfc4",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 612000000.0,
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluz59n90995e9",
+            "cells": [
+              {
+                "id": "c_mluz59n9b437a4",
+                "valueType": "text",
+                "value": "Licensing & Intellectual Property Revenue",
+                "type": "label",
+                "note": "*",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Row label with note"
+                }
+              },
+              {
+                "id": "c_mluz59n9e924d8",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 145000000.0,
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              },
+              {
+                "id": "r_mluz59n90995e9_y2023_mluz59n938dc8c",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 118000000.0,
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r114",
+            "cells": [
+              {
+                "id": "r114_col_mluz59n9e6aa79_mluz59n9314bbe",
+                "valueType": "text",
+                "value": "Other Operating Revenue",
+                "type": "label",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "r114_col_mluz59n9327aef_mluz59n92acac1",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 55000000.0,
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Financial data point"
+                }
+              },
+              {
+                "id": "r114_y2023_mluz59n962ad4f",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 49500000.0,
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Financial data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluz59n94052ed",
+            "type": "calculated",
+            "cells": [
+              {
+                "id": "c_mluz59n9e8a519",
+                "valueType": "text",
+                "value": "Total Revenue",
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Total label"
+                }
+              },
+              {
+                "id": "c_mluz59n986fbc6",
+                "valueType": "formula",
+                "formula": "= {c_mluz59n97dd940} + {c_mluz59n972547a} + {c_mluz59n9e924d8} + {r114_col_mluz59n9327aef_mluz59n92acac1}",
+                "value": {
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Calculated subtotal"
+                }
+              },
+              {
+                "id": "r_mluz59n94052ed_y2023_mluz59n9a98df9",
+                "valueType": "formula",
+                "formula": "= {r_mluz59n9e2c352_y2023_mluz59n9c4eb20} + {r_mluz59n969a43b_y2023_mluz59n9e7cfc4} + {r_mluz59n90995e9_y2023_mluz59n938dc8c} + {r114_y2023_mluz59n962ad4f}",
+                "value": {
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Calculated subtotal"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluz59n99f5bec",
+            "cells": [
+              {
+                "id": "c_mluz59n9bd11dd",
+                "valueType": "text",
+                "value": "Cost of Goods Sold (COGS)",
+                "type": "label",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluz59n9668c76",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 2490000000.0,
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              },
+              {
+                "id": "r_mluz59n99f5bec_y2023_mluz59n9145cd9",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 2341000000.0,
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluz59n90a8085",
+            "cells": [
+              {
+                "id": "c_mluz59n90d42df",
+                "valueType": "text",
+                "value": "Selling, General & Administrative Expenses",
+                "type": "label",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluz59n96b3e50",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 820000000.0,
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              },
+              {
+                "id": "r_mluz59n90a8085_y2023_mluz59n915fc2b",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 775000000.0,
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Financial data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r137",
+            "cells": [
+              {
+                "id": "r137_col_mluz59n9e6aa79_mluz59n95daf16",
+                "valueType": "text",
+                "value": "ESG Program & Sustainability Expenditure",
+                "type": "label",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "r137_col_mluz59n9327aef_mluz59n9469ac3",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 34100000.0,
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Financial data point"
+                }
+              },
+              {
+                "id": "r137_y2023_mluz59n9e9ca3d",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 27600000.0,
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluz59n9790cde",
+            "type": "calculated",
+            "cells": [
+              {
+                "id": "c_mluz59n9e28ac9",
+                "valueType": "text",
+                "value": "Total Operating Expenses",
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Total label"
+                }
+              },
+              {
+                "id": "c_mluz59n93cbc29",
+                "valueType": "formula",
+                "formula": "= {c_mluz59n9668c76} + {c_mluz59n96b3e50} + {r137_col_mluz59n9327aef_mluz59n9469ac3}",
+                "value": {
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Calculated subtotal"
+                }
+              },
+              {
+                "id": "r_mluz59n9790cde_y2023_mluz59n97935d8",
+                "valueType": "formula",
+                "formula": "= {r_mluz59n99f5bec_y2023_mluz59n9145cd9} + {r_mluz59n90a8085_y2023_mluz59n915fc2b} + {r137_y2023_mluz59n9e9ca3d}",
+                "value": {
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Calculated subtotal"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluz59n96d5e16",
+            "cells": [
+              {
+                "id": "c_mluz59n9bf659f",
+                "valueType": "text",
+                "value": "Net Operating Profit (EBIT)",
+                "type": "label",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Total label"
+                }
+              },
+              {
+                "id": "c_mluz59n9af1300",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 656000000.0,
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              },
+              {
+                "id": "r_mluz59n96d5e16_y2023_mluz59n943e261",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 511900000.0,
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluz59n950a4d5",
+            "type": "calculated",
+            "cells": [
+              {
+                "id": "c_mluz59n93f14bc",
+                "valueType": "text",
+                "value": "Reported Net Profit (After Tax)",
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Total label"
+                },
+                "note": "†"
+              },
+              {
+                "id": "c_mluz59n9ddf8f7",
+                "valueType": "formula",
+                "formula": "= {c_mluz59n9af1300}",
+                "value": {
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Calculated subtotal"
+                }
+              },
+              {
+                "id": "r_mluz59n950a4d5_y2023_mluz59n93c6067",
+                "valueType": "formula",
+                "formula": "= {r_mluz59n96d5e16_y2023_mluz59n943e261}",
+                "value": {
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Calculated subtotal"
+                }
+              }
+            ]
+          }
+        ],
+        "footnotes": {
+          "†": "FY2023 figures have been restated to reflect updated carbon cost accounting methodology aligned with IFRS S2 Climate-related Disclosures guidance."
+        },
+        "description": "Comparative financial performance table presenting revenue streams, operational costs, and net profitability for fiscal years 2024 and 2023, to contextualize ESG investment levels."
+      },
+      "width": "full"
+    }
+  ]
+}

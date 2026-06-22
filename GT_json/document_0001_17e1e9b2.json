@@ -1,0 +1,281 @@
+{
+  "doc_id": "ESG-2024-001",
+  "file_name": "sustainability_report_2024.pdf",
+  "doc_category": "Sustainability_Report",
+  "language": "en",
+  "structure_type": 1,
+  "structure_name": "Title-Subtitle-Text-Table-Text",
+  "content": [
+    {
+      "id": "title_0",
+      "type": "title",
+      "text": "GlobalTech Innovations - 2024 Sustainability Report"
+    },
+    {
+      "id": "subtitle_1",
+      "type": "subtitle",
+      "text": "ESG Performance and Future Commitments"
+    },
+    {
+      "id": "narrative_2",
+      "type": "narrative",
+      "text": "GlobalTech Innovations is committed to integrating Environmental, Social, and Governance (ESG) principles into all aspects of our operations. In 2023, we reduced our Scope 1 and 2 greenhouse gas emissions by 15% through investments in renewable energy and energy efficiency programs. We are targeting a 30% reduction by 2030. Socially, we increased diversity in leadership positions to 42%, exceeding our 40% goal. However, we recognize the need for continued improvement in gender representation.  Our governance structure was strengthened with the addition of two independent directors with ESG expertise.  We have identified climate change and supply chain disruptions as key risks, and are actively developing mitigation strategies.  We are also investing in employee training programs focused on ethical conduct and sustainability awareness.  We aim to achieve carbon neutrality in our operations by 2040, and are actively exploring carbon offset opportunities.  We are committed to transparent reporting and continuous improvement in our ESG performance.  We are also actively working to improve the traceability and sustainability of our supply chain, focusing on fair labor practices and environmental responsibility.  Our commitment extends to fostering a culture of inclusivity and respect for all stakeholders."
+    },
+    {
+      "id": "table_3",
+      "type": "table",
+      "table_source": "table_4_mluz59nj.json",
+      "table_data": {
+        "title": "",
+        "columns": [
+          {
+            "id": "col_mluz59ni0f33ea",
+            "label": "Metric"
+          },
+          {
+            "id": "col_mluz59nif837fb",
+            "label": "Target"
+          },
+          {
+            "id": "col_mluz59niccc622",
+            "label": "Actual Performance"
+          }
+        ],
+        "rows": [
+          {
+            "id": "r_mluz59ni5fecd5",
+            "cells": [
+              {
+                "id": "c_mluz59nicb2dc7",
+                "valueType": "text",
+                "value": "Scope 1 Emissions (tons CO2e)",
+                "type": "label",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluz59ni2dfe5b",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Status indicator"
+                }
+              },
+              {
+                "id": "c_mluz59ni8e2f40",
+                "valueType": "boolean",
+                "value": false,
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Status indicator"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluz59nidd5dfd",
+            "cells": [
+              {
+                "id": "c_mluz59ni9185b5",
+                "valueType": "text",
+                "value": "Renewable Energy Usage (%)",
+                "type": "label",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluz59ni07719e",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Status indicator"
+                }
+              },
+              {
+                "id": "c_mluz59ni835ec2",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Status indicator"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluz59nic98d36",
+            "cells": [
+              {
+                "id": "c_mluz59ni928287",
+                "valueType": "text",
+                "value": "Women in Leadership (%)",
+                "type": "label",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluz59ni50d390",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Status indicator"
+                },
+                "note": "†"
+              },
+              {
+                "id": "c_mluz59ni9e47f8",
+                "valueType": "boolean",
+                "value": false,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Status indicator"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluz59niba3002",
+            "type": "calculated",
+            "cells": [
+              {
+                "id": "c_mluz59ni2f30fa",
+                "valueType": "text",
+                "value": "Total Targets Met",
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Total label"
+                }
+              },
+              {
+                "id": "c_mluz59ni38caaf",
+                "valueType": "formula",
+                "formula": "= IF({c_mluz59ni2dfe5b}, 1, 0) + IF({c_mluz59ni07719e}, 1, 0) + IF({c_mluz59ni50d390}, 1, 0)",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Calculated subtotal"
+                },
+                "note": "†"
+              },
+              {
+                "id": "c_mluz59nic317ab",
+                "valueType": "formula",
+                "formula": "= IF({c_mluz59ni8e2f40}, 1, 0) + IF({c_mluz59ni835ec2}, 1, 0) + IF({c_mluz59ni9e47f8}, 1, 0)",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Calculated subtotal"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluz59ni4d83af",
+            "cells": [
+              {
+                "id": "c_mluz59ni990bf2",
+                "valueType": "text",
+                "value": "Employee Engagement Score",
+                "type": "label",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Total label"
+                }
+              },
+              {
+                "id": "c_mluz59nia42be6",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Status indicator"
+                }
+              },
+              {
+                "id": "c_mluz59nibfad8b",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Status indicator"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluz59nie614c3",
+            "type": "calculated",
+            "cells": [
+              {
+                "id": "c_mluz59ni4a47d8",
+                "valueType": "text",
+                "value": "Total Metrics Achieved",
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Total label"
+                }
+              },
+              {
+                "id": "c_mluz59nic79710",
+                "valueType": "formula",
+                "formula": "= IF({c_mluz59nia42be6}, 1, 0)",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Calculated subtotal"
+                }
+              },
+              {
+                "id": "c_mluz59ni28e807",
+                "valueType": "formula",
+                "formula": "= IF({c_mluz59nibfad8b}, 1, 0)",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Calculated subtotal"
+                }
+              }
+            ]
+          }
+        ],
+        "footnotes": {
+          "†": "Data verified by independent auditor."
+        },
+        "description": "This table summarizes GlobalTech Innovations' performance against key ESG metrics for the year 2023."
+      },
+      "width": "full"
+    },
+    {
+      "id": "narrative_4",
+      "type": "narrative",
+      "text": "Looking ahead, GlobalTech Innovations is dedicated to further enhancing our ESG performance. We are investing $15 million in a new sustainable packaging initiative, aiming to reduce plastic waste by 25% by 2026.  We are also expanding our employee resource groups to promote diversity and inclusion.  Our board-level ESG committee will continue to oversee our progress and ensure accountability.  We recognize that sustainability is not just an environmental imperative, but also a critical driver of long-term value creation.  We are committed to engaging with our stakeholders – including investors, customers, employees, and communities – to address their concerns and build a more sustainable future.  We will continue to monitor emerging ESG trends and adapt our strategies accordingly.  We are also exploring opportunities to collaborate with industry peers to accelerate the transition to a low-carbon economy.  Our ultimate goal is to be a leader in sustainable innovation and a responsible corporate citizen."
+    }
+  ]
+}

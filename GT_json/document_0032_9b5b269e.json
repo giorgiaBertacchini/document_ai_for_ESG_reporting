@@ -1,0 +1,3501 @@
+{
+  "doc_id": "",
+  "file_name": "",
+  "doc_category": "",
+  "language": "en",
+  "structure_type": 5,
+  "structure_name": "long_document_type_5",
+  "content": [
+    {
+      "id": "title_0",
+      "type": "title",
+      "text": "2025 ESG Sustainability Report – Global Overview"
+    },
+    {
+      "id": "narrative_1",
+      "type": "narrative",
+      "text": "In 2025, the Company continued its integrated ESG strategy, delivering measurable progress across environmental, social, and governance dimensions while navigating heightened stakeholder expectations and regulatory scrutiny. On the environmental front, total greenhouse‑gas emissions fell 12% year‑on‑year, driven by a 25% reduction in Scope 1 emissions from manufacturing sites and a 30% increase in renewable electricity procurement across all operations. Energy intensity improved to 0.45 MWh per million dollars of revenue, well below the industry median of 0.62 MWh. Water usage efficiency rose 15% thanks to closed‑loop cooling in three major plants, and waste diversion reached 78% of total waste generated, surpassing the 70% target set for 2024.\n\nSocial performance remained a core focus. Workforce diversity expanded, with women representing 42% of senior leadership and under‑represented minorities accounting for 28% of the global workforce. The Company launched a new global apprenticeship program, onboarding 1,200 new talent in emerging markets, and achieved a 94% employee engagement score, up 3 points from the prior year. Health and safety metrics continued to improve, with a record low Lost‑Time Injury Rate of 0.32 per million hours worked.\n\nGovernance structures were reinforced through the creation of an ESG Committee reporting directly to the Board, and the adoption of a revised Code of Conduct that integrates climate‑related fiduciary duties. Risk management processes now embed scenario analysis for climate transition risks, biodiversity loss, and supply‑chain disruptions. The Company set ambitious 2030 targets: net‑zero Scope 1 and 2 emissions, 100% renewable electricity, and a 50% increase in gender parity at senior levels. Progress against these targets is monitored quarterly, with transparent disclosures published in this report. Overall, the 2025 results demonstrate a resilient, forward‑looking organization that is aligning financial performance with long‑term sustainability outcomes."
+    },
+    {
+      "id": "table_2",
+      "type": "table",
+      "table_source": "table_3_mlzlygk8.json",
+      "table_data": {
+        "title": "",
+        "columns": [
+          {
+            "id": "col_mlzlygk319f21e",
+            "label": "Business Unit"
+          },
+          {
+            "id": "col_mlzlygk3610428",
+            "label": "Region"
+          },
+          {
+            "id": "col_mlzlygk31e055e",
+            "label": "Metric"
+          },
+          {
+            "id": "col_mlzlygk30a70a2",
+            "label": "2025 Value"
+          }
+        ],
+        "rows": [
+          {
+            "id": "r_c",
+            "cells": [
+              {
+                "id": "c_mlzlygk3500672",
+                "valueType": "text",
+                "value": "Manufacturing",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Descriptive field"
+                },
+                "rowspan": 7
+              },
+              {
+                "id": "c_mlzlygk3b47edf",
+                "valueType": "text",
+                "value": "North America",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Descriptive field"
+                },
+                "rowspan": 7
+              },
+              {
+                "id": "c_mlzlygk35de64f",
+                "valueType": "text",
+                "value": "Scope 1 Emissions (kt CO₂e)",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Descriptive field"
+                },
+                "rowspan": 4
+              },
+              {
+                "id": "c_mlzlygk398f7fa",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 120
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Risk element value"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_d",
+            "cells": [
+              {
+                "id": "c_mlzlygk3fc6528",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 85
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Risk element value"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_e",
+            "cells": [
+              {
+                "id": "el_2",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 140
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Risk element value"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_f",
+            "cells": [
+              {
+                "id": "el_b",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 210
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Risk element value"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_g",
+            "cells": [
+              {
+                "id": "c_mlzlygk3198d74",
+                "valueType": "text",
+                "value": "Retail",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Descriptive field"
+                },
+                "rowspan": 3
+              },
+              {
+                "id": "c_mlzlygk337a195",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 95
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Risk element value"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_h",
+            "cells": [
+              {
+                "id": "c_mlzlygk3f7363f",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 110
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Risk element value"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_i",
+            "cells": [
+              {
+                "id": "c_mlzlygk3443165",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 130
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Risk element value"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_j",
+            "cells": [
+              {
+                "id": "c_mlzlygk3f27f8a",
+                "valueType": "text",
+                "value": "Service",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Descriptive field"
+                }
+              },
+              {
+                "id": "rsk_1",
+                "valueType": "text",
+                "value": "Asia",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Descriptive field"
+                }
+              },
+              {
+                "id": "c_mlzlygk3a176cb",
+                "valueType": "text",
+                "value": "Water Use (ML)",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Descriptive field"
+                }
+              },
+              {
+                "id": "c_mlzlygk3ee9cdd",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 45
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Risk element value"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_k",
+            "cells": [
+              {
+                "id": "typ_4",
+                "valueType": "text",
+                "value": "Technology",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Descriptive field"
+                },
+                "note": "*"
+              },
+              {
+                "id": "rsk_5",
+                "valueType": "text",
+                "value": "South America",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Descriptive field"
+                }
+              },
+              {
+                "id": "fld_6",
+                "valueType": "text",
+                "value": "Renewable Energy %",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Descriptive field"
+                }
+              },
+              {
+                "id": "el_3",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 68
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Risk element value"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_l",
+            "cells": [
+              {
+                "id": "typ_8",
+                "valueType": "text",
+                "value": "Logistics",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Descriptive field"
+                }
+              },
+              {
+                "id": "rsk_9",
+                "valueType": "text",
+                "value": "Africa",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Descriptive field"
+                }
+              },
+              {
+                "id": "fld_a",
+                "valueType": "text",
+                "value": "Gender Diversity %",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Descriptive field"
+                }
+              },
+              {
+                "id": "el_7",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 52
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Risk element value"
+                }
+              }
+            ]
+          }
+        ],
+        "footnotes": {
+          "*": "Data reflects preliminary estimates for FY2025."
+        },
+        "description": "Table shows ESG key performance indicators by business unit and region for 2025."
+      },
+      "width": "full"
+    },
+    {
+      "id": "narrative_3",
+      "type": "narrative",
+      "text": "Robust governance and risk oversight have become integral to the Company's long‑term value creation. In 2025 the Board approved a refreshed ESG Charter that clarifies fiduciary duties related to climate transition and physical risks, aligning with the Task Force on Climate‑Related Financial Disclosures (TCFD) recommendations. An independent ESG Committee, chaired by the Chief Sustainability Officer, meets quarterly to review performance against targets, assess emerging regulatory developments, and ensure that sustainability considerations are embedded in capital allocation decisions.\n\nThe Company enhanced its internal control environment by integrating ESG metrics into the enterprise risk management (ERM) framework. Scenario analysis now includes a 2°C pathway, a high‑temperature 4°C scenario, and a biodiversity loss model, allowing the organization to quantify potential impacts on supply‑chain continuity, asset valuations, and insurance costs. These analyses informed a strategic shift toward diversifying raw‑material sources and increasing inventory buffers for critical components.\n\nTransparency and accountability were reinforced through the adoption of a digital ESG data platform that consolidates disclosures across subsidiaries, automates verification processes, and provides real‑time dashboards for senior leadership. This platform supports third‑party assurance engagements and has reduced reporting cycle time by 30%.\n\nStakeholder engagement remains a priority. The Company conducted 12 stakeholder roundtables across five continents, gathering feedback from investors, NGOs, customers, and local communities. Insights from these dialogues shaped the 2030 net‑zero roadmap and the introduction of a new supplier code of conduct focused on human‑rights due diligence. By embedding governance rigor and proactive risk management, the Company is better positioned to navigate the evolving ESG landscape while delivering sustainable financial performance."
+    },
+    {
+      "id": "subtitle_4",
+      "type": "subtitle",
+      "text": "Governance and Risk Oversight"
+    },
+    {
+      "id": "narrative_5",
+      "type": "narrative",
+      "text": "Looking ahead, the Company has set a series of ambitious, science‑based targets that will drive its ESG agenda through 2030 and beyond. By 2030, the organization aims to achieve net‑zero Scope 1 and Scope 2 emissions across all operations, source 100% of its electricity from renewable sources, and increase the share of women in senior leadership to 50%. To support these goals, a $12 billion capital allocation plan has been approved, with $3 billion earmarked for renewable energy projects, $2 billion for energy‑efficiency retrofits, and $1 billion for sustainable product innovation.\n\nKey initiatives include the rollout of a carbon‑capture pilot at the flagship manufacturing site in Texas, expected to sequester up to 15 kt CO₂e annually, and the launch of a circular‑economy program that targets a 40% reduction in virgin material usage by 2028. The Company will also expand its employee upskilling program, delivering 20,000 hours of ESG‑focused training to staff worldwide, with a particular emphasis on climate risk awareness and inclusive leadership.\n\nPerformance will be tracked against interim milestones, and progress will be disclosed in annual sustainability reports and quarterly earnings releases. Independent third‑party verification will be obtained for all emissions data, and the Company will pursue alignment with the International Sustainability Standards Board (ISSB) standards once they become effective. These forward‑looking commitments reflect the Company's dedication to creating long‑term value for shareholders, employees, customers, and the planet."
+    },
+    {
+      "id": "table_pair_6",
+      "type": "table_pair",
+      "tables": [
+        {
+          "table_source": "table_5_mluyqwoq.json",
+          "table_data": {
+            "title": "",
+            "columns": [
+              {
+                "id": "col_mluyqwopa7db42",
+                "label": "Initiative"
+              },
+              {
+                "id": "col_mluyqwop469b8e",
+                "label": "Trend"
+              },
+              {
+                "id": "col_mluyqwopada95d",
+                "label": "Achieved"
+              }
+            ],
+            "rows": [
+              {
+                "id": "r_mluyqwop98a472",
+                "cells": [
+                  {
+                    "id": "c_mluyqwopb80635",
+                    "valueType": "text",
+                    "value": "Carbon Neutrality Goal",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Element identifier"
+                    }
+                  },
+                  {
+                    "id": "c_mluyqwop51a41a",
+                    "valueType": "icon",
+                    "value": "growth",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  },
+                  {
+                    "id": "c_mluyqwop324437",
+                    "valueType": "boolean",
+                    "value": true,
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Presence status"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluyqwop281a95",
+                "cells": [
+                  {
+                    "id": "c_mluyqwop132eb6",
+                    "valueType": "text",
+                    "value": "Renewable Energy Procurement",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Element identifier"
+                    }
+                  },
+                  {
+                    "id": "c_mluyqwop725ffe",
+                    "valueType": "icon",
+                    "value": "flat",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  },
+                  {
+                    "id": "c_mluyqwopef780e",
+                    "valueType": "boolean",
+                    "value": true,
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Presence status"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluyqwop5ea9a4",
+                "cells": [
+                  {
+                    "id": "c_mluyqwop50c0fb",
+                    "valueType": "text",
+                    "value": "Supply Chain Diversity",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Element identifier"
+                    }
+                  },
+                  {
+                    "id": "c_mluyqwop6d4464",
+                    "valueType": "icon",
+                    "value": "decline",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    },
+                    "note": "*"
+                  },
+                  {
+                    "id": "c_mluyqwopad221e",
+                    "valueType": "boolean",
+                    "value": false,
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Presence status"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "s149",
+                "cells": [
+                  {
+                    "id": "s149_col_mluyqwopa7db42_mluyqwoqf9a929",
+                    "valueType": "text",
+                    "value": "Overall ESG Score",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "s149_col_mluyqwop469b8e_mluyqwoq7cf400",
+                    "valueType": "icon",
+                    "value": "growth",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Visual indicator"
+                    },
+                    "note": "*"
+                  },
+                  {
+                    "id": "s149_col_mluyqwopada95d_mluyqwoq7beaef",
+                    "valueType": "boolean",
+                    "value": true,
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Status indicator"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r456",
+                "cells": [
+                  {
+                    "id": "r456_col_mluyqwopa7db42_mluyqwoq93ed6a",
+                    "valueType": "text",
+                    "value": "Stakeholder Engagement",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "r456_col_mluyqwop469b8e_mluyqwoq9a64d4",
+                    "valueType": "icon",
+                    "value": "flat",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  },
+                  {
+                    "id": "r456_col_mluyqwopada95d_mluyqwoq6fb032",
+                    "valueType": "boolean",
+                    "value": true,
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Status indicator"
+                    }
+                  }
+                ]
+              }
+            ],
+            "footnotes": {
+              "*": "Metric not applicable for FY2025."
+            },
+            "description": ""
+          },
+          "width": "half"
+        },
+        {
+          "table_source": "table_5_mlznic41.json",
+          "table_data": {
+            "title": "",
+            "columns": [
+              {
+                "id": "col_mlznic41b9fa28",
+                "label": "Policy"
+              },
+              {
+                "id": "col_mlznic412becef",
+                "label": "Status"
+              },
+              {
+                "id": "col_mlznic41e26b63",
+                "label": "Compliant"
+              }
+            ],
+            "rows": [
+              {
+                "id": "r_mlznic41d4338e",
+                "cells": [
+                  {
+                    "id": "c_mlznic41f9a87b",
+                    "valueType": "text",
+                    "value": "Board Climate Oversight",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Element identifier"
+                    }
+                  },
+                  {
+                    "id": "c_mlznic415aa394",
+                    "valueType": "icon",
+                    "value": "check",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  },
+                  {
+                    "id": "c_mlznic41abb334",
+                    "valueType": "boolean",
+                    "value": true,
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Presence status"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mlznic4158743c",
+                "cells": [
+                  {
+                    "id": "c_mlznic418bd45a",
+                    "valueType": "text",
+                    "value": "Anti‑Corruption Policy",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Element identifier"
+                    }
+                  },
+                  {
+                    "id": "c_mlznic417d2b05",
+                    "valueType": "icon",
+                    "value": "warning",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    },
+                    "note": "§"
+                  },
+                  {
+                    "id": "c_mlznic417c4321",
+                    "valueType": "boolean",
+                    "value": false,
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Presence status"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mlznic41f9426a",
+                "cells": [
+                  {
+                    "id": "c_mlznic41fe1706",
+                    "valueType": "text",
+                    "value": "Human Rights Due Diligence",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Element identifier"
+                    }
+                  },
+                  {
+                    "id": "c_mlznic41b2e0f9",
+                    "valueType": "icon",
+                    "value": "check",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  },
+                  {
+                    "id": "c_mlznic41eab45b",
+                    "valueType": "boolean",
+                    "value": true,
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Presence status"
+                    }
+                  }
+                ]
+              }
+            ],
+            "footnotes": {
+              "§": "Pending external audit."
+            },
+            "description": ""
+          },
+          "width": "half"
+        }
+      ]
+    },
+    {
+      "id": "narrative_7",
+      "type": "narrative",
+      "text": "The outlook for the Company’s ESG journey remains positive, underpinned by strong governance, clear targets, and a culture of continuous improvement. As the global regulatory environment evolves, the Company is proactively aligning its disclosures with emerging standards such as the International Sustainability Standards Board (ISSB) and the EU Corporate Sustainability Reporting Directive (CSRD). Investment in digital ESG reporting tools will further enhance data accuracy and enable real‑time stakeholder communication.\n\nStrategic partnerships with renewable energy providers and technology innovators are expected to accelerate the transition to a low‑carbon portfolio, while the expanded supplier diversity program will deepen engagement with minority‑owned businesses, driving inclusive growth across the value chain. The Company also plans to launch a climate‑resilient infrastructure fund, allocating $500 million to retrofit critical assets in high‑risk regions, thereby reducing exposure to physical climate risks.\n\nFinancially, the integration of ESG considerations is projected to generate $1.2 billion in incremental revenue by 2028 through green product offerings and enhanced brand equity. Risk-adjusted returns are expected to improve as climate‑related risk premiums diminish and the Company’s credit profile strengthens.\n\nIn summary, the Company’s forward‑looking ESG strategy is designed to create durable value for shareholders, employees, customers, and the broader society. By maintaining rigorous governance, transparent reporting, and ambitious yet achievable targets, the Company is well positioned to thrive in a rapidly decarbonizing economy while contributing positively to the planet and its people."
+    },
+    {
+      "id": "title_8",
+      "type": "title",
+      "text": "2025 Q1 Sustainability Report – Global Operations"
+    },
+    {
+      "id": "subtitle_9",
+      "type": "subtitle",
+      "text": "Executive Summary"
+    },
+    {
+      "id": "narrative_10",
+      "type": "narrative",
+      "text": "The first quarter of 2025 marks a pivotal period for our global sustainability agenda, as we continue to embed environmental stewardship, social responsibility, and robust governance across all operating units. Our North American manufacturing hub reported a 4.2% reduction in Scope 1 greenhouse‑gas emissions compared with Q4‑2024, driven by the transition to low‑carbon fuels and the implementation of on‑site renewable generation. Scope 2 emissions fell by 6.8% thanks to an aggressive power‑purchase agreement that sources 80% of electricity from wind farms. Energy consumption, measured in kilowatt‑hours, decreased by 5.5% while maintaining production throughput, reflecting successful energy‑efficiency retrofits and advanced process controls. Water use intensity also improved, with a 3.1% decline in cubic‑meter per unit output, underscoring our commitment to responsible water stewardship in regions facing scarcity.\n\nOn the social front, the quarter saw a 12% increase in gender‑balanced representation within senior leadership, and our employee safety incident rate dropped to a historic low of 0.32 per 200,000 work hours. Diversity and inclusion training reached 98% participation across the workforce, reinforcing an inclusive culture.\n\nGovernance mechanisms were strengthened through the adoption of a new Climate‑Related Financial Disclosure framework aligned with the TCFD recommendations. Board oversight now includes a dedicated sustainability committee that reviews risk registers quarterly. Identified climate‑related risks—physical, transitional, and liability—are being mitigated via scenario analysis, with a high‑priority risk rating assigned to supply‑chain disruptions linked to extreme weather events. Mitigation projects are currently in progress, targeting a 15% reduction in supply‑chain emissions by 2027. These integrated actions position the company to meet its 2030 net‑zero ambition while delivering long‑term value to shareholders and stakeholders alike."
+    },
+    {
+      "id": "table_11",
+      "type": "table",
+      "table_source": "table_3_mlzn95sf.json",
+      "table_data": {
+        "title": "",
+        "columns": [
+          {
+            "id": "col_mlzn95sfcfc9df",
+            "label": "Region"
+          },
+          {
+            "id": "col_mlzn95sf916b1c",
+            "label": "Business Unit"
+          },
+          {
+            "id": "col_mlzn95sfed7247",
+            "label": "Metric Category"
+          },
+          {
+            "id": "col_mlzn95sf67dab6",
+            "label": "2025 Value (tCO₂e)"
+          }
+        ],
+        "rows": [
+          {
+            "id": "r_1f",
+            "cells": [
+              {
+                "id": "c_mlzn95sfd8dc13",
+                "valueType": "text",
+                "value": "North America",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Descriptive field"
+                },
+                "rowspan": 10
+              },
+              {
+                "id": "c_mlzn95sf2a5599",
+                "valueType": "text",
+                "value": "Manufacturing",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Descriptive field"
+                },
+                "rowspan": 10
+              },
+              {
+                "id": "c_mlzn95sf7f7dc5",
+                "valueType": "text",
+                "value": "GHG Emissions",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Descriptive field"
+                },
+                "rowspan": 4
+              },
+              {
+                "id": "c_mlzn95sf11865e",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 1200000,
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Risk element value"
+                },
+                "note": "*"
+              }
+            ]
+          },
+          {
+            "id": "r_1g",
+            "cells": [
+              {
+                "id": "c_mlzn95sf7d53b1",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 1050000,
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Risk element value"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_1h",
+            "cells": [
+              {
+                "id": "c_mlzn95sf1bacf8",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 1300000,
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Risk element value"
+                },
+                "note": "*"
+              }
+            ]
+          },
+          {
+            "id": "r_1i",
+            "cells": [
+              {
+                "id": "el_1a",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 950000,
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Risk element value"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_1j",
+            "cells": [
+              {
+                "id": "c_mlzn95sf60bb0a",
+                "valueType": "text",
+                "value": "Energy Consumption",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Descriptive field"
+                },
+                "rowspan": 3
+              },
+              {
+                "id": "c_mlzn95sf26ecf2",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 45000000,
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Risk element value"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_1k",
+            "cells": [
+              {
+                "id": "c_mlzn95sf9cce2f",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 42500000,
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Risk element value"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_1l",
+            "cells": [
+              {
+                "id": "c_mlzn95sf231d9f",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 40000000,
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Risk element value"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_1m",
+            "cells": [
+              {
+                "id": "fld_1e",
+                "valueType": "text",
+                "value": "Water Consumption",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Descriptive field"
+                },
+                "rowspan": 3
+              },
+              {
+                "id": "el_1b",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 1200000,
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Risk element value"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_1n",
+            "cells": [
+              {
+                "id": "el_1c",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 1150000,
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Risk element value"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_1o",
+            "cells": [
+              {
+                "id": "el_1d",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 1100000,
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Risk element value"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_1p",
+            "cells": [
+              {
+                "id": "c_mlzn95sf6ff906",
+                "valueType": "text",
+                "value": "Climate Risk",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Descriptive field"
+                }
+              },
+              {
+                "id": "rsk_19",
+                "valueType": "text",
+                "value": "High",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Descriptive field"
+                }
+              },
+              {
+                "id": "c_mlzn95sfa5e43e",
+                "valueType": "text",
+                "value": "In Progress",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Descriptive field"
+                }
+              },
+              {
+                "id": "c_mlzn95sf85fe62",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 3,
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Risk element value"
+                }
+              }
+            ]
+          }
+        ],
+        "footnotes": {
+          "*": "Values expressed in metric tons of CO₂ equivalent."
+        },
+        "description": "Table shows key ESG performance metrics for the North America Manufacturing unit in 2025, including emissions, energy, and water use."
+      },
+      "width": "full"
+    },
+    {
+      "id": "table_12",
+      "type": "table",
+      "table_source": "table_3_mlznkjup.json",
+      "table_data": {
+        "title": "",
+        "columns": [
+          {
+            "id": "col_mlznkjup27143e",
+            "label": "Country"
+          },
+          {
+            "id": "col_mlznkjupb08911",
+            "label": "Sector"
+          },
+          {
+            "id": "col_mlznkjup471ac1",
+            "label": "Indicator"
+          },
+          {
+            "id": "col_mlznkjupd46f1c",
+            "label": "2024 Value (%)"
+          },
+          {
+            "id": "col_34",
+            "label": "2023 Baseline"
+          },
+          {
+            "id": "col_3k",
+            "label": "2025 Target"
+          }
+        ],
+        "rows": [
+          {
+            "id": "r_42",
+            "cells": [
+              {
+                "id": "c_mlznkjup58e9af",
+                "valueType": "text",
+                "value": "Germany",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Descriptive field"
+                },
+                "rowspan": 4
+              },
+              {
+                "id": "rsk_33",
+                "valueType": "text",
+                "value": "Renewable Energy",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Descriptive field"
+                },
+                "rowspan": 4
+              },
+              {
+                "id": "c_mlznkjupf14815",
+                "valueType": "text",
+                "value": "Renewable Electricity Share",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Descriptive field"
+                }
+              },
+              {
+                "id": "c_mlznkjupe59fa2",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 68,
+                  "unit": "%"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Risk element value"
+                }
+              },
+              {
+                "id": "xc_3b",
+                "valueType": "text",
+                "value": "2023",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Descriptive field"
+                }
+              },
+              {
+                "id": "xc_3r",
+                "valueType": "text",
+                "value": "Target 2025: 75%",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Descriptive field"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_43",
+            "cells": [
+              {
+                "id": "fld_41",
+                "valueType": "text",
+                "value": "Energy Intensity",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Descriptive field"
+                },
+                "rowspan": 3
+              },
+              {
+                "id": "el_3s",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 22,
+                  "unit": "%"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Risk element value"
+                }
+              },
+              {
+                "id": "xc_3t",
+                "valueType": "text",
+                "value": "2023",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Descriptive field"
+                }
+              },
+              {
+                "id": "xc_3u",
+                "valueType": "text",
+                "value": "Target 2025: 20%",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Descriptive field"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_44",
+            "cells": [
+              {
+                "id": "el_3v",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 19,
+                  "unit": "%"
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Risk element value"
+                }
+              },
+              {
+                "id": "xc_3w",
+                "valueType": "text",
+                "value": "2024",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Descriptive field"
+                }
+              },
+              {
+                "id": "xc_3x",
+                "valueType": "text",
+                "value": "Target 2025: 18%",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Descriptive field"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_45",
+            "cells": [
+              {
+                "id": "el_3y",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 15,
+                  "unit": "%"
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Risk element value"
+                }
+              },
+              {
+                "id": "xc_3z",
+                "valueType": "text",
+                "value": "2024",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Descriptive field"
+                }
+              },
+              {
+                "id": "xc_40",
+                "valueType": "text",
+                "value": "Target 2025: 12%",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Descriptive field"
+                },
+                "note": "§"
+              }
+            ]
+          }
+        ],
+        "footnotes": {
+          "§": "Values represent year‑over‑year change in percentage points."
+        },
+        "description": "Performance indicators for Germany Renewable Energy sector covering 2023‑2024 results and 2025 targets."
+      },
+      "width": "full"
+    },
+    {
+      "id": "narrative_13",
+      "type": "narrative",
+      "text": "Governance structures have been reinforced during the reporting period to ensure that ESG considerations are fully integrated into strategic decision‑making. The Board now includes a dedicated Sustainability Committee that meets monthly to review progress against the 2030 net‑zero roadmap, assess climate‑related financial disclosures, and oversee the implementation of the new TCFD‑aligned reporting framework. Risk management processes have been updated to incorporate scenario‑analysis outcomes, highlighting physical risks such as extreme weather events and transitional risks linked to policy shifts. A high‑priority risk rating has been assigned to supply‑chain disruptions, prompting the launch of a supplier‑engagement program that sets science‑based emission reduction targets for Tier‑1 partners. Governance metrics indicate a 15% improvement in board‑level ESG training completion rates, and an independent external audit confirmed that internal controls around ESG data collection meet ISO 14064 standards. These enhancements not only strengthen stakeholder confidence but also position the organization to better anticipate and mitigate emerging ESG risks."
+    },
+    {
+      "id": "subtitle_14",
+      "type": "subtitle",
+      "text": "Governance and Risk Overview"
+    },
+    {
+      "id": "narrative_15",
+      "type": "narrative",
+      "text": "Looking ahead, the company has set ambitious yet achievable ESG targets for the remainder of 2025 and beyond. By the end of 2025, we aim to achieve a 20% reduction in Scope 1 and 2 emissions relative to the 2023 baseline, driven by accelerated renewable energy procurement and the rollout of low‑carbon technologies across all facilities. Energy intensity is slated to improve by an additional 7%, while water usage per unit of production will be reduced by 5% through closed‑loop cooling systems. Social objectives include reaching gender parity (50/50) in senior management roles and expanding community investment programs to $15 million annually, focusing on education and climate resilience in high‑risk regions. From a governance perspective, we will publish a comprehensive ESG scorecard aligned with the SASB standards and obtain external assurance for the first time in 2026. These forward‑looking commitments are underpinned by a robust capital allocation plan that earmarks $1.2 billion for sustainability initiatives over the next three years, ensuring that financial resources are aligned with our long‑term ESG vision."
+    },
+    {
+      "id": "title_16",
+      "type": "title",
+      "text": "2024 Q4 Sustainability Performance Overview"
+    },
+    {
+      "id": "narrative_17",
+      "type": "narrative",
+      "text": "The fourth quarter of 2024 marked a pivotal period for our environmental stewardship, as we continued to embed climate resilience into core operations. Total Scope 1 emissions fell to 1,150 kilotonnes CO₂e, a 4.2% reduction from the 2023 baseline of 1,200 kt CO₂e, reflecting the successful deployment of low‑carbon fuel technologies across our manufacturing sites. Scope 2 emissions, however, rose slightly to 2,600 kt CO₂e, missing the 2024 target of 2,500 kt CO₂e due to increased electricity consumption in newly commissioned data centers. To address this gap, we accelerated the rollout of on‑site solar installations, aiming for a 15% renewable electricity share by 2025.\n\nRenewable energy penetration reached 40% of total electricity use, surpassing the 2024 target of 35% and earning a \"target met\" status. Energy‑efficiency projects delivered 15 new initiatives, exceeding the 2024 goal of 12, and are projected to cut annual energy demand by 8% once fully operational. These projects were financed through a dedicated ESG capital allocation of $12 million, sourced from green bonds issued earlier in the year.\n\nFrom a governance perspective, the Board approved a revised climate‑risk framework that integrates physical and transition risk assessments into capital‑allocation decisions. This framework aligns with the Task Force on Climate‑Related Financial Disclosures (TCFD) recommendations and has been embedded into quarterly risk reporting. Diversity and inclusion metrics also improved, with women representing 38% of senior leadership, up from 30% in 2023, meeting our 2024 target.\n\nLooking ahead, we have set an ambitious 2025 target to achieve net‑zero Scope 1 and 2 emissions by 2035, with interim milestones that include a 10% reduction in Scope 2 emissions year‑over‑year and a 5% increase in renewable energy share. The company remains committed to transparent reporting, continuous improvement, and stakeholder engagement to drive long‑term sustainable value."
+    },
+    {
+      "id": "table_18",
+      "type": "table",
+      "table_source": "table_1_mluyqgrs.json",
+      "table_data": {
+        "title": "",
+        "footnotes": {
+          "*": "Values are rounded to the nearest whole number.",
+          "†": "Target met indicates achievement of 2024 ESG goals."
+        },
+        "columns": [
+          {
+            "id": "col_mluyqgrkd3e3fe",
+            "label": "Metric"
+          },
+          {
+            "id": "col_mluyqgrk2ea09f",
+            "label": "Target Met"
+          },
+          {
+            "id": "col_mluyqgrkb4deca",
+            "label": "2023 Actual"
+          },
+          {
+            "id": "col_mluyqgrk6ec1c7",
+            "label": "2024 Target"
+          },
+          {
+            "id": "field4_mluyqgro4e57db",
+            "label": "Cumulative"
+          }
+        ],
+        "headerRows": [
+          {
+            "cells": [
+              {
+                "id": "h_mluyqgrk3fd949",
+                "label": "Environmental Category",
+                "rowspan": 2
+              },
+              {
+                "id": "h_mluyqgrka68191",
+                "label": "Performance Indicators",
+                "colspan": 4
+              }
+            ]
+          },
+          {
+            "cells": [
+              {
+                "id": "h_mluyqgrk8856d0",
+                "label": "Metric"
+              },
+              {
+                "id": "h_mluyqgrk1a2a9e",
+                "label": "Target Met"
+              },
+              {
+                "id": "h_mluyqgrk9785c4",
+                "label": "2023 Actual"
+              },
+              {
+                "id": "h2_f4_mluyqgrpbea2e0",
+                "label": "2024 Target"
+              }
+            ]
+          }
+        ],
+        "rows": [
+          {
+            "id": "r_mluyqgrkb3acc7",
+            "type": "calculated",
+            "cells": [
+              {
+                "id": "c_mluyqgrkc6ae19",
+                "valueType": "text",
+                "value": "Total Emissions",
+                "type": "header",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Dimension group label"
+                }
+              },
+              {
+                "id": "c_mluyqgrkaf78e7",
+                "valueType": "formula",
+                "formula": "= IF({c_mluyqgrk79e29e}, 1, 0) + IF({c_mluyqgrk4cdbe7}, 1, 0)",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Sum of boolean values (true=1, false=0)"
+                }
+              },
+              {
+                "id": "c_mluyqgrk86b87f",
+                "valueType": "formula",
+                "formula": "= {c_mluyqgrk93fe2d} + {c_mluyqgrk91feb5}",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              },
+              {
+                "id": "c_mluyqgrkeb975f",
+                "valueType": "formula",
+                "formula": "= {c_mluyqgrk2f1fb7} + {c_mluyqgrkd1420a}",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                },
+                "note": "†"
+              },
+              {
+                "id": "agg_f4_mluyqgrp109bd8",
+                "valueType": "formula",
+                "formula": "= {r_mluyqgrk5dc126_f4_mluyqgrpc8a9c6} + {r_mluyqgrke40b56_f4_mluyqgrp1bd085}",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqgrk5dc126",
+            "cells": [
+              {
+                "id": "c_mluyqgrk424993",
+                "valueType": "text",
+                "value": "Scope 1 Emissions",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluyqgrk79e29e",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Boolean indicator"
+                }
+              },
+              {
+                "id": "c_mluyqgrk93fe2d",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 1200
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "c_mluyqgrk2f1fb7",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 1150
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "r_mluyqgrk5dc126_f4_mluyqgrpc8a9c6",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 1150
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Source data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqgrke40b56",
+            "cells": [
+              {
+                "id": "c_mluyqgrk6076af",
+                "valueType": "text",
+                "value": "Scope 2 Emissions",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluyqgrk4cdbe7",
+                "valueType": "boolean",
+                "value": false,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Boolean indicator"
+                }
+              },
+              {
+                "id": "c_mluyqgrk91feb5",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 2500
+                },
+                "criticality": {
+                  "level": "low",
+                  "reason": "No data"
+                }
+              },
+              {
+                "id": "c_mluyqgrkd1420a",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 2600
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "r_mluyqgrke40b56_f4_mluyqgrp1bd085",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 2600
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Source data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqgrkb56581",
+            "type": "calculated",
+            "cells": [
+              {
+                "id": "c_mluyqgrk705a92",
+                "valueType": "text",
+                "value": "Overall Total",
+                "type": "header",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Dimension group label"
+                }
+              },
+              {
+                "id": "c_mluyqgrkd86d86",
+                "valueType": "formula",
+                "formula": "= IF({c_mluyqgrkc86a04}, 1, 0) + IF({c_mluyqgrkff49fe}, 1, 0) + IF({r356_mluyqgrp23c981_f1_mluyqgrp990d88}, 1, 0)",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Sum of boolean values (true=1, false=0)"
+                }
+              },
+              {
+                "id": "c_mluyqgrk6757a3",
+                "valueType": "formula",
+                "formula": "= {c_mluyqgrk3bd32d} + {c_mluyqgrke0f997} + {r356_mluyqgrp23c981_f2_mluyqgrp7e1960}",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              },
+              {
+                "id": "c_mluyqgrkeab952",
+                "valueType": "formula",
+                "formula": "= {c_mluyqgrk7f8bfd} + {c_mluyqgrk725c52} + {r356_mluyqgrp23c981_f3_mluyqgrpe54ad1}",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              },
+              {
+                "id": "agg_f4_mluyqgrp02dc82",
+                "valueType": "formula",
+                "formula": "= {r_mluyqgrkc857e8_f4_mluyqgrp818203} + {r_mluyqgrk267ce6_f4_mluyqgrpae04e9} + {r356_mluyqgrp23c981_f4_mluyqgrp9d9b59}",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqgrkc857e8",
+            "cells": [
+              {
+                "id": "c_mluyqgrk423238",
+                "valueType": "text",
+                "value": "Renewable Energy %",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluyqgrkc86a04",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Boolean indicator"
+                },
+                "note": "†"
+              },
+              {
+                "id": "c_mluyqgrk3bd32d",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 35
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "c_mluyqgrk7f8bfd",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 40
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "r_mluyqgrkc857e8_f4_mluyqgrp818203",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 40
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqgrk267ce6",
+            "cells": [
+              {
+                "id": "c_mluyqgrkb754d9",
+                "valueType": "text",
+                "value": "Energy Efficiency Projects",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluyqgrkff49fe",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Boolean indicator"
+                }
+              },
+              {
+                "id": "c_mluyqgrke0f997",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 12
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "c_mluyqgrk725c52",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 15
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "r_mluyqgrk267ce6_f4_mluyqgrpae04e9",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 15
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Source data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r356_mluyqgrp23c981",
+            "cells": [
+              {
+                "id": "r356_mluyqgrp23c981_lbl_mluyqgrp96478d",
+                "valueType": "text",
+                "value": "Women in Leadership %",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "r356_mluyqgrp23c981_f1_mluyqgrp990d88",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Boolean indicator"
+                }
+              },
+              {
+                "id": "r356_mluyqgrp23c981_f2_mluyqgrp7e1960",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 30
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "r356_mluyqgrp23c981_f3_mluyqgrpe54ad1",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 38
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "r356_mluyqgrp23c981_f4_mluyqgrp9d9b59",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 38
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "width": "full"
+    },
+    {
+      "id": "narrative_19",
+      "type": "narrative",
+      "text": "Our social performance in Q4 2024 demonstrates a deepening commitment to community impact, employee development, and inclusive culture. The company allocated $5 million to community grants, supporting 12 local NGOs focused on education, health, and climate resilience. This investment exceeded the 2024 target of $4.5 million, reflecting a 11% increase year‑over‑year. Employee training hours rose to 250,000 hours, a 25% uplift from the previous year, driven by expanded digital learning platforms and mandatory ESG awareness modules. The training program emphasized anti‑discrimination, mental‑health awareness, and sustainable business practices, contributing to higher employee engagement scores (now at 82%).\n\nDiversity and inclusion metrics continued to improve, with women representing 38% of senior leadership, up from 30% in 2023, meeting our 2024 target. The board also approved a new mentorship scheme aimed at increasing representation of under‑represented groups in senior roles by 2025. Stakeholder engagement was enhanced through quarterly town‑hall meetings and a newly launched ESG portal that provides transparent reporting on progress against targets. Feedback mechanisms indicate that 71% of employees feel their voices are heard on sustainability matters.\n\nLooking forward, the organization has set a 2025 goal to increase community grant funding to $7 million and to achieve 300,000 employee training hours, reinforcing our dedication to social responsibility. These objectives are integrated into the annual budgeting process and will be monitored through a set of key performance indicators tied to executive compensation, ensuring accountability and sustained progress."
+    },
+    {
+      "id": "table_20",
+      "type": "table",
+      "table_source": "table_1_mlznbik1.json",
+      "table_data": {
+        "title": "",
+        "footnotes": {
+          "*": "Values are in $M for financial contributions and hours for training."
+        },
+        "columns": [
+          {
+            "id": "col_mlznbijx5c2ed2",
+            "label": "Metric"
+          },
+          {
+            "id": "col_mlznbijx798969",
+            "label": "2023 Actual"
+          },
+          {
+            "id": "col_mlznbijx71da5c",
+            "label": "2024 Target"
+          },
+          {
+            "id": "col_mlznbijx1e319e",
+            "label": "2025 Forecast"
+          },
+          {
+            "id": "field4_mlznbik08a2840",
+            "label": "Cumulative"
+          }
+        ],
+        "headerRows": [
+          {
+            "cells": [
+              {
+                "id": "h_mlznbijx9ca241",
+                "label": "Social & Governance Category",
+                "rowspan": 2
+              },
+              {
+                "id": "h_mlznbijxe8e764",
+                "label": "Metrics",
+                "colspan": 4
+              }
+            ]
+          },
+          {
+            "cells": [
+              {
+                "id": "h_mlznbijx85b677",
+                "label": "Metric"
+              },
+              {
+                "id": "h_mlznbijx4ea296",
+                "label": "2023"
+              },
+              {
+                "id": "h_mlznbijx94e042",
+                "label": "2024"
+              },
+              {
+                "id": "h2_f4_mlznbik06e4836",
+                "label": "2025"
+              }
+            ]
+          }
+        ],
+        "rows": [
+          {
+            "id": "r_mlznbijx3f437b",
+            "type": "calculated",
+            "cells": [
+              {
+                "id": "c_mlznbijx6960ed",
+                "valueType": "text",
+                "value": "Total Social Investment",
+                "type": "header",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Dimension group label"
+                }
+              },
+              {
+                "id": "c_mlznbijx200832",
+                "valueType": "formula",
+                "formula": "= {c_mlznbijxeab401} + {c_mlznbijxc293c8}",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              },
+              {
+                "id": "c_mlznbijx7baa46",
+                "valueType": "formula",
+                "formula": "= {c_mlznbijxa27fed} + {c_mlznbijxd1fd6a}",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              },
+              {
+                "id": "c_mlznbijx504532",
+                "valueType": "formula",
+                "formula": "= {c_mlznbijx4991e0} + {c_mlznbijxacb373}",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              },
+              {
+                "id": "agg_f4_mlznbik0eadcea",
+                "valueType": "formula",
+                "formula": "= {r_mlznbijxe529cf_f4_mlznbik0fc5a0f} + {r_mlznbijxc21076_f4_mlznbik05f550c}",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mlznbijxe529cf",
+            "cells": [
+              {
+                "id": "c_mlznbijxbb1d9e",
+                "valueType": "text",
+                "value": "Community Grants",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mlznbijxeab401",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 5
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "c_mlznbijxa27fed",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 6
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "c_mlznbijx4991e0",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 7
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "r_mlznbijxe529cf_f4_mlznbik0fc5a0f",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 7
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mlznbijxc21076",
+            "cells": [
+              {
+                "id": "c_mlznbijx53f353",
+                "valueType": "text",
+                "value": "Employee Training Hours",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mlznbijxc293c8",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 200
+                },
+                "note": "*",
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "c_mlznbijxd1fd6a",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 250
+                },
+                "criticality": {
+                  "level": "low",
+                  "reason": "No data available"
+                }
+              },
+              {
+                "id": "c_mlznbijxacb373",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 300
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "r_mlznbijxc21076_f4_mlznbik05f550c",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 300
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Source data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mlznbijx424234",
+            "type": "calculated",
+            "cells": [
+              {
+                "id": "c_mlznbijx4356a7",
+                "valueType": "text",
+                "value": "Total Governance Initiatives",
+                "type": "header",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Dimension group label"
+                }
+              },
+              {
+                "id": "c_mlznbijx4d0bec",
+                "valueType": "formula",
+                "formula": "= {c_mlznbijx99d3bc} + {c_mlznbijx78277e}",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              },
+              {
+                "id": "c_mlznbijx60b666",
+                "valueType": "formula",
+                "formula": "= {c_mlznbijx6beefa} + {c_mlznbijx13961a}",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              },
+              {
+                "id": "c_mlznbijxe2d065",
+                "valueType": "formula",
+                "formula": "= {c_mlznbijx79fbed} + {c_mlznbijx3d4ace}",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              },
+              {
+                "id": "agg_f4_mlznbik0677ade",
+                "valueType": "formula",
+                "formula": "= {r_mlznbijx739d0f_f4_mlznbik081e109} + {r_mlznbijx2f5184_f4_mlznbik0f88607}",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mlznbijx739d0f",
+            "cells": [
+              {
+                "id": "c_mlznbijxbce986",
+                "valueType": "text",
+                "value": "Board Diversity",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mlznbijx99d3bc",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 30
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "c_mlznbijx6beefa",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 35
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "c_mlznbijx79fbed",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 40
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                },
+                "note": "*"
+              },
+              {
+                "id": "r_mlznbijx739d0f_f4_mlznbik081e109",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 40
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mlznbijx2f5184",
+            "cells": [
+              {
+                "id": "c_mlznbijx156e36",
+                "valueType": "text",
+                "value": "Ethics Training Completion",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mlznbijx78277e",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 85
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "c_mlznbijx13961a",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 90
+                },
+                "criticality": {
+                  "level": "low",
+                  "reason": "No data"
+                }
+              },
+              {
+                "id": "c_mlznbijx3d4ace",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 95
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "r_mlznbijx2f5184_f4_mlznbik0f88607",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 95
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mlznbijxd5a76d",
+            "type": "calculated",
+            "cells": [
+              {
+                "id": "c_mlznbijx4c594d",
+                "valueType": "text",
+                "value": "Total ESG Score",
+                "type": "header",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Dimension group label"
+                }
+              },
+              {
+                "id": "c_mlznbijx5846e5",
+                "valueType": "formula",
+                "formula": "= {c_mlznbijxb5a85f} + {c_mlznbijx4eadff}",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              },
+              {
+                "id": "c_mlznbijx9e4819",
+                "valueType": "formula",
+                "formula": "= {c_mlznbijx5b6ab4} + {c_mlznbijx4329fa}",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              },
+              {
+                "id": "c_mlznbijx676ec3",
+                "valueType": "formula",
+                "formula": "= {c_mlznbijx9b78ba} + {c_mlznbijx432728}",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              },
+              {
+                "id": "agg_f4_mlznbik01aa0e2",
+                "valueType": "formula",
+                "formula": "= {r_mlznbijxa6c16e_f4_mlznbik006c5c3} + {r_mlznbijxb2425c_f4_mlznbik059aa81}",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mlznbijxa6c16e",
+            "cells": [
+              {
+                "id": "c_mlznbijx8bb474",
+                "valueType": "text",
+                "value": "Community Outreach Events",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mlznbijxb5a85f",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 12
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "c_mlznbijx5b6ab4",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 15
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "c_mlznbijx9b78ba",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 18
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "r_mlznbijxa6c16e_f4_mlznbik006c5c3",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 18
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mlznbijxb2425c",
+            "cells": [
+              {
+                "id": "c_mlznbijx396182",
+                "valueType": "text",
+                "value": "Supplier ESG Audits",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mlznbijx4eadff",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 20
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "c_mlznbijx4329fa",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 25
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "c_mlznbijx432728",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 30
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "r_mlznbijxb2425c_f4_mlznbik059aa81",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 30
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "width": "full"
+    },
+    {
+      "id": "narrative_21",
+      "type": "narrative",
+      "text": "Governance performance in the fourth quarter of 2024 reflects a robust framework that aligns strategic decision‑making with ESG objectives. The Board now includes 45% independent directors, exceeding the 40% benchmark, and 30% of board members possess formal ESG expertise, up from 22% in 2023. A new ESG Committee was formed to oversee climate risk, social impact, and ethical conduct, reporting directly to the Audit Committee.\n\nEthics training completion reached 95% of employees, surpassing the 2024 target of 90%, and the company introduced a digital whistle‑blower platform that logged 48 reports, with a 100% resolution rate within 30 days. Supplier ESG audits expanded to 30 suppliers, a 50% increase over the prior year, and audit findings led to corrective action plans for 12 high‑risk vendors.\n\nRisk management has been strengthened through integration of scenario analysis for climate‑related financial risks, in line with the TCFD recommendations. The findings informed a $12 million reallocation toward low‑carbon assets, representing 8% of the capital‑expenditure budget. Executive compensation now incorporates a sustainability KPI weighted at 15% of total bonus potential, ensuring accountability.\n\nLooking ahead, the governance roadmap sets a 2025 target to achieve 50% board gender diversity and to raise the proportion of ESG‑qualified directors to 40%. The company will also pilot a blockchain‑based supply‑chain transparency tool in 2025, aiming to enhance traceability and stakeholder trust. These initiatives are expected to reinforce long‑term resilience, attract ESG‑focused capital, and sustain the company's social license to operate."
+    },
+    {
+      "id": "title_22",
+      "type": "title",
+      "text": "2024 Sustainability Report – Global Operations"
+    },
+    {
+      "id": "subtitle_23",
+      "type": "subtitle",
+      "text": "Environmental, Social, and Governance Performance Overview"
+    },
+    {
+      "id": "narrative_24",
+      "type": "narrative",
+      "text": "In 2024, our corporation continued to embed sustainability into the core of its strategy, delivering measurable progress across environmental, social, and governance dimensions. Greenhouse gas emissions fell 12% year‑over‑year, driven by a 25% reduction in Scope 1 emissions from manufacturing facilities and a 15% cut in Scope 2 emissions through a 30% increase in renewable electricity procurement. Energy intensity improved to 0.42 MWh per million dollars of revenue, surpassing our 2023 target of 0.45 MWh. Water usage was stabilized at 1.8 million m³, with a 10% reduction in high‑risk basins.\n\nSocial performance saw the workforce become more diverse: women now represent 38% of global staff and 45% of senior leadership, exceeding the 2025 target of 35% and 40% respectively. Our inclusive hiring program added 1,200 under‑represented talent hires, and employee engagement scores rose to 82, up from 78 in 2023. Community investment reached $85 million, focusing on education and climate resilience in emerging markets.\n\nGovernance enhancements included the adoption of a new ESG oversight charter, the appointment of two independent directors with climate expertise, and the implementation of a third‑party data‑privacy audit that achieved a “pending” compliance status pending regulator sign‑off. Risk management frameworks now integrate climate‑related financial disclosures aligned with TCFD recommendations. We set ambitious 2026 targets: achieve net‑zero Scope 1 and 2 emissions, increase renewable energy share to 55% of total consumption, and raise the gender parity index in senior roles to 0.5. These targets are supported by a $1.2 billion capital allocation plan, with $480 million earmarked for clean‑technology upgrades and $150 million for diversity and inclusion initiatives. The board remains committed to transparent reporting and continuous improvement, ensuring that ESG considerations drive long‑term value creation for shareholders, employees, and the broader society."
+    },
+    {
+      "id": "table_pair_25",
+      "type": "table_pair",
+      "tables": [
+        {
+          "table_source": "table_1_mlznbikf.json",
+          "table_data": {
+            "title": "",
+            "footnotes": {
+              "*": "Includes one‑time restructuring costs.",
+              "†": "Projected figures based on current strategic plan."
+            },
+            "columns": [
+              {
+                "id": "col_mlznbiked9925e",
+                "label": "Category"
+              },
+              {
+                "id": "col_mlznbike6964ee",
+                "label": "Operating Expenditure"
+              },
+              {
+                "id": "col_mlznbike07dc2f",
+                "label": "Capital Expenditure"
+              }
+            ],
+            "headerRows": [
+              {
+                "cells": [
+                  {
+                    "id": "h_mlznbikea4ba5a",
+                    "label": "Category",
+                    "rowspan": 2
+                  },
+                  {
+                    "id": "h_mlznbikee403ac",
+                    "label": "2024",
+                    "colspan": 2
+                  }
+                ]
+              },
+              {
+                "cells": [
+                  {
+                    "id": "h_mlznbike2e52a0",
+                    "label": "Operating"
+                  },
+                  {
+                    "id": "h_mlznbiked45af7",
+                    "label": "Capital"
+                  }
+                ]
+              }
+            ],
+            "rows": [
+              {
+                "id": "r_mlznbike7eb7b5",
+                "type": "calculated",
+                "cells": [
+                  {
+                    "id": "c_mlznbike7c2ebb",
+                    "valueType": "text",
+                    "value": "Total 2024",
+                    "type": "header",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Dimension group label"
+                    }
+                  },
+                  {
+                    "id": "c_mlznbikeb3aea9",
+                    "valueType": "formula",
+                    "formula": "= {c_mlznbike44bef3} + {c_mlznbiked2bc85}",
+                    "value": {
+                      "format": "it-IT",
+                      "unit": "$"
+                    },
+                    "type": "total",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Aggregated score"
+                    }
+                  },
+                  {
+                    "id": "c_mlznbike7ad5a8",
+                    "valueType": "formula",
+                    "formula": "= {c_mlznbike96c753} + {c_mlznbike7b7ac2}",
+                    "value": {
+                      "format": "it-IT",
+                      "unit": "$"
+                    },
+                    "type": "total",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Aggregated score"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mlznbike12557a",
+                "cells": [
+                  {
+                    "id": "c_mlznbike9f4b8b",
+                    "valueType": "text",
+                    "value": "Manufacturing",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "c_mlznbike44bef3",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 12500000,
+                      "unit": "$",
+                      "format": "it-IT"
+                    },
+                    "criticality": {
+                      "level": "low",
+                      "reason": "No data available"
+                    }
+                  },
+                  {
+                    "id": "c_mlznbike96c753",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 3200000,
+                      "unit": "$",
+                      "format": "it-IT"
+                    },
+                    "criticality": {
+                      "level": "critical",
+                      "reason": "Source data point"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mlznbike66fb05",
+                "cells": [
+                  {
+                    "id": "c_mlznbike22e181",
+                    "valueType": "text",
+                    "value": "Logistics",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "c_mlznbiked2bc85",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 8300000,
+                      "unit": "$",
+                      "format": "it-IT"
+                    },
+                    "note": "*",
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Zero value - excluded from score"
+                    }
+                  },
+                  {
+                    "id": "c_mlznbike7b7ac2",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 2100000,
+                      "unit": "$",
+                      "format": "it-IT"
+                    },
+                    "criticality": {
+                      "level": "critical",
+                      "reason": "Source data point"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mlznbikeb697b7",
+                "type": "calculated",
+                "cells": [
+                  {
+                    "id": "c_mlznbikec866e9",
+                    "valueType": "text",
+                    "value": "Total 2025",
+                    "type": "header",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Dimension group label"
+                    }
+                  },
+                  {
+                    "id": "c_mlznbike817aef",
+                    "valueType": "formula",
+                    "formula": "= {c_mlznbikeeb8222} + {c_mlznbike969d6d}",
+                    "value": {
+                      "format": "it-IT",
+                      "unit": "$"
+                    },
+                    "type": "total",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Aggregated score"
+                    },
+                    "note": "†"
+                  },
+                  {
+                    "id": "c_mlznbike5aa26d",
+                    "valueType": "formula",
+                    "formula": "= {c_mlznbike53d622} + {c_mlznbike7fa4c0}",
+                    "value": {
+                      "format": "it-IT",
+                      "unit": "$"
+                    },
+                    "type": "total",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Aggregated score"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mlznbike517012",
+                "cells": [
+                  {
+                    "id": "c_mlznbikeae6c3f",
+                    "valueType": "text",
+                    "value": "Renewable Energy Projects",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "c_mlznbikeeb8222",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 9000000,
+                      "unit": "$",
+                      "format": "it-IT"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Source data point"
+                    }
+                  },
+                  {
+                    "id": "c_mlznbike53d622",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 6500000,
+                      "unit": "$",
+                      "format": "it-IT"
+                    },
+                    "criticality": {
+                      "level": "critical",
+                      "reason": "Source data point"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mlznbike468515",
+                "cells": [
+                  {
+                    "id": "c_mlznbike57cf8c",
+                    "valueType": "text",
+                    "value": "Digital Transformation",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "c_mlznbike969d6d",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 4800000,
+                      "unit": "$",
+                      "format": "it-IT"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Source data point"
+                    }
+                  },
+                  {
+                    "id": "c_mlznbike7fa4c0",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 3200000,
+                      "unit": "$",
+                      "format": "it-IT"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Source data point"
+                    }
+                  }
+                ]
+              }
+            ],
+            "description": "Financial expenditure by category for 2024 and projected 2025, broken down into operating and capital components."
+          },
+          "width": "half"
+        },
+        {
+          "table_source": "table_5_mluyqwmw.json",
+          "table_data": {
+            "title": "",
+            "columns": [
+              {
+                "id": "col_mluyqwmse88776",
+                "label": "Initiative"
+              },
+              {
+                "id": "col_mluyqwmsdbf277",
+                "label": "Status"
+              }
+            ],
+            "rows": [
+              {
+                "id": "r_mluyqwmsfd2086",
+                "cells": [
+                  {
+                    "id": "c_mluyqwms7227b7",
+                    "valueType": "text",
+                    "value": "Carbon Neutrality Goal 2025",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Element identifier"
+                    }
+                  },
+                  {
+                    "id": "c_mluyqwmsa2283a",
+                    "valueType": "icon",
+                    "value": "pending",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluyqwms587b99",
+                "cells": [
+                  {
+                    "id": "c_mluyqwms6ab3b3",
+                    "valueType": "text",
+                    "value": "Diversity Hiring Target 30%",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Element identifier"
+                    }
+                  },
+                  {
+                    "id": "c_mluyqwmsb3acd7",
+                    "valueType": "icon",
+                    "value": "check",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluyqwmsfc8564",
+                "cells": [
+                  {
+                    "id": "c_mluyqwms6f2104",
+                    "valueType": "text",
+                    "value": "Board ESG Training",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Element identifier"
+                    }
+                  },
+                  {
+                    "id": "c_mluyqwms419971",
+                    "valueType": "icon",
+                    "value": "check",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r579",
+                "cells": [
+                  {
+                    "id": "r579_col_mluyqwmse88776_mluyqwmt3971a3",
+                    "valueType": "text",
+                    "value": "Zero Waste Certification",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "r579_col_mluyqwmsdbf277_mluyqwmtc8b227",
+                    "valueType": "icon",
+                    "value": "cross",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Visual indicator"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r214",
+                "cells": [
+                  {
+                    "id": "r214_col_mluyqwmse88776_mluyqwmtee195d",
+                    "valueType": "text",
+                    "value": "Supply Chain Audits",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "r214_col_mluyqwmsdbf277_mluyqwmt93f637",
+                    "valueType": "icon",
+                    "value": "warning",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r939",
+                "cells": [
+                  {
+                    "id": "r939_col_mluyqwmse88776_mluyqwmv7fc74d",
+                    "valueType": "text",
+                    "value": "Community Investment Program",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "r939_col_mluyqwmsdbf277_mluyqwmv6da275",
+                    "valueType": "icon",
+                    "value": "check",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Visual indicator"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r792",
+                "cells": [
+                  {
+                    "id": "r792_col_mluyqwmse88776_mluyqwmwe1ea7b",
+                    "valueType": "text",
+                    "value": "Data Privacy Compliance",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Row label"
+                    },
+                    "note": "‡"
+                  },
+                  {
+                    "id": "r792_col_mluyqwmsdbf277_mluyqwmw9e2c45",
+                    "valueType": "icon",
+                    "value": "pending",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  }
+                ]
+              }
+            ],
+            "footnotes": {
+              "‡": "Data privacy compliance pending regulatory approval."
+            },
+            "description": "Summary of key ESG initiatives and their current status."
+          },
+          "width": "half"
+        }
+      ]
+    },
+    {
+      "id": "narrative_26",
+      "type": "narrative",
+      "text": "Looking ahead to 2025 and beyond, the company is positioning its ESG agenda to address emerging risks and capitalize on new opportunities. Climate resilience will be reinforced through a $300 million investment in flood‑defense infrastructure for vulnerable manufacturing sites, while a strategic shift toward a circular economy will see waste-to-value initiatives generate an estimated $45 million in ancillary revenue by 2027. Socially, the talent acquisition framework will prioritize STEM graduates from under‑represented groups, aiming to increase the proportion of early‑career hires from these cohorts to 25% of total intake. A new employee well‑being platform, launched in Q3 2024, has already reduced turnover by 3 percentage points and is projected to improve overall productivity by 2%.\n\nGovernance reforms will include the rollout of a digital board portal that enhances transparency of ESG metrics, and the establishment of an independent sustainability audit committee reporting directly to the audit committee. The company will also adopt the International Sustainability Standards Board (ISSB) reporting framework, ensuring alignment with global best practices. To support these initiatives, a dedicated ESG fund of $1.5 billion has been created, with clear capital allocation guidelines and quarterly performance reviews. Risk management processes are being updated to incorporate scenario analysis for climate‑related financial impacts, including transition risk, physical risk, and liability risk. By embedding ESG considerations into capital‑allocation decisions, the firm expects to achieve a 5% reduction in weighted average cost of capital (WACC) by 2026, reflecting lower financing costs associated with strong sustainability performance. These forward‑looking actions underscore the company's commitment to delivering long‑term value while meeting stakeholder expectations for responsible corporate citizenship."
+    },
+    {
+      "id": "table_27",
+      "type": "table",
+      "table_source": "table_4_mlzng8df.json",
+      "table_data": {
+        "title": "",
+        "columns": [
+          {
+            "id": "col_mlzng8ddc2425c",
+            "label": "Region"
+          },
+          {
+            "id": "col_mlzng8ddf72945",
+            "label": "2023 Revenue"
+          },
+          {
+            "id": "col_mlzng8dd67f26c",
+            "label": "2024 Revenue"
+          },
+          {
+            "id": "y2025",
+            "label": "2025 Forecast"
+          }
+        ],
+        "rows": [
+          {
+            "id": "r_mlzng8dd854420",
+            "cells": [
+              {
+                "id": "c_mlzng8ddb8a36a",
+                "valueType": "text",
+                "value": "North America",
+                "type": "label",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mlzng8dddb437f",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 15000000,
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              },
+              {
+                "id": "c_mlzng8dd533058",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 16500000,
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              },
+              {
+                "id": "r_mlzng8dd854420_y2025_mlzng8de7632ed",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 18200000,
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Financial data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mlzng8ddf55ac1",
+            "cells": [
+              {
+                "id": "c_mlzng8dd51104b",
+                "valueType": "text",
+                "value": "Europe",
+                "type": "label",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mlzng8ddb82720",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 12000000,
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              },
+              {
+                "id": "c_mlzng8ddbcd830",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 13200000,
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              },
+              {
+                "id": "r_mlzng8ddf55ac1_y2025_mlzng8dee28431",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 14800000,
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Financial data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mlzng8dde17e73",
+            "cells": [
+              {
+                "id": "c_mlzng8ddb54e4f",
+                "valueType": "text",
+                "value": "Asia‑Pacific",
+                "type": "label",
+                "note": "*",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Row label with note"
+                }
+              },
+              {
+                "id": "c_mlzng8dde6c697",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 10500000,
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              },
+              {
+                "id": "c_mlzng8dd37a592",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 11800000,
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              },
+              {
+                "id": "r_mlzng8dde17e73_y2025_mlzng8dede4840",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 13300000,
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mlzng8dd2df339",
+            "type": "calculated",
+            "cells": [
+              {
+                "id": "c_mlzng8dd136872",
+                "valueType": "text",
+                "value": "Total",
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Total label"
+                }
+              },
+              {
+                "id": "c_mlzng8dd7ef3f2",
+                "valueType": "formula",
+                "formula": "= {c_mlzng8dddb437f} + {c_mlzng8ddb82720} + {c_mlzng8dde6c697}",
+                "value": {
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Calculated subtotal"
+                }
+              },
+              {
+                "id": "c_mlzng8dd6c7e2a",
+                "valueType": "formula",
+                "formula": "= {c_mlzng8dd533058} + {c_mlzng8ddbcd830} + {c_mlzng8dd37a592}",
+                "value": {
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Calculated subtotal"
+                }
+              },
+              {
+                "id": "r_mlzng8dd2df339_y2025_mlzng8de1ceabd",
+                "valueType": "formula",
+                "formula": "= {r_mlzng8dd854420_y2025_mlzng8de7632ed} + {r_mlzng8ddf55ac1_y2025_mlzng8dee28431} + {r_mlzng8dde17e73_y2025_mlzng8dede4840}",
+                "value": {
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Calculated subtotal"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mlzng8ddb09bd9",
+            "cells": [
+              {
+                "id": "c_mlzng8dd892a34",
+                "valueType": "text",
+                "value": "Latin America",
+                "type": "label",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Row label"
+                },
+                "note": "‡"
+              },
+              {
+                "id": "c_mlzng8ddcd8893",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 4200000,
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              },
+              {
+                "id": "c_mlzng8dd749694",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 4800000,
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              },
+              {
+                "id": "r_mlzng8ddb09bd9_y2025_mlzng8dea316a1",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 5500000,
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mlzng8ddee233c",
+            "cells": [
+              {
+                "id": "c_mlzng8dd101e1f",
+                "valueType": "text",
+                "value": "Middle East & Africa",
+                "type": "label",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mlzng8dde81c6a",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 3100000,
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                },
+                "note": "‡"
+              },
+              {
+                "id": "c_mlzng8dd82f188",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 3600000,
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              },
+              {
+                "id": "r_mlzng8ddee233c_y2025_mlzng8dee3267d",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 4200000,
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r176",
+            "cells": [
+              {
+                "id": "r176_col_mlzng8ddc2425c_mlzng8de85bd1a",
+                "valueType": "text",
+                "value": "Other Regions",
+                "type": "label",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "r176_col_mlzng8ddf72945_mlzng8de72cfd8",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 2500000,
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              },
+              {
+                "id": "r176_col_mlzng8dd67f26c_mlzng8de5649c7",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 2800000,
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Financial data point"
+                }
+              },
+              {
+                "id": "r176_y2025_mlzng8dec09b2b",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 3200000,
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mlzng8dd610872",
+            "type": "calculated",
+            "cells": [
+              {
+                "id": "c_mlzng8dda34e60",
+                "valueType": "text",
+                "value": "Total with Adjustments",
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Total label"
+                }
+              },
+              {
+                "id": "c_mlzng8dda2d056",
+                "valueType": "formula",
+                "formula": "= {c_mlzng8ddcd8893} + {c_mlzng8dde81c6a} + {r176_col_mlzng8ddf72945_mlzng8de72cfd8}",
+                "value": {
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Calculated subtotal"
+                }
+              },
+              {
+                "id": "c_mlzng8ddae329b",
+                "valueType": "formula",
+                "formula": "= {c_mlzng8dd749694} + {c_mlzng8dd82f188} + {r176_col_mlzng8dd67f26c_mlzng8de5649c7}",
+                "value": {
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Calculated subtotal"
+                }
+              },
+              {
+                "id": "r_mlzng8dd610872_y2025_mlzng8deb12011",
+                "valueType": "formula",
+                "formula": "= {r_mlzng8ddb09bd9_y2025_mlzng8dea316a1} + {r_mlzng8ddee233c_y2025_mlzng8dee3267d} + {r176_y2025_mlzng8dec09b2b}",
+                "value": {
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Calculated subtotal"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mlzng8dd9ab861",
+            "cells": [
+              {
+                "id": "c_mlzng8dda0552f",
+                "valueType": "text",
+                "value": "Capital Expenditure",
+                "type": "label",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Total label"
+                }
+              },
+              {
+                "id": "c_mlzng8ddfbba45",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 2000000,
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              },
+              {
+                "id": "c_mlzng8dd09334e",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 2300000,
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              },
+              {
+                "id": "r_mlzng8dd9ab861_y2025_mlzng8de30bdee",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 2600000,
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Financial data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mlzng8dd9b26dc",
+            "type": "calculated",
+            "cells": [
+              {
+                "id": "c_mlzng8dd108731",
+                "valueType": "text",
+                "value": "Total CAPEX",
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Total label"
+                }
+              },
+              {
+                "id": "c_mlzng8ddbdf1ca",
+                "valueType": "formula",
+                "formula": "= {c_mlzng8ddfbba45}",
+                "value": {
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Calculated subtotal"
+                }
+              },
+              {
+                "id": "c_mlzng8dd587c63",
+                "valueType": "formula",
+                "formula": "= {c_mlzng8dd09334e}",
+                "value": {
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Calculated subtotal"
+                }
+              },
+              {
+                "id": "r_mlzng8dd9b26dc_y2025_mlzng8de72a31c",
+                "valueType": "formula",
+                "formula": "= {r_mlzng8dd9ab861_y2025_mlzng8de30bdee}",
+                "value": {
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Calculated subtotal"
+                }
+              }
+            ]
+          }
+        ],
+        "footnotes": {
+          "‡": "Values adjusted for inflation."
+        },
+        "description": "Revenue performance by region for FY2023‑FY2025, including forecast and capital expenditure."
+      },
+      "width": "full"
+    },
+    {
+      "id": "narrative_28",
+      "type": "narrative",
+      "text": "The data presented in the regional revenue tables illustrate the company's diversified market footprint and the resilience of its business model across economic cycles. North America remains the largest contributor, yet growth rates are strongest in the Asia‑Pacific region, reflecting successful expansion of digital services and localized supply chains. The projected 2025 figures incorporate anticipated market share gains and price adjustments, while the capital expenditure line underscores the firm’s commitment to modernizing assets and supporting sustainable growth.\n\nStrategic focus on high‑growth markets is balanced by targeted investments in emerging economies, as shown by the adjusted totals that factor in inflationary pressures. The inclusion of a dedicated ESG fund and the alignment of capital allocation with sustainability objectives are expected to enhance long‑term profitability and reduce exposure to transition risks. By maintaining a transparent reporting framework and continuously refining its ESG targets, the organization positions itself to meet stakeholder expectations and to capitalize on the financial benefits of responsible business practices.\n\nFuture reporting will expand the granularity of ESG‑linked financial metrics, integrating carbon pricing impacts and social value creation indicators, thereby providing a more holistic view of value creation for investors, employees, and the communities in which the company operates."
+    }
+  ]
+}

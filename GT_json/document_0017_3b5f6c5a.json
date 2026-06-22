@@ -1,0 +1,869 @@
+{
+  "doc_id": "ESG-2024-017",
+  "file_name": "integrated_sustainability_performance_2024.pdf",
+  "doc_category": "ESG_Report",
+  "language": "en",
+  "structure_type": 2,
+  "structure_name": "Title-Text-TablePair-Text-TablePair",
+  "content": [
+    {
+      "id": "title_0",
+      "type": "title",
+      "text": "2024 Integrated ESG Performance Overview"
+    },
+    {
+      "id": "narrative_1",
+      "type": "narrative",
+      "text": "In 2024, the company strengthened its environmental, social, and governance (ESG) performance through measurable targets, improved transparency, and enhanced risk oversight. Scope 1 and Scope 2 greenhouse gas emissions declined as a result of energy efficiency upgrades, electrification of fleet assets, and increased procurement of renewable electricity. The organization expanded its renewable energy portfolio through long-term power purchase agreements and on-site solar installations, reducing carbon intensity per unit of revenue. Water stewardship initiatives in high-risk regions focused on recycling and process optimization, lowering total freshwater withdrawal.\n\nFrom a social perspective, workforce diversity improved across management levels, supported by inclusive hiring practices and leadership development programs. Employee engagement scores increased, and voluntary turnover decreased year-over-year. The company maintained a strong safety culture, achieving a reduction in recordable incident rates.\n\nGovernance enhancements included strengthened board independence, integration of ESG metrics into executive compensation, and expanded enterprise risk management processes covering climate risk, cybersecurity, and supply chain resilience. Collectively, these initiatives position the company to meet its 2030 science-aligned targets while creating long-term stakeholder value."
+    },
+    {
+      "id": "table_pair_2",
+      "type": "table_pair",
+      "tables": [
+        {
+          "table_source": "table_5_mluyqwoq.json",
+          "table_data": {
+            "title": "",
+            "columns": [
+              {
+                "id": "col_mluyqwopa7db42",
+                "label": "Policy Area"
+              },
+              {
+                "id": "col_mluyqwop469b8e",
+                "label": "Current Status"
+              },
+              {
+                "id": "col_mluyqwopada95d",
+                "label": "Board Oversight"
+              }
+            ],
+            "rows": [
+              {
+                "id": "r_mluyqwop98a472",
+                "cells": [
+                  {
+                    "id": "c_mluyqwopb80635",
+                    "valueType": "text",
+                    "value": "Climate Change Strategy",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Element identifier"
+                    }
+                  },
+                  {
+                    "id": "c_mluyqwop51a41a",
+                    "valueType": "icon",
+                    "value": "cross",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  },
+                  {
+                    "id": "c_mluyqwop324437",
+                    "valueType": "boolean",
+                    "value": true,
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Presence status"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluyqwop281a95",
+                "cells": [
+                  {
+                    "id": "c_mluyqwop132eb6",
+                    "valueType": "text",
+                    "value": "Diversity, Equity & Inclusion",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Element identifier"
+                    }
+                  },
+                  {
+                    "id": "c_mluyqwop725ffe",
+                    "valueType": "icon",
+                    "value": "cross",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  },
+                  {
+                    "id": "c_mluyqwopef780e",
+                    "valueType": "boolean",
+                    "value": true,
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Presence status"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluyqwop5ea9a4",
+                "cells": [
+                  {
+                    "id": "c_mluyqwop50c0fb",
+                    "valueType": "text",
+                    "value": "Human Rights Policy",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Element identifier"
+                    }
+                  },
+                  {
+                    "id": "c_mluyqwop6d4464",
+                    "valueType": "icon",
+                    "value": "warning",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    },
+                    "note": "*"
+                  },
+                  {
+                    "id": "c_mluyqwopad221e",
+                    "valueType": "boolean",
+                    "value": true,
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Presence status"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "s149",
+                "cells": [
+                  {
+                    "id": "s149_col_mluyqwopa7db42_mluyqwoqf9a929",
+                    "valueType": "text",
+                    "value": "Data Privacy & Cybersecurity",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "s149_col_mluyqwop469b8e_mluyqwoq7cf400",
+                    "valueType": "icon",
+                    "value": "check",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Visual indicator"
+                    },
+                    "note": "*"
+                  },
+                  {
+                    "id": "s149_col_mluyqwopada95d_mluyqwoq7beaef",
+                    "valueType": "boolean",
+                    "value": true,
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Status indicator"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r456",
+                "cells": [
+                  {
+                    "id": "r456_col_mluyqwopa7db42_mluyqwoq93ed6a",
+                    "valueType": "text",
+                    "value": "Sustainable Procurement",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "r456_col_mluyqwop469b8e_mluyqwoq9a64d4",
+                    "valueType": "icon",
+                    "value": "pending",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  },
+                  {
+                    "id": "r456_col_mluyqwopada95d_mluyqwoq6fb032",
+                    "valueType": "boolean",
+                    "value": false,
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Status indicator"
+                    }
+                  }
+                ]
+              }
+            ],
+            "footnotes": {
+              "*": "Indicates areas undergoing enhancement or external assurance review during the reporting period."
+            },
+            "description": "This table summarizes the implementation status and board oversight of key ESG-related policies across environmental, social, and governance domains."
+          },
+          "width": "half"
+        },
+        {
+          "table_source": "table_5_mluyqwmw.json",
+          "table_data": {
+            "title": "",
+            "columns": [
+              {
+                "id": "col_mluyqwmse88776",
+                "label": "Risk Category"
+              },
+              {
+                "id": "col_mluyqwmsdbf277",
+                "label": "Trend"
+              }
+            ],
+            "rows": [
+              {
+                "id": "r_mluyqwmsfd2086",
+                "cells": [
+                  {
+                    "id": "c_mluyqwms7227b7",
+                    "valueType": "text",
+                    "value": "Physical Climate Risk",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Element identifier"
+                    }
+                  },
+                  {
+                    "id": "c_mluyqwmsa2283a",
+                    "valueType": "icon",
+                    "value": "growth",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluyqwms587b99",
+                "cells": [
+                  {
+                    "id": "c_mluyqwms6ab3b3",
+                    "valueType": "text",
+                    "value": "Transition Risk",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Element identifier"
+                    }
+                  },
+                  {
+                    "id": "c_mluyqwmsb3acd7",
+                    "valueType": "icon",
+                    "value": "growth",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluyqwmsfc8564",
+                "cells": [
+                  {
+                    "id": "c_mluyqwms6f2104",
+                    "valueType": "text",
+                    "value": "Workforce Retention",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Element identifier"
+                    }
+                  },
+                  {
+                    "id": "c_mluyqwms419971",
+                    "valueType": "icon",
+                    "value": "decline",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r579",
+                "cells": [
+                  {
+                    "id": "r579_col_mluyqwmse88776_mluyqwmt3971a3",
+                    "valueType": "text",
+                    "value": "Supply Chain Disruption",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "r579_col_mluyqwmsdbf277_mluyqwmtc8b227",
+                    "valueType": "icon",
+                    "value": "growth",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Visual indicator"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r214",
+                "cells": [
+                  {
+                    "id": "r214_col_mluyqwmse88776_mluyqwmtee195d",
+                    "valueType": "text",
+                    "value": "Regulatory Compliance",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "r214_col_mluyqwmsdbf277_mluyqwmt93f637",
+                    "valueType": "icon",
+                    "value": "flat",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r939",
+                "cells": [
+                  {
+                    "id": "r939_col_mluyqwmse88776_mluyqwmv7fc74d",
+                    "valueType": "text",
+                    "value": "Community Relations",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "r939_col_mluyqwmsdbf277_mluyqwmv6da275",
+                    "valueType": "icon",
+                    "value": "decline",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Visual indicator"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r792",
+                "cells": [
+                  {
+                    "id": "r792_col_mluyqwmse88776_mluyqwmwe1ea7b",
+                    "valueType": "text",
+                    "value": "Emerging ESG Regulations",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Row label"
+                    },
+                    "note": "‡"
+                  },
+                  {
+                    "id": "r792_col_mluyqwmsdbf277_mluyqwmw9e2c45",
+                    "valueType": "icon",
+                    "value": "growth",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  }
+                ]
+              }
+            ],
+            "footnotes": {
+              "‡": "Reflects anticipated regulatory developments in key operating jurisdictions over the next 2–3 years."
+            },
+            "description": "This table outlines major ESG-related risks and their current directional trend based on internal risk assessments."
+          },
+          "width": "half"
+        }
+      ]
+    },
+    {
+      "id": "narrative_3",
+      "type": "narrative",
+      "text": "Capital allocation in 2024 was increasingly aligned with sustainability priorities and long-term resilience. The company directed significant investments toward decarbonization initiatives, including energy efficiency retrofits, electrification of industrial processes, and digital optimization technologies. Environmental capital expenditures were evaluated using an internal carbon price to ensure alignment with net-zero commitments. Additionally, green financing instruments were utilized to support renewable energy projects and low-carbon product innovation.\n\nOperational expenditures also reflected a strong commitment to social responsibility. Investments in workforce training, health and safety systems, and community development programs contributed to improved employee well-being and stronger stakeholder relationships. The organization maintained disciplined governance over ESG spending, with oversight from the audit and sustainability committees to ensure transparency and accountability.\n\nLooking ahead, management has committed to scaling sustainable investment while balancing financial performance. Scenario analysis and stress testing are embedded into financial planning processes to assess climate-related risks and opportunities. This integrated approach ensures that ESG considerations remain central to capital deployment and long-term value creation."
+    },
+    {
+      "id": "table_pair_4",
+      "type": "table_pair",
+      "tables": [
+        {
+          "table_source": "table_4_mluz59nc.json",
+          "table_data": {
+            "title": "",
+            "columns": [
+              {
+                "id": "col_mluz59nc7b48ab",
+                "label": "Investment Category"
+              },
+              {
+                "id": "col_mluz59nc9fc4d0",
+                "label": "Amount (USD)"
+              }
+            ],
+            "rows": [
+              {
+                "id": "r_mluz59ncb71207",
+                "cells": [
+                  {
+                    "id": "c_mluz59ncbaf6a3",
+                    "valueType": "text",
+                    "value": "Renewable Energy Projects",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nc6388f4",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 125000000,
+                      "format": "en-US",
+                      "unit": "$"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Financial data point"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nca0f0e4",
+                "cells": [
+                  {
+                    "id": "c_mluz59nce14e57",
+                    "valueType": "text",
+                    "value": "Energy Efficiency Upgrades",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nce01ca3",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 85000000,
+                      "format": "en-US",
+                      "unit": "$"
+                    },
+                    "criticality": {
+                      "level": "critical",
+                      "reason": "Financial data point"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nc9941ff",
+                "cells": [
+                  {
+                    "id": "c_mluz59nc5987ea",
+                    "valueType": "text",
+                    "value": "Low-Carbon R&D",
+                    "type": "label",
+                    "note": "*",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Row label with note"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nc857dbc",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 60000000,
+                      "format": "en-US",
+                      "unit": "$"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Financial data point"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nc1def6f",
+                "type": "calculated",
+                "cells": [
+                  {
+                    "id": "c_mluz59nc9eddf7",
+                    "valueType": "text",
+                    "value": "Total Environmental Investment",
+                    "type": "total",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Total label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59ncb063c2",
+                    "valueType": "formula",
+                    "formula": "= {c_mluz59nc6388f4} + {c_mluz59nce01ca3} + {c_mluz59nc857dbc}",
+                    "value": {
+                      "format": "en-US",
+                      "unit": "$"
+                    },
+                    "type": "total",
+                    "criticality": {
+                      "level": "critical",
+                      "reason": "Calculated subtotal"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nc6b3a75",
+                "cells": [
+                  {
+                    "id": "c_mluz59nc4035ec",
+                    "valueType": "text",
+                    "value": "Workforce Development Programs",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59ncca2cef",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 40000000,
+                      "format": "en-US",
+                      "unit": "$"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Financial data point"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59ncf6e28b",
+                "cells": [
+                  {
+                    "id": "c_mluz59nc7edafa",
+                    "valueType": "text",
+                    "value": "Community Investment",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    },
+                    "note": "§"
+                  },
+                  {
+                    "id": "c_mluz59nc2af73b",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 25000000,
+                      "format": "en-US",
+                      "unit": "$"
+                    },
+                    "criticality": {
+                      "level": "critical",
+                      "reason": "Financial data point"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nc8dad03",
+                "type": "calculated",
+                "cells": [
+                  {
+                    "id": "c_mluz59nc84559e",
+                    "valueType": "text",
+                    "value": "Total Social Investment",
+                    "type": "total",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Total label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nc38563c",
+                    "valueType": "formula",
+                    "formula": "= {c_mluz59ncca2cef} + {c_mluz59nc2af73b}",
+                    "value": {
+                      "format": "en-US",
+                      "unit": "$"
+                    },
+                    "type": "total",
+                    "criticality": {
+                      "level": "critical",
+                      "reason": "Calculated subtotal"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nc2402bf",
+                "cells": [
+                  {
+                    "id": "c_mluz59nc8aec1e",
+                    "valueType": "text",
+                    "value": "Sustainability Governance & Reporting",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Total label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nc07ba15",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 15000000,
+                      "format": "en-US",
+                      "unit": "$"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Financial data point"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nc83fa36",
+                "type": "calculated",
+                "cells": [
+                  {
+                    "id": "c_mluz59nc1b228e",
+                    "valueType": "text",
+                    "value": "Total Governance Investment",
+                    "type": "total",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Total label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nc8525a8",
+                    "valueType": "formula",
+                    "formula": "= {c_mluz59nc07ba15}",
+                    "value": {
+                      "format": "en-US",
+                      "unit": "$"
+                    },
+                    "type": "total",
+                    "criticality": {
+                      "level": "critical",
+                      "reason": "Calculated subtotal"
+                    }
+                  }
+                ]
+              }
+            ],
+            "footnotes": {
+              "§": "Community investment includes philanthropic donations, local infrastructure support, and education partnerships."
+            },
+            "description": "This table presents the company’s annual investments and expenditures related to environmental and social sustainability initiatives in USD."
+          },
+          "width": "half"
+        },
+        {
+          "table_source": "table_5_mluyqwoh.json",
+          "table_data": {
+            "title": "",
+            "columns": [
+              {
+                "id": "col_mluyqwog1b587f",
+                "label": "Target Area"
+              },
+              {
+                "id": "col_mluyqwog019333",
+                "label": "Status"
+              },
+              {
+                "id": "col_mluyqwog347cf4",
+                "label": "2024 Progress Update"
+              }
+            ],
+            "rows": [
+              {
+                "id": "r_mluyqwog087a88",
+                "cells": [
+                  {
+                    "id": "c_mluyqwoga21522",
+                    "valueType": "text",
+                    "value": "Net-Zero by 2050",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Element identifier"
+                    }
+                  },
+                  {
+                    "id": "c_mluyqwog9b7aa2",
+                    "valueType": "icon",
+                    "value": "decline",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  },
+                  {
+                    "id": "c_mluyqwogf66019",
+                    "valueType": "text",
+                    "value": "On track; Scope 1 and 2 emissions reduced by 12% year-over-year.",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Text field"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluyqwog66006e",
+                "cells": [
+                  {
+                    "id": "c_mluyqwog61ec13",
+                    "valueType": "text",
+                    "value": "40% Women in Leadership by 2030",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Element identifier"
+                    }
+                  },
+                  {
+                    "id": "c_mluyqwog7c0d24",
+                    "valueType": "icon",
+                    "value": "growth",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  },
+                  {
+                    "id": "c_mluyqwogcdf873",
+                    "valueType": "text",
+                    "value": "Representation increased to 34%, up from 30% in prior year.",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Text field"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r234",
+                "cells": [
+                  {
+                    "id": "r234_col_mluyqwog1b587f_mluyqwogfbfdbe",
+                    "valueType": "text",
+                    "value": "Zero Waste to Landfill (Core Sites)",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "r234_col_mluyqwog019333_mluyqwog4711b5",
+                    "valueType": "icon",
+                    "value": "decline",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Visual indicator"
+                    }
+                  },
+                  {
+                    "id": "r234_col_mluyqwog347cf4_mluyqwog864b93",
+                    "valueType": "text",
+                    "value": "78% of core sites certified; remediation plans underway for remaining facilities.",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Text field"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "t189",
+                "type": "calculated",
+                "cells": [
+                  {
+                    "id": "t189_col_mluyqwog1b587f_mluyqwog89e8bb",
+                    "valueType": "text",
+                    "value": "Overall ESG Target Assessment",
+                    "type": "total",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Total label"
+                    }
+                  },
+                  {
+                    "id": "t189_col_mluyqwog019333_mluyqwog842a9c",
+                    "valueType": "icon",
+                    "value": "growth",
+                    "type": "total",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Visual indicator"
+                    },
+                    "note": "†"
+                  },
+                  {
+                    "id": "t189_col_mluyqwog347cf4_mluyqwog8bb7e7",
+                    "valueType": "text",
+                    "value": "Majority of strategic ESG targets are progressing in line with 2025 and 2030 milestones.",
+                    "type": "total",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Converted total label"
+                    }
+                  }
+                ]
+              }
+            ],
+            "footnotes": {
+              "†": "Overall assessment reflects aggregated progress across environmental, social, and governance targets."
+            },
+            "description": "This table provides an overview of progress against key ESG targets and their current implementation status."
+          },
+          "width": "half"
+        }
+      ]
+    }
+  ]
+}

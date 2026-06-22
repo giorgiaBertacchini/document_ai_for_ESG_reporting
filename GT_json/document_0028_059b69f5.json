@@ -1,0 +1,893 @@
+{
+  "doc_id": "ESG-GOV-2024-028",
+  "file_name": "governance_policy_compliance_2024.json",
+  "doc_category": "ESG_Report",
+  "language": "en",
+  "structure_type": 2,
+  "structure_name": "Title-Text-TablePair-Text-TablePair",
+  "content": [
+    {
+      "id": "title_0",
+      "type": "title",
+      "text": "ESG Governance & Policy Compliance Report 2024"
+    },
+    {
+      "id": "narrative_1",
+      "type": "narrative",
+      "text": "This report presents a comprehensive assessment of Veridian Industries' environmental, social, and governance (ESG) compliance posture for fiscal year 2024. Governance remains a cornerstone of the company's long-term sustainability strategy, with the Board of Directors maintaining active oversight of ESG performance metrics and strategic targets. Over the reporting period, the organization conducted a rigorous internal review of all major governance policies, supplemented by an independent third-party audit conducted by a GRI-certified verification body. Key findings indicate strong adherence to the Code of Business Conduct and Anti-Corruption frameworks, with zero material breaches reported. Data privacy compliance was fully restored following the corrective action plan implemented in Q2 2023. The company continues to align its governance disclosures with the Task Force on Climate-related Financial Disclosures (TCFD) and the Global Reporting Initiative (GRI) Standards. Looking ahead, the ESG Committee is being restructured to enhance oversight capacity, and executive compensation has been formally linked to measurable ESG performance indicators beginning in FY2024. These measures collectively reinforce Veridian's commitment to transparent, accountable, and responsible corporate governance."
+    },
+    {
+      "id": "table_pair_2",
+      "type": "table_pair",
+      "tables": [
+        {
+          "table_source": "table_4_mluz59nj.json",
+          "table_data": {
+            "title": "",
+            "columns": [
+              {
+                "id": "col_mluz59ni0f33ea",
+                "label": "Governance Policy"
+              },
+              {
+                "id": "col_mluz59nif837fb",
+                "label": "2023 Compliant"
+              },
+              {
+                "id": "col_mluz59niccc622",
+                "label": "2024 Compliant"
+              }
+            ],
+            "rows": [
+              {
+                "id": "r_mluz59ni5fecd5",
+                "cells": [
+                  {
+                    "id": "c_mluz59nicb2dc7",
+                    "valueType": "text",
+                    "value": "Code of Business Conduct",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59ni2dfe5b",
+                    "valueType": "boolean",
+                    "value": true,
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Status indicator"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59ni8e2f40",
+                    "valueType": "boolean",
+                    "value": true,
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Status indicator"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nidd5dfd",
+                "cells": [
+                  {
+                    "id": "c_mluz59ni9185b5",
+                    "valueType": "text",
+                    "value": "Anti-Corruption & Bribery Policy",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59ni07719e",
+                    "valueType": "boolean",
+                    "value": true,
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Status indicator"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59ni835ec2",
+                    "valueType": "boolean",
+                    "value": true,
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Status indicator"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nic98d36",
+                "cells": [
+                  {
+                    "id": "c_mluz59ni928287",
+                    "valueType": "text",
+                    "value": "Data Privacy & Cybersecurity Policy",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59ni50d390",
+                    "valueType": "boolean",
+                    "value": false,
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Status indicator"
+                    },
+                    "note": "†"
+                  },
+                  {
+                    "id": "c_mluz59ni9e47f8",
+                    "valueType": "boolean",
+                    "value": true,
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Status indicator"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59niba3002",
+                "type": "calculated",
+                "cells": [
+                  {
+                    "id": "c_mluz59ni2f30fa",
+                    "valueType": "text",
+                    "value": "Total Compliant (Core Policies)",
+                    "type": "total",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Total label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59ni38caaf",
+                    "valueType": "formula",
+                    "formula": "= IF({c_mluz59ni2dfe5b}, 1, 0) + IF({c_mluz59ni07719e}, 1, 0) + IF({c_mluz59ni50d390}, 1, 0)",
+                    "value": {
+                      "format": null,
+                      "unit": null
+                    },
+                    "type": "total",
+                    "criticality": {
+                      "level": "critical",
+                      "reason": "Calculated subtotal"
+                    },
+                    "note": "†"
+                  },
+                  {
+                    "id": "c_mluz59nic317ab",
+                    "valueType": "formula",
+                    "formula": "= IF({c_mluz59ni8e2f40}, 1, 0) + IF({c_mluz59ni835ec2}, 1, 0) + IF({c_mluz59ni9e47f8}, 1, 0)",
+                    "value": {
+                      "format": null,
+                      "unit": null
+                    },
+                    "type": "total",
+                    "criticality": {
+                      "level": "critical",
+                      "reason": "Calculated subtotal"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59ni4d83af",
+                "cells": [
+                  {
+                    "id": "c_mluz59ni990bf2",
+                    "valueType": "text",
+                    "value": "ESG Reporting Standard Adherence (GRI/TCFD)",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Total label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nia42be6",
+                    "valueType": "boolean",
+                    "value": true,
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Status indicator"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nibfad8b",
+                    "valueType": "boolean",
+                    "value": true,
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Status indicator"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nie614c3",
+                "type": "calculated",
+                "cells": [
+                  {
+                    "id": "c_mluz59ni4a47d8",
+                    "valueType": "text",
+                    "value": "Total Compliant (Reporting Standards)",
+                    "type": "total",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Total label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nic79710",
+                    "valueType": "formula",
+                    "formula": "= IF({c_mluz59nia42be6}, 1, 0)",
+                    "value": {
+                      "format": null,
+                      "unit": null
+                    },
+                    "type": "total",
+                    "criticality": {
+                      "level": "critical",
+                      "reason": "Calculated subtotal"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59ni28e807",
+                    "valueType": "formula",
+                    "formula": "= IF({c_mluz59nibfad8b}, 1, 0)",
+                    "value": {
+                      "format": null,
+                      "unit": null
+                    },
+                    "type": "total",
+                    "criticality": {
+                      "level": "critical",
+                      "reason": "Calculated subtotal"
+                    }
+                  }
+                ]
+              }
+            ],
+            "footnotes": {
+              "†": "Non-compliance identified during H1 2023 audit; corrective action plan implemented and verified by Q4 2023."
+            },
+            "description": "This table tracks compliance status across key governance policies for fiscal years 2023 and 2024, highlighting areas of improvement and sustained adherence."
+          },
+          "width": "half"
+        },
+        {
+          "table_source": "table_5_mluz358r.json",
+          "table_data": {
+            "title": "",
+            "columns": [
+              {
+                "id": "col_mluz358q05f4ec",
+                "label": "Governance Indicator"
+              },
+              {
+                "id": "col_mluz358q6e0954",
+                "label": "Status"
+              },
+              {
+                "id": "col_mluz358q4f0bff",
+                "label": "In Place"
+              }
+            ],
+            "rows": [
+              {
+                "id": "r_mluz358rd3560a",
+                "cells": [
+                  {
+                    "id": "c_mluz358rc14a6c",
+                    "valueType": "text",
+                    "value": "Board Independence (>50% Independent Directors)",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Element identifier"
+                    }
+                  },
+                  {
+                    "id": "c_mluz358re915af",
+                    "valueType": "icon",
+                    "value": "check",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  },
+                  {
+                    "id": "c_mluz358ra6dc13",
+                    "valueType": "boolean",
+                    "value": true,
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Presence status"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz358r9f81b5",
+                "cells": [
+                  {
+                    "id": "c_mluz358r7378a8",
+                    "valueType": "text",
+                    "value": "ESG & Sustainability Committee",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Element identifier"
+                    }
+                  },
+                  {
+                    "id": "c_mluz358r70989b",
+                    "valueType": "icon",
+                    "value": "warning",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    },
+                    "note": "†"
+                  },
+                  {
+                    "id": "c_mluz358rc7bad0",
+                    "valueType": "boolean",
+                    "value": false,
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Presence status"
+                    },
+                    "note": "†"
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz358r446bce",
+                "cells": [
+                  {
+                    "id": "c_mluz358rc6800c",
+                    "valueType": "text",
+                    "value": "Annual Third-Party ESG Audit",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Element identifier"
+                    }
+                  },
+                  {
+                    "id": "c_mluz358r4ef10d",
+                    "valueType": "icon",
+                    "value": "check",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  },
+                  {
+                    "id": "c_mluz358r7545d8",
+                    "valueType": "boolean",
+                    "value": true,
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Presence status"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r545",
+                "cells": [
+                  {
+                    "id": "r545_col_mluz358q05f4ec_mluz358rb6f86b",
+                    "valueType": "text",
+                    "value": "Executive Compensation Linked to ESG Targets",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "r545_col_mluz358q6e0954_mluz358r05b4d9",
+                    "valueType": "icon",
+                    "value": "pending",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  },
+                  {
+                    "id": "r545_col_mluz358q4f0bff_mluz358raa035c",
+                    "valueType": "boolean",
+                    "value": true,
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Status indicator"
+                    }
+                  }
+                ]
+              }
+            ],
+            "footnotes": {
+              "†": "Committee currently undergoing restructuring; full operational status expected by Q4 2024 following board resolution."
+            },
+            "description": "Overview of board composition and governance committee effectiveness, indicating which structures are formally in place and functioning."
+          },
+          "width": "half"
+        }
+      ]
+    },
+    {
+      "id": "narrative_3",
+      "type": "narrative",
+      "text": "Veridian Industries continued to expand its portfolio of ESG strategic initiatives throughout 2024, committing significant financial and operational resources to advance sustainability targets. The Renewable Energy Transition program remains the flagship initiative, with capital investments directed toward solar and wind procurement agreements that are expected to cover 65% of operational electricity demand by 2026. The Supplier Sustainability Audit Program successfully extended ESG due diligence to 78% of Tier-1 suppliers, incorporating environmental, labor, and human rights criteria into procurement frameworks. In the social dimension, the Employee Diversity & Inclusion Initiative entered its pilot phase across three regions, establishing measurable representation targets for underrepresented groups at the management level. Financial expenditures on ESG programs totaled approximately $34.1 million in FY2024, encompassing compliance costs, carbon offset procurement, community investment, and capital expenditures. All initiatives are tracked against the GRI Standards and TCFD recommendations, with quarterly board-level reporting ensuring accountability and strategic alignment."
+    },
+    {
+      "id": "table_pair_4",
+      "type": "table_pair",
+      "tables": [
+        {
+          "table_source": "table_5_mluyqwoh.json",
+          "table_data": {
+            "title": "",
+            "columns": [
+              {
+                "id": "col_mluyqwog1b587f",
+                "label": "Initiative"
+              },
+              {
+                "id": "col_mluyqwog019333",
+                "label": "Priority"
+              },
+              {
+                "id": "col_mluyqwog347cf4",
+                "label": "Progress Notes"
+              }
+            ],
+            "rows": [
+              {
+                "id": "r_mluyqwog087a88",
+                "cells": [
+                  {
+                    "id": "c_mluyqwoga21522",
+                    "valueType": "text",
+                    "value": "Renewable Energy Transition Program",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Element identifier"
+                    }
+                  },
+                  {
+                    "id": "c_mluyqwog9b7aa2",
+                    "valueType": "icon",
+                    "value": "high-priority",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  },
+                  {
+                    "id": "c_mluyqwogf66019",
+                    "valueType": "text",
+                    "value": "42% completion; on track for 2026 target; PPA agreements signed with 3 renewable providers",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Text field"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluyqwog66006e",
+                "cells": [
+                  {
+                    "id": "c_mluyqwog61ec13",
+                    "valueType": "text",
+                    "value": "Supplier Sustainability Audit Program",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Element identifier"
+                    }
+                  },
+                  {
+                    "id": "c_mluyqwog7c0d24",
+                    "valueType": "icon",
+                    "value": "high-priority",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  },
+                  {
+                    "id": "c_mluyqwogcdf873",
+                    "valueType": "text",
+                    "value": "Covers 78% of Tier-1 suppliers; corrective action plans issued to 12 suppliers",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Text field"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r234",
+                "cells": [
+                  {
+                    "id": "r234_col_mluyqwog1b587f_mluyqwogfbfdbe",
+                    "valueType": "text",
+                    "value": "Employee Diversity & Inclusion Initiative",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "r234_col_mluyqwog019333_mluyqwog4711b5",
+                    "valueType": "icon",
+                    "value": "low-priority",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Visual indicator"
+                    }
+                  },
+                  {
+                    "id": "r234_col_mluyqwog347cf4_mluyqwog864b93",
+                    "valueType": "text",
+                    "value": "Pilot launched in APAC, EMEA, and Americas; representation targets formalized for management levels",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Text field"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "t189",
+                "type": "calculated",
+                "cells": [
+                  {
+                    "id": "t189_col_mluyqwog1b587f_mluyqwog89e8bb",
+                    "valueType": "text",
+                    "value": "Overall ESG Portfolio Status",
+                    "type": "total",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Total label"
+                    }
+                  },
+                  {
+                    "id": "t189_col_mluyqwog019333_mluyqwog842a9c",
+                    "valueType": "icon",
+                    "value": "high-priority",
+                    "type": "total",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Visual indicator"
+                    },
+                    "note": "†"
+                  },
+                  {
+                    "id": "t189_col_mluyqwog347cf4_mluyqwog8bb7e7",
+                    "valueType": "text",
+                    "value": "All initiatives tracked against GRI Standards and TCFD recommendations; annual board review scheduled Q1 2025",
+                    "type": "total",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Converted total label"
+                    }
+                  }
+                ]
+              }
+            ],
+            "footnotes": {
+              "†": "Consolidated portfolio status subject to annual Board of Directors review and external assurance verification."
+            },
+            "description": "Summary of ongoing ESG strategic initiatives, their priority level, and current progress notes as of the reporting date."
+          },
+          "width": "half"
+        },
+        {
+          "table_source": "table_4_mluz59nc.json",
+          "table_data": {
+            "title": "",
+            "columns": [
+              {
+                "id": "col_mluz59nc7b48ab",
+                "label": "Expenditure Category"
+              },
+              {
+                "id": "col_mluz59nc9fc4d0",
+                "label": "Amount (USD)"
+              }
+            ],
+            "rows": [
+              {
+                "id": "r_mluz59ncb71207",
+                "cells": [
+                  {
+                    "id": "c_mluz59ncbaf6a3",
+                    "valueType": "text",
+                    "value": "Compliance & Legal Advisory Costs",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nc6388f4",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 2450000.0,
+                      "format": "en-US",
+                      "unit": "$"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Financial data point"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nca0f0e4",
+                "cells": [
+                  {
+                    "id": "c_mluz59nce14e57",
+                    "valueType": "text",
+                    "value": "ESG Training & Workforce Development",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nce01ca3",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 1180000.0,
+                      "format": "en-US",
+                      "unit": "$"
+                    },
+                    "criticality": {
+                      "level": "critical",
+                      "reason": "Financial data point"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nc9941ff",
+                "cells": [
+                  {
+                    "id": "c_mluz59nc5987ea",
+                    "valueType": "text",
+                    "value": "Third-Party Audit & Assurance Fees",
+                    "type": "label",
+                    "note": "*",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Row label with note"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nc857dbc",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 895000.0,
+                      "format": "en-US",
+                      "unit": "$"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Financial data point"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nc1def6f",
+                "type": "calculated",
+                "cells": [
+                  {
+                    "id": "c_mluz59nc9eddf7",
+                    "valueType": "text",
+                    "value": "Subtotal – Operational ESG Costs",
+                    "type": "total",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Total label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59ncb063c2",
+                    "valueType": "formula",
+                    "formula": "= {c_mluz59nc6388f4} + {c_mluz59nce01ca3} + {c_mluz59nc857dbc}",
+                    "value": {
+                      "format": "en-US",
+                      "unit": "$"
+                    },
+                    "type": "total",
+                    "criticality": {
+                      "level": "critical",
+                      "reason": "Calculated subtotal"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nc6b3a75",
+                "cells": [
+                  {
+                    "id": "c_mluz59nc4035ec",
+                    "valueType": "text",
+                    "value": "Renewable Energy Capital Investment",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59ncca2cef",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 18750000.0,
+                      "format": "en-US",
+                      "unit": "$"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Financial data point"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59ncf6e28b",
+                "cells": [
+                  {
+                    "id": "c_mluz59nc7edafa",
+                    "valueType": "text",
+                    "value": "Carbon Offset Procurement",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    },
+                    "note": "§"
+                  },
+                  {
+                    "id": "c_mluz59nc2af73b",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 3200000.0,
+                      "format": "en-US",
+                      "unit": "$"
+                    },
+                    "criticality": {
+                      "level": "critical",
+                      "reason": "Financial data point"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nc8dad03",
+                "type": "calculated",
+                "cells": [
+                  {
+                    "id": "c_mluz59nc84559e",
+                    "valueType": "text",
+                    "value": "Subtotal – Capital & Environmental Programs",
+                    "type": "total",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Total label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nc38563c",
+                    "valueType": "formula",
+                    "formula": "= {c_mluz59ncca2cef} + {c_mluz59nc2af73b}",
+                    "value": {
+                      "format": "en-US",
+                      "unit": "$"
+                    },
+                    "type": "total",
+                    "criticality": {
+                      "level": "critical",
+                      "reason": "Calculated subtotal"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nc2402bf",
+                "cells": [
+                  {
+                    "id": "c_mluz59nc8aec1e",
+                    "valueType": "text",
+                    "value": "Community Investment & Social Programs",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Total label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nc07ba15",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 6800000.0,
+                      "format": "en-US",
+                      "unit": "$"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Financial data point"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nc83fa36",
+                "type": "calculated",
+                "cells": [
+                  {
+                    "id": "c_mluz59nc1b228e",
+                    "valueType": "text",
+                    "value": "Subtotal – Social Investment",
+                    "type": "total",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Total label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nc8525a8",
+                    "valueType": "formula",
+                    "formula": "= {c_mluz59nc07ba15}",
+                    "value": {
+                      "format": "en-US",
+                      "unit": "$"
+                    },
+                    "type": "total",
+                    "criticality": {
+                      "level": "critical",
+                      "reason": "Calculated subtotal"
+                    }
+                  }
+                ]
+              }
+            ],
+            "footnotes": {
+              "§": "Carbon offsets sourced exclusively from projects certified under the Verified Carbon Standard (VCS) and Gold Standard frameworks."
+            },
+            "description": "Financial breakdown of ESG program costs and capital investments for the reporting period, categorized by operational and capital expenditure types."
+          },
+          "width": "half"
+        }
+      ]
+    }
+  ]
+}

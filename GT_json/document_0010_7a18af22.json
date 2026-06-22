@@ -1,0 +1,792 @@
+{
+  "doc_id": "ESG-2024-010",
+  "file_name": "esg_governance_emissions_2024.pdf",
+  "doc_category": "ESG_Report",
+  "language": "en",
+  "structure_type": 3,
+  "structure_name": "Title-Subtitle-TextTable-Table",
+  "content": [
+    {
+      "id": "title_0",
+      "type": "title",
+      "text": "ESG Governance & Emissions Performance Report 2024"
+    },
+    {
+      "id": "subtitle_1",
+      "type": "subtitle",
+      "text": "Board Compliance Assessment and GHG Emissions Intensity Review — Fiscal Year 2024"
+    },
+    {
+      "id": "text_table_sidebyside_2",
+      "type": "text_table_sidebyside",
+      "narrative": "This section presents a comparative governance compliance assessment across two reporting entities — the Parent Company and its Primary Operating Subsidiary — against a defined set of ESG governance criteria for FY2024. Each criterion is evaluated on a binary met/not-met basis, reflecting the organization's commitment to transparent, accountable, and measurable ESG governance. Criteria span board-level oversight structures, executive incentive alignment, third-party audit completion, and public climate disclosure. The Parent Company demonstrated strong compliance across all three core governance criteria, while the Primary Subsidiary continues to build capacity toward full alignment. Footnotes indicate instances of partial or limited-scope compliance. Aggregate scores allow direct benchmarking against internal ESG governance standards and sector peer averages, supporting the Board's ongoing monitoring obligations under the company's ESG Policy Framework adopted in 2022.",
+      "table_source": "table_4_mluz59nj.json",
+      "table_data": {
+        "title": "",
+        "columns": [
+          {
+            "id": "col_mluz59ni0f33ea",
+            "label": "Governance Criterion"
+          },
+          {
+            "id": "col_mluz59nif837fb",
+            "label": "Parent Company"
+          },
+          {
+            "id": "col_mluz59niccc622",
+            "label": "Primary Subsidiary"
+          }
+        ],
+        "rows": [
+          {
+            "id": "r_mluz59ni5fecd5",
+            "cells": [
+              {
+                "id": "c_mluz59nicb2dc7",
+                "valueType": "text",
+                "value": "Board-Level ESG Committee Established",
+                "type": "label",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluz59ni2dfe5b",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Status indicator"
+                }
+              },
+              {
+                "id": "c_mluz59ni8e2f40",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Status indicator"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluz59nidd5dfd",
+            "cells": [
+              {
+                "id": "c_mluz59ni9185b5",
+                "valueType": "text",
+                "value": "Executive Compensation Linked to ESG Targets",
+                "type": "label",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluz59ni07719e",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Status indicator"
+                }
+              },
+              {
+                "id": "c_mluz59ni835ec2",
+                "valueType": "boolean",
+                "value": false,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Status indicator"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluz59nic98d36",
+            "cells": [
+              {
+                "id": "c_mluz59ni928287",
+                "valueType": "text",
+                "value": "Third-Party ESG Audit Completed",
+                "type": "label",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluz59ni50d390",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Status indicator"
+                },
+                "note": "†"
+              },
+              {
+                "id": "c_mluz59ni9e47f8",
+                "valueType": "boolean",
+                "value": false,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Status indicator"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluz59niba3002",
+            "type": "calculated",
+            "cells": [
+              {
+                "id": "c_mluz59ni2f30fa",
+                "valueType": "text",
+                "value": "Total Core Criteria Met",
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Total label"
+                }
+              },
+              {
+                "id": "c_mluz59ni38caaf",
+                "valueType": "formula",
+                "formula": "= IF({c_mluz59ni2dfe5b}, 1, 0) + IF({c_mluz59ni07719e}, 1, 0) + IF({c_mluz59ni50d390}, 1, 0)",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Calculated subtotal"
+                },
+                "note": "†"
+              },
+              {
+                "id": "c_mluz59nic317ab",
+                "valueType": "formula",
+                "formula": "= IF({c_mluz59ni8e2f40}, 1, 0) + IF({c_mluz59ni835ec2}, 1, 0) + IF({c_mluz59ni9e47f8}, 1, 0)",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Calculated subtotal"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluz59ni4d83af",
+            "cells": [
+              {
+                "id": "c_mluz59ni990bf2",
+                "valueType": "text",
+                "value": "Net-Zero Commitment Publicly Disclosed",
+                "type": "label",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Total label"
+                }
+              },
+              {
+                "id": "c_mluz59nia42be6",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Status indicator"
+                }
+              },
+              {
+                "id": "c_mluz59nibfad8b",
+                "valueType": "boolean",
+                "value": false,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Status indicator"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluz59nie614c3",
+            "type": "calculated",
+            "cells": [
+              {
+                "id": "c_mluz59ni4a47d8",
+                "valueType": "text",
+                "value": "Total Climate Disclosure Criteria Met",
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Total label"
+                }
+              },
+              {
+                "id": "c_mluz59nic79710",
+                "valueType": "formula",
+                "formula": "= IF({c_mluz59nia42be6}, 1, 0)",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Calculated subtotal"
+                }
+              },
+              {
+                "id": "c_mluz59ni28e807",
+                "valueType": "formula",
+                "formula": "= IF({c_mluz59nibfad8b}, 1, 0)",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Calculated subtotal"
+                }
+              }
+            ]
+          }
+        ],
+        "footnotes": {
+          "†": "Third-party audit for the Parent Company was conducted under a limited assurance scope; full reasonable assurance is targeted for FY2025 in alignment with ISAE 3000 standards."
+        },
+        "description": "Binary compliance assessment of key ESG governance criteria for the Parent Company and Primary Subsidiary, aggregated into total compliance scores per entity."
+      },
+      "table_width": "half"
+    },
+    {
+      "id": "table_3",
+      "type": "table",
+      "table_source": "table_1_mluyqgs8.json",
+      "table_data": {
+        "title": "",
+        "footnotes": {
+          "*": "Scope 2 emissions are calculated using the market-based method per the GHG Protocol Corporate Standard; location-based figures are available in the supplementary data annex.",
+          "†": "Asia-Pacific Scope 3 figures include estimates from newly acquired facilities consolidated in Q3 FY2024 and may be subject to restatement in the FY2025 report."
+        },
+        "columns": [
+          {
+            "id": "col_mluyqgs7f7b7c7",
+            "label": "Business Unit / Region"
+          },
+          {
+            "id": "col_mluyqgs7e7b25f",
+            "label": "FY2023 Emissions (tCO₂e)"
+          },
+          {
+            "id": "col_mluyqgs795b3a5",
+            "label": "FY2024 Emissions (tCO₂e)"
+          },
+          {
+            "id": "field4_mluyqgs7800ed6",
+            "label": "YoY Change (tCO₂e)"
+          }
+        ],
+        "headerRows": [
+          {
+            "cells": [
+              {
+                "id": "h_mluyqgs703d5cc",
+                "label": "Emission Scope & Unit",
+                "rowspan": 2
+              },
+              {
+                "id": "h_mluyqgs7fd4ac4",
+                "label": "Reported GHG Emissions",
+                "colspan": 3
+              }
+            ]
+          },
+          {
+            "cells": [
+              {
+                "id": "h_mluyqgs75be1ed",
+                "label": "FY2023 Emissions (tCO₂e)"
+              },
+              {
+                "id": "h_mluyqgs7828c42",
+                "label": "FY2024 Emissions (tCO₂e)"
+              },
+              {
+                "id": "h2_f4_mluyqgs7c9b03a",
+                "label": "YoY Change (tCO₂e)"
+              }
+            ]
+          }
+        ],
+        "rows": [
+          {
+            "id": "r_mluyqgs794f665",
+            "type": "calculated",
+            "cells": [
+              {
+                "id": "c_mluyqgs7ee28cf",
+                "valueType": "text",
+                "value": "Scope 1 — Direct Combustion Emissions",
+                "type": "header",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Dimension group label"
+                }
+              },
+              {
+                "id": "c_mluyqgs7d91a2b",
+                "valueType": "formula",
+                "formula": "= {c_mluyqgs7382b51} + {c_mluyqgs753f5e8}",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              },
+              {
+                "id": "c_mluyqgs7d3aaed",
+                "valueType": "formula",
+                "formula": "= {c_mluyqgs72d6a83} + {c_mluyqgs70ccf5f}",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              },
+              {
+                "id": "agg_f4_mluyqgs7924ac6",
+                "valueType": "formula",
+                "formula": "= {r_mluyqgs7551eaf_f4_mluyqgs762ba42} + {r_mluyqgs7e1a72b_f4_mluyqgs7bb8f21}",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqgs7551eaf",
+            "cells": [
+              {
+                "id": "c_mluyqgs7bc73a9",
+                "valueType": "text",
+                "value": "Manufacturing Operations — North America",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluyqgs7382b51",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 43800
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "c_mluyqgs72d6a83",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 40200
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "r_mluyqgs7551eaf_f4_mluyqgs762ba42",
+                "valueType": "numerical",
+                "value": {
+                  "raw": -3600
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Source data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqgs7e1a72b",
+            "cells": [
+              {
+                "id": "c_mluyqgs7e6f73c",
+                "valueType": "text",
+                "value": "Manufacturing Operations — Europe",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluyqgs753f5e8",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 29400
+                },
+                "criticality": {
+                  "level": "low",
+                  "reason": "No data available"
+                }
+              },
+              {
+                "id": "c_mluyqgs70ccf5f",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 26100
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "r_mluyqgs7e1a72b_f4_mluyqgs7bb8f21",
+                "valueType": "numerical",
+                "value": {
+                  "raw": -3300
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Source data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqgs77b2588",
+            "type": "calculated",
+            "cells": [
+              {
+                "id": "c_mluyqgs72fcec1",
+                "valueType": "text",
+                "value": "Scope 2 — Purchased Energy Emissions*",
+                "type": "header",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Dimension group label"
+                }
+              },
+              {
+                "id": "c_mluyqgs7b750eb",
+                "valueType": "formula",
+                "formula": "= {c_mluyqgs71816e4} + {c_mluyqgs77e208c}",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              },
+              {
+                "id": "c_mluyqgs7f387e8",
+                "valueType": "formula",
+                "formula": "= {c_mluyqgs767dad3} + {c_mluyqgs78daad6}",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              },
+              {
+                "id": "agg_f4_mluyqgs7d20441",
+                "valueType": "formula",
+                "formula": "= {r_mluyqgs7dae38b_f4_mluyqgs708146a} + {r_mluyqgs7ae2727_f4_mluyqgs7aab73c}",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqgs7dae38b",
+            "cells": [
+              {
+                "id": "c_mluyqgs7fc2083",
+                "valueType": "text",
+                "value": "Corporate Offices & Data Centers — North America",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluyqgs71816e4",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 19200
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "c_mluyqgs767dad3",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 15700
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "r_mluyqgs7dae38b_f4_mluyqgs708146a",
+                "valueType": "numerical",
+                "value": {
+                  "raw": -3500
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqgs7ae2727",
+            "cells": [
+              {
+                "id": "c_mluyqgs78c61c2",
+                "valueType": "text",
+                "value": "Corporate Offices & Data Centers — Europe",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluyqgs77e208c",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 12800
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "c_mluyqgs78daad6",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 10300
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "r_mluyqgs7ae2727_f4_mluyqgs7aab73c",
+                "valueType": "numerical",
+                "value": {
+                  "raw": -2500
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqgs79de8a5",
+            "type": "calculated",
+            "cells": [
+              {
+                "id": "c_mluyqgs724e7ce",
+                "valueType": "text",
+                "value": "Scope 3 — Value Chain Emissions†",
+                "type": "header",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Dimension group label"
+                }
+              },
+              {
+                "id": "c_mluyqgs711a129",
+                "valueType": "formula",
+                "formula": "= {c_mluyqgs76d30a4} + {c_mluyqgs74ebab3}",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              },
+              {
+                "id": "c_mluyqgs71d1a4a",
+                "valueType": "formula",
+                "formula": "= {c_mluyqgs7291731} + {c_mluyqgs7a0a9cb}",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              },
+              {
+                "id": "agg_f4_mluyqgs7f6e011",
+                "valueType": "formula",
+                "formula": "= {r_mluyqgs7ae2b16_f4_mluyqgs7d1b1c7} + {r_mluyqgs7a7b0ad_f4_mluyqgs761faa3}",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqgs7ae2b16",
+            "cells": [
+              {
+                "id": "c_mluyqgs78f8c27",
+                "valueType": "text",
+                "value": "Supply Chain Procurement — Asia-Pacific",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluyqgs76d30a4",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 192400
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "c_mluyqgs7291731",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 178600
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "r_mluyqgs7ae2b16_f4_mluyqgs7d1b1c7",
+                "valueType": "numerical",
+                "value": {
+                  "raw": -13800
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Source data point"
+                },
+                "note": "†"
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqgs7a7b0ad",
+            "cells": [
+              {
+                "id": "c_mluyqgs76ddf27",
+                "valueType": "text",
+                "value": "Logistics & Distribution — Global",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluyqgs74ebab3",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 88700
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "c_mluyqgs7a0a9cb",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 82100
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "r_mluyqgs7a7b0ad_f4_mluyqgs761faa3",
+                "valueType": "numerical",
+                "value": {
+                  "raw": -6600
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              }
+            ]
+          }
+        ],
+        "description": "This table presents Scope 1, Scope 2, and Scope 3 greenhouse gas emissions in metric tonnes of CO₂ equivalent by operational unit and region, comparing FY2023 and FY2024 actuals against annual reduction targets."
+      },
+      "width": "full"
+    }
+  ]
+}

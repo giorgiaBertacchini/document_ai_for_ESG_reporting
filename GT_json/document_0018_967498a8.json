@@ -1,0 +1,1240 @@
+{
+  "doc_id": "ESG-2024-018",
+  "file_name": "governance_compliance_report_2024.pdf",
+  "doc_category": "ESG_Report",
+  "language": "en",
+  "structure_type": 3,
+  "structure_name": "Title-Subtitle-TextTable-Table",
+  "content": [
+    {
+      "id": "title_0",
+      "type": "title",
+      "text": "ESG Governance & Compliance Report 2024"
+    },
+    {
+      "id": "subtitle_1",
+      "type": "subtitle",
+      "text": "Board Oversight, Policy Compliance, and Strategic Capital Allocation"
+    },
+    {
+      "id": "text_table_sidebyside_2",
+      "type": "text_table_sidebyside",
+      "narrative": "GlobeCorp's governance and compliance framework continued to strengthen across all ESG dimensions in fiscal year 2024. The board of directors oversees a comprehensive policy landscape encompassing climate risk disclosure, supply chain due diligence, and diversity and inclusion targets. Our Governance, Risk, and Compliance committee met quarterly to review adherence to internal policies and external regulatory requirements, including the EU Corporate Sustainability Reporting Directive (CSRD) and Task Force on Climate-related Financial Disclosures (TCFD). This year marked a significant milestone with the full achievement of our board gender diversity target of 40%, following enhanced executive recruitment practices implemented in Q2. Anti-corruption compliance protocols were also overhauled following updated OECD guidance. The company formally adopted a board-approved carbon neutrality resolution with interim 2030 milestones independently validated by a third-party assurance provider. Governance-related capital expenditure increased by 16% year-on-year, reflecting sustained investment in audit infrastructure, risk management systems, and company-wide compliance training programs across all operating regions.",
+      "table_source": "table_4_mluz59nj.json",
+      "table_data": {
+        "title": "",
+        "columns": [
+          {
+            "id": "col_mluz59ni0f33ea",
+            "label": "Policy Area"
+          },
+          {
+            "id": "col_mluz59nif837fb",
+            "label": "FY2023 Compliant"
+          },
+          {
+            "id": "col_mluz59niccc622",
+            "label": "FY2024 Compliant"
+          }
+        ],
+        "rows": [
+          {
+            "id": "r_mluz59ni5fecd5",
+            "cells": [
+              {
+                "id": "c_mluz59nicb2dc7",
+                "valueType": "text",
+                "value": "Climate Risk & Environmental Disclosure",
+                "type": "label",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluz59ni2dfe5b",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Status indicator"
+                }
+              },
+              {
+                "id": "c_mluz59ni8e2f40",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Status indicator"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluz59nidd5dfd",
+            "cells": [
+              {
+                "id": "c_mluz59ni9185b5",
+                "valueType": "text",
+                "value": "Supply Chain ESG Audit & Due Diligence",
+                "type": "label",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluz59ni07719e",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Status indicator"
+                }
+              },
+              {
+                "id": "c_mluz59ni835ec2",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Status indicator"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluz59nic98d36",
+            "cells": [
+              {
+                "id": "c_mluz59ni928287",
+                "valueType": "text",
+                "value": "Board Diversity & Inclusion Policy",
+                "type": "label",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluz59ni50d390",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Status indicator"
+                },
+                "note": "†"
+              },
+              {
+                "id": "c_mluz59ni9e47f8",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Status indicator"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluz59niba3002",
+            "type": "calculated",
+            "cells": [
+              {
+                "id": "c_mluz59ni2f30fa",
+                "valueType": "text",
+                "value": "Environmental & Social Compliance Score",
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Total label"
+                }
+              },
+              {
+                "id": "c_mluz59ni38caaf",
+                "valueType": "formula",
+                "formula": "= IF({c_mluz59ni2dfe5b}, 1, 0) + IF({c_mluz59ni07719e}, 1, 0) + IF({c_mluz59ni50d390}, 1, 0)",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Calculated subtotal"
+                },
+                "note": "†"
+              },
+              {
+                "id": "c_mluz59nic317ab",
+                "valueType": "formula",
+                "formula": "= IF({c_mluz59ni8e2f40}, 1, 0) + IF({c_mluz59ni835ec2}, 1, 0) + IF({c_mluz59ni9e47f8}, 1, 0)",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Calculated subtotal"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluz59ni4d83af",
+            "cells": [
+              {
+                "id": "c_mluz59ni990bf2",
+                "valueType": "text",
+                "value": "Carbon Neutrality Commitment (Board-Approved)",
+                "type": "label",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Total label"
+                }
+              },
+              {
+                "id": "c_mluz59nia42be6",
+                "valueType": "boolean",
+                "value": false,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Status indicator"
+                }
+              },
+              {
+                "id": "c_mluz59nibfad8b",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Status indicator"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluz59nie614c3",
+            "type": "calculated",
+            "cells": [
+              {
+                "id": "c_mluz59ni4a47d8",
+                "valueType": "text",
+                "value": "Governance Compliance Score",
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Total label"
+                }
+              },
+              {
+                "id": "c_mluz59nic79710",
+                "valueType": "formula",
+                "formula": "= IF({c_mluz59nia42be6}, 1, 0)",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Calculated subtotal"
+                }
+              },
+              {
+                "id": "c_mluz59ni28e807",
+                "valueType": "formula",
+                "formula": "= IF({c_mluz59nibfad8b}, 1, 0)",
+                "value": {
+                  "format": null,
+                  "unit": null
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Calculated subtotal"
+                }
+              }
+            ]
+          }
+        ],
+        "footnotes": {
+          "†": "FY2023 compliance for board diversity was conditionally achieved; the 40% gender target was met only in Q4 following enhanced executive recruitment protocols introduced mid-year"
+        },
+        "description": "Comparison of compliance status across key ESG policy areas between fiscal years 2023 and 2024, scored on a binary achieved or not achieved basis."
+      },
+      "table_width": "half"
+    },
+    {
+      "id": "table_3",
+      "type": "table",
+      "table_source": "table_1_mluyqgsr.json",
+      "table_data": {
+        "title": "",
+        "footnotes": {
+          "*": "Capital expenditure for FY2022 includes legacy asset transfers approved by the Sustainability Investment Committee in Q3 of that year",
+          "‡": "FY2024 figure reflects matched contributions from the GlobeCorp Foundation charitable partnership program"
+        },
+        "columns": [
+          {
+            "id": "col_mluyqgspe1210c",
+            "label": "Investment Category"
+          },
+          {
+            "id": "col_mluyqgsq302146",
+            "label": "FY2022 (USD)"
+          },
+          {
+            "id": "col_mluyqgsqa5f62c",
+            "label": "FY2023 (USD)"
+          },
+          {
+            "id": "col_mluyqgsqd7633c",
+            "label": "FY2024 (USD)"
+          },
+          {
+            "id": "field4_mluyqgsqd2e1a3",
+            "label": "YoY Change (USD)"
+          },
+          {
+            "id": "field5_mluyqgsqec6a4a",
+            "label": "FY2025 Target (USD)"
+          }
+        ],
+        "headerRows": [
+          {
+            "cells": [
+              {
+                "id": "h_mluyqgsq304898",
+                "label": "Investment Category",
+                "rowspan": 2
+              },
+              {
+                "id": "h_mluyqgsqb3fdd5",
+                "label": "Annual ESG Capital Expenditure (USD)",
+                "colspan": 5
+              }
+            ]
+          },
+          {
+            "cells": [
+              {
+                "id": "h_mluyqgsqe04115",
+                "label": "FY2022"
+              },
+              {
+                "id": "h_mluyqgsq51dfea",
+                "label": "FY2023"
+              },
+              {
+                "id": "h_mluyqgsqfb1346",
+                "label": "FY2024"
+              },
+              {
+                "id": "h2_f4_mluyqgsq951e1b",
+                "label": "YoY Change"
+              },
+              {
+                "id": "h2_f5_mluyqgsq6d5c0f",
+                "label": "FY2025 Target"
+              }
+            ]
+          }
+        ],
+        "rows": [
+          {
+            "id": "r_mluyqgsq544201",
+            "type": "calculated",
+            "cells": [
+              {
+                "id": "c_mluyqgsq9417fc",
+                "valueType": "text",
+                "value": "Total Environmental Investment",
+                "type": "header",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Dimension group label"
+                }
+              },
+              {
+                "id": "c_mluyqgsq05c7d7",
+                "valueType": "formula",
+                "formula": "= {c_mluyqgsq8fd9ee} + {c_mluyqgsq900b84} + {c_mluyqgsq48844b} + {r783_mluyqgsrb662ca_f1_mluyqgsr4b94ee}",
+                "value": {
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              },
+              {
+                "id": "c_mluyqgsqa806ba",
+                "valueType": "formula",
+                "formula": "= {c_mluyqgsq41d228} + {c_mluyqgsq9f3350} + {c_mluyqgsq456c16} + {r783_mluyqgsrb662ca_f2_mluyqgsrc61266}",
+                "value": {
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              },
+              {
+                "id": "c_mluyqgsq654ef3",
+                "valueType": "formula",
+                "formula": "= {c_mluyqgsq1c5159} + {c_mluyqgsqed5a2d} + {c_mluyqgsq8d847f} + {r783_mluyqgsrb662ca_f3_mluyqgsrdd260b}",
+                "value": {
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              },
+              {
+                "id": "agg_f4_mluyqgsqa41915",
+                "valueType": "formula",
+                "formula": "= {r_mluyqgsq4743f7_f4_mluyqgsq62a4b0} + {r_mluyqgsqe6ffad_f4_mluyqgsq64ac5d} + {r_mluyqgsqb9664f_f4_mluyqgsqe33dfd} + {r783_mluyqgsrb662ca_f4_mluyqgsr903001}",
+                "value": {
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              },
+              {
+                "id": "agg_f5_mluyqgsq4571d4",
+                "valueType": "formula",
+                "formula": "= {r_mluyqgsq4743f7_f5_mluyqgsq38993e} + {r_mluyqgsqe6ffad_f5_mluyqgsq4c95f6} + {r_mluyqgsqb9664f_f5_mluyqgsqe70cb2} + {r783_mluyqgsrb662ca_f5_mluyqgsr7bea0b}",
+                "value": {
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqgsq4743f7",
+            "cells": [
+              {
+                "id": "c_mluyqgsqa4525f",
+                "valueType": "text",
+                "value": "Renewable Energy Projects",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluyqgsq8fd9ee",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 45000000,
+                  "unit": "$",
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "c_mluyqgsq41d228",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 52000000,
+                  "unit": "$",
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "c_mluyqgsq1c5159",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 61000000,
+                  "unit": "$",
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "r_mluyqgsq4743f7_f4_mluyqgsq62a4b0",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 9000000,
+                  "unit": "$",
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "r_mluyqgsq4743f7_f5_mluyqgsq38993e",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 72000000,
+                  "unit": "$",
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Source data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqgsqe6ffad",
+            "cells": [
+              {
+                "id": "c_mluyqgsq5b4599",
+                "valueType": "text",
+                "value": "Waste Reduction & Circular Economy",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluyqgsq900b84",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 18000000,
+                  "unit": "$",
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "low",
+                  "reason": "No data available"
+                }
+              },
+              {
+                "id": "c_mluyqgsq9f3350",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 21000000,
+                  "unit": "$",
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "c_mluyqgsqed5a2d",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 24500000,
+                  "unit": "$",
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "r_mluyqgsqe6ffad_f4_mluyqgsq64ac5d",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 3500000,
+                  "unit": "$",
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "r_mluyqgsqe6ffad_f5_mluyqgsq4c95f6",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 28000000,
+                  "unit": "$",
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqgsqb9664f",
+            "cells": [
+              {
+                "id": "c_mluyqgsq7451ac",
+                "valueType": "text",
+                "value": "Biodiversity & Ecosystem Conservation",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluyqgsq48844b",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 8500000,
+                  "unit": "$",
+                  "format": "it-IT"
+                },
+                "note": "*",
+                "criticality": {
+                  "level": "high",
+                  "reason": "Zero value - excluded from score"
+                }
+              },
+              {
+                "id": "c_mluyqgsq456c16",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 9800000,
+                  "unit": "$",
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "low",
+                  "reason": "No data available"
+                }
+              },
+              {
+                "id": "c_mluyqgsq8d847f",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 11200000,
+                  "unit": "$",
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "r_mluyqgsqb9664f_f4_mluyqgsqe33dfd",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 1400000,
+                  "unit": "$",
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "r_mluyqgsqb9664f_f5_mluyqgsqe70cb2",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 13000000,
+                  "unit": "$",
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r783_mluyqgsrb662ca",
+            "cells": [
+              {
+                "id": "r783_mluyqgsrb662ca_lbl_mluyqgsrb6630f",
+                "valueType": "text",
+                "value": "Green Building & Sustainable Infrastructure",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "r783_mluyqgsrb662ca_f1_mluyqgsr4b94ee",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 22000000,
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "r783_mluyqgsrb662ca_f2_mluyqgsrc61266",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 25000000,
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "r783_mluyqgsrb662ca_f3_mluyqgsrdd260b",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 28500000,
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "r783_mluyqgsrb662ca_f4_mluyqgsr903001",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 3500000,
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "r783_mluyqgsrb662ca_f5_mluyqgsr7bea0b",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 33000000,
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqgsq9ddca0",
+            "type": "calculated",
+            "cells": [
+              {
+                "id": "c_mluyqgsq761a22",
+                "valueType": "text",
+                "value": "Total Social Investment",
+                "type": "header",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Dimension group label"
+                }
+              },
+              {
+                "id": "c_mluyqgsq38fe4d",
+                "valueType": "formula",
+                "formula": "= {c_mluyqgsq377624} + {c_mluyqgsqcad50a}",
+                "value": {
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              },
+              {
+                "id": "c_mluyqgsqebb04b",
+                "valueType": "formula",
+                "formula": "= {c_mluyqgsq18c405} + {c_mluyqgsqd2d3db}",
+                "value": {
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              },
+              {
+                "id": "c_mluyqgsq4e2d43",
+                "valueType": "formula",
+                "formula": "= {c_mluyqgsqa6e625} + {c_mluyqgsqb8a743}",
+                "value": {
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              },
+              {
+                "id": "agg_f4_mluyqgsq322ef7",
+                "valueType": "formula",
+                "formula": "= {r_mluyqgsqe25ff6_f4_mluyqgsq8e3d13} + {r_mluyqgsq6d34bf_f4_mluyqgsq9d5429}",
+                "value": {
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              },
+              {
+                "id": "agg_f5_mluyqgsqa6f567",
+                "valueType": "formula",
+                "formula": "= {r_mluyqgsqe25ff6_f5_mluyqgsq495cca} + {r_mluyqgsq6d34bf_f5_mluyqgsq3bbeee}",
+                "value": {
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqgsqe25ff6",
+            "cells": [
+              {
+                "id": "c_mluyqgsqbef830",
+                "valueType": "text",
+                "value": "Employee Training & Development Programs",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluyqgsq377624",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 12000000,
+                  "unit": "$",
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "c_mluyqgsq18c405",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 14500000,
+                  "unit": "$",
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "c_mluyqgsqa6e625",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 17000000,
+                  "unit": "$",
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "r_mluyqgsqe25ff6_f4_mluyqgsq8e3d13",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 2500000,
+                  "unit": "$",
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "r_mluyqgsqe25ff6_f5_mluyqgsq495cca",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 20000000,
+                  "unit": "$",
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Source data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqgsq6d34bf",
+            "cells": [
+              {
+                "id": "c_mluyqgsq8f1fea",
+                "valueType": "text",
+                "value": "Community & Stakeholder Engagement Programs",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluyqgsqcad50a",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 7500000,
+                  "unit": "$",
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "c_mluyqgsqd2d3db",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 8800000,
+                  "unit": "$",
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "low",
+                  "reason": "No data"
+                }
+              },
+              {
+                "id": "c_mluyqgsqb8a743",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 10200000,
+                  "unit": "$",
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                },
+                "note": "‡"
+              },
+              {
+                "id": "r_mluyqgsq6d34bf_f4_mluyqgsq9d5429",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 1400000,
+                  "unit": "$",
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "r_mluyqgsq6d34bf_f5_mluyqgsq3bbeee",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 12000000,
+                  "unit": "$",
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqgsq16405c",
+            "type": "calculated",
+            "cells": [
+              {
+                "id": "c_mluyqgsq20231f",
+                "valueType": "text",
+                "value": "Total Governance Investment",
+                "type": "header",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Dimension group label"
+                }
+              },
+              {
+                "id": "c_mluyqgsq09dd6a",
+                "valueType": "formula",
+                "formula": "= {c_mluyqgsq612240} + {c_mluyqgsq5f5088}",
+                "value": {
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              },
+              {
+                "id": "c_mluyqgsq0f6c0e",
+                "valueType": "formula",
+                "formula": "= {c_mluyqgsq23a838} + {c_mluyqgsq4119c4}",
+                "value": {
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              },
+              {
+                "id": "c_mluyqgsqc82da1",
+                "valueType": "formula",
+                "formula": "= {c_mluyqgsqff6315} + {c_mluyqgsq4f8d28}",
+                "value": {
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              },
+              {
+                "id": "agg_f4_mluyqgsqadf004",
+                "valueType": "formula",
+                "formula": "= {r_mluyqgsq32a601_f4_mluyqgsq0fd527} + {r_mluyqgsq6bf7d5_f4_mluyqgsqeaf4cd}",
+                "value": {
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              },
+              {
+                "id": "agg_f5_mluyqgsq9f283a",
+                "valueType": "formula",
+                "formula": "= {r_mluyqgsq32a601_f5_mluyqgsqabb517} + {r_mluyqgsq6bf7d5_f5_mluyqgsq86f3bf}",
+                "value": {
+                  "format": "it-IT",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqgsq32a601",
+            "cells": [
+              {
+                "id": "c_mluyqgsq235599",
+                "valueType": "text",
+                "value": "Board Governance & Regulatory Compliance",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluyqgsq612240",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 4200000,
+                  "unit": "$",
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "c_mluyqgsq23a838",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 5000000,
+                  "unit": "$",
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "c_mluyqgsqff6315",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 5800000,
+                  "unit": "$",
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "r_mluyqgsq32a601_f4_mluyqgsq0fd527",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 800000,
+                  "unit": "$",
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "r_mluyqgsq32a601_f5_mluyqgsqabb517",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 6800000,
+                  "unit": "$",
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqgsq6bf7d5",
+            "cells": [
+              {
+                "id": "c_mluyqgsq0ea47b",
+                "valueType": "text",
+                "value": "Enterprise Risk Management & Internal Audit",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluyqgsq5f5088",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 8500000,
+                  "unit": "$",
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "c_mluyqgsq4119c4",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 9800000,
+                  "unit": "$",
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "c_mluyqgsq4f8d28",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 11500000,
+                  "unit": "$",
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "r_mluyqgsq6bf7d5_f4_mluyqgsqeaf4cd",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 1700000,
+                  "unit": "$",
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Source data point"
+                }
+              },
+              {
+                "id": "r_mluyqgsq6bf7d5_f5_mluyqgsq86f3bf",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 13500000,
+                  "unit": "$",
+                  "format": "it-IT"
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Source data point"
+                }
+              }
+            ]
+          }
+        ],
+        "description": "Annual breakdown of ESG-related capital expenditure across environmental, social, and governance investment categories for fiscal years 2022 through 2024, with year-on-year change and FY2025 targets."
+      },
+      "width": "full"
+    }
+  ]
+}

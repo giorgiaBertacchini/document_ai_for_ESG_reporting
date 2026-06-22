@@ -1,0 +1,704 @@
+{
+  "doc_id": "SUS-2024-017",
+  "file_name": "climate_and_social_investment_breakdown_2024.pdf",
+  "doc_category": "Sustainability_Report",
+  "language": "en",
+  "structure_type": 3,
+  "structure_name": "Title-Subtitle-TextTable-Table",
+  "content": [
+    {
+      "id": "title_0",
+      "type": "title",
+      "text": "2024 Climate and Social Investment Summary"
+    },
+    {
+      "id": "subtitle_1",
+      "type": "subtitle",
+      "text": "Allocation of Capital Toward Decarbonization, Workforce, and Community Initiatives"
+    },
+    {
+      "id": "text_table_sidebyside_2",
+      "type": "text_table_sidebyside",
+      "narrative": "During 2024, the Company accelerated capital deployment toward strategic sustainability priorities aligned with its net-zero roadmap and social impact framework. Investments focused on renewable energy procurement, electrification of operations, and modernization of facilities to improve energy efficiency and reduce Scope 1 and Scope 2 emissions. In parallel, significant funding was allocated to workforce development, including diversity, equity, and inclusion programs, health and safety enhancements, and leadership training designed to strengthen governance and risk oversight. Community-oriented spending emphasized education access, climate resilience projects, and local supplier development to support inclusive economic growth. All investments are subject to internal ESG screening criteria and board-level oversight to ensure alignment with long-term value creation and regulatory expectations. The financial commitments detailed below reflect both capital expenditures and operational program costs recognized during the reporting period, demonstrating a balanced approach between environmental transformation and social responsibility.",
+      "table_source": "table_4_mluz59nm.json",
+      "table_data": {
+        "title": "",
+        "columns": [
+          {
+            "id": "col_mluz59nm1aa585",
+            "label": "Investment Category"
+          },
+          {
+            "id": "col_mluz59nmf0db23",
+            "label": "2024 Allocation"
+          }
+        ],
+        "rows": [
+          {
+            "id": "r_mluz59nm77c545",
+            "cells": [
+              {
+                "id": "c_mluz59nmb24a2a",
+                "valueType": "text",
+                "value": "Decarbonization and Renewable Energy Projects",
+                "type": "label",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Row label"
+                },
+                "note": "‡"
+              },
+              {
+                "id": "c_mluz59nmc1b92d",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 185000000.0,
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluz59nmbe167b",
+            "cells": [
+              {
+                "id": "c_mluz59nm77cfb6",
+                "valueType": "text",
+                "value": "Energy Efficiency and Facility Upgrades",
+                "type": "label",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluz59nm4a0430",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 95000000.0,
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluz59nm378684",
+            "type": "calculated",
+            "cells": [
+              {
+                "id": "c_mluz59nm4b31e1",
+                "valueType": "text",
+                "value": "Total Environmental Investments",
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Total label"
+                }
+              },
+              {
+                "id": "c_mluz59nmd0a876",
+                "valueType": "formula",
+                "formula": "= {c_mluz59nmc1b92d} + {c_mluz59nm4a0430}",
+                "value": {
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Calculated subtotal"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluz59nm2a9e5c",
+            "cells": [
+              {
+                "id": "c_mluz59nmcfa558",
+                "valueType": "text",
+                "value": "Workforce Training and Inclusion Programs",
+                "type": "label",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluz59nm635cb5",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 42000000.0,
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluz59nmb96add",
+            "cells": [
+              {
+                "id": "c_mluz59nm01a03b",
+                "valueType": "text",
+                "value": "Community Climate Resilience and Education",
+                "type": "label",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Row label"
+                }
+              },
+              {
+                "id": "c_mluz59nmb2299c",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 28000000.0,
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluz59nm1e5b87",
+            "cells": [
+              {
+                "id": "c_mluz59nm28bd31",
+                "valueType": "text",
+                "value": "Health, Safety, and Well-being Initiatives",
+                "type": "label",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Total label"
+                }
+              },
+              {
+                "id": "c_mluz59nm7039c3",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 36000000.0,
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Financial data point"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluz59nm3365f1",
+            "type": "calculated",
+            "cells": [
+              {
+                "id": "c_mluz59nm34d364",
+                "valueType": "text",
+                "value": "Total Social Investments",
+                "type": "total",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Total label"
+                }
+              },
+              {
+                "id": "c_mluz59nm5f1289",
+                "valueType": "formula",
+                "formula": "= {c_mluz59nm635cb5} + {c_mluz59nmb2299c} + {c_mluz59nm7039c3}",
+                "value": {
+                  "format": "en-US",
+                  "unit": "$"
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Calculated subtotal"
+                }
+              }
+            ]
+          }
+        ],
+        "footnotes": {
+          "‡": "Includes capital expenditures for on-site solar installations, renewable power purchase agreements, and electrification of fleet operations."
+        },
+        "description": "Strategic Sustainability Investments (USD): Overview of 2024 environmental and social investment allocations."
+      },
+      "table_width": "half"
+    },
+    {
+      "id": "table_3",
+      "type": "table",
+      "table_source": "table_2_mluyqmme.json",
+      "table_data": {
+        "title": "",
+        "columns": [
+          {
+            "id": "col_mluyqmmc998fde",
+            "label": null
+          },
+          {
+            "id": "col_mluyqmmc35ef66",
+            "label": null
+          },
+          {
+            "id": "col_mluyqmmcb483f4",
+            "label": null
+          },
+          {
+            "id": "col_mluyqmmcf78c9a",
+            "label": null
+          }
+        ],
+        "headerRows": [
+          {
+            "cells": [
+              {
+                "id": "h_mluyqmmcb18a17",
+                "label": "Total ESG Financial Commitments 2024",
+                "colspan": 4
+              }
+            ]
+          }
+        ],
+        "rows": [
+          {
+            "id": "row_mluyqmmde0f99e",
+            "cells": [
+              {
+                "id": "c_mluyqmmd081bc0",
+                "valueType": "formula",
+                "formula": "= {c_mluyqmmd508a74} + {c_mluyqmmd327c2a} + {c_mluyqmmd23fe1e}",
+                "value": {
+                  "format": "en-US",
+                  "unit": "€"
+                },
+                "type": "total",
+                "rowspan": 19,
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              },
+              {
+                "id": "c_mluyqmmd3c9b77",
+                "valueType": "text",
+                "value": "Environmental Commitments",
+                "type": "header",
+                "colspan": 3,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Section header"
+                }
+              }
+            ]
+          },
+          {
+            "id": "row_mluyqmmd2812f8",
+            "cells": [
+              {
+                "id": "c_mluyqmmd508a74",
+                "valueType": "formula",
+                "formula": "= {c_mluyqmmd95fb12} + {c_mluyqmmd979b51}",
+                "value": {
+                  "format": "en-US",
+                  "unit": "€"
+                },
+                "type": "total",
+                "rowspan": 14,
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              },
+              {
+                "id": "c_mluyqmmd7187a0",
+                "valueType": "text",
+                "value": "Climate Action Investments",
+                "type": "header",
+                "colspan": 2,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Category header"
+                }
+              }
+            ]
+          },
+          {
+            "id": "row_mluyqmmdbf3304",
+            "cells": [
+              {
+                "id": "c_mluyqmmd95fb12",
+                "valueType": "formula",
+                "formula": "= {val_mluyqmmdba2606} + {c_mluyqmmdc8bfd1} + {c_mluyqmmd74cb2e}",
+                "value": {
+                  "format": "en-US",
+                  "unit": "€"
+                },
+                "type": "total",
+                "rowspan": 6,
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              },
+              {
+                "id": "lbl_mluyqmmd99d7c7",
+                "valueType": "text",
+                "value": "Renewable Energy and Electrification",
+                "type": "label",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Descriptive field"
+                },
+                "note": "‡"
+              }
+            ]
+          },
+          {
+            "id": "row_mluyqmmd915172",
+            "cells": [
+              {
+                "id": "val_mluyqmmdba2606",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 120000000.0,
+                  "format": "en-US",
+                  "unit": "€"
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Measured value"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqmmdd87951",
+            "cells": [
+              {
+                "id": "c_mluyqmmd77e3be",
+                "valueType": "text",
+                "value": "Grid Modernization and Storage",
+                "type": "label",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Field label"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqmmd2b4341",
+            "cells": [
+              {
+                "id": "c_mluyqmmdc8bfd1",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 65000000.0,
+                  "format": "en-US",
+                  "unit": "€"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Measured value"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqmmd3c6447",
+            "cells": [
+              {
+                "id": "c_mluyqmmd0631ac",
+                "valueType": "text",
+                "value": "Energy Efficiency Retrofits",
+                "type": "label",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Field label"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqmmd504462",
+            "cells": [
+              {
+                "id": "c_mluyqmmd74cb2e",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 48000000.0,
+                  "format": "en-US",
+                  "unit": "€"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Measured value"
+                }
+              }
+            ]
+          },
+          {
+            "id": "row_mluyqmmdaf8734",
+            "cells": [
+              {
+                "id": "c_mluyqmmd103d3e",
+                "valueType": "text",
+                "value": "Sustainable Operations",
+                "type": "header",
+                "colspan": 2,
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Category header"
+                }
+              }
+            ]
+          },
+          {
+            "id": "row_mluyqmmd591760",
+            "cells": [
+              {
+                "id": "c_mluyqmmd979b51",
+                "valueType": "formula",
+                "formula": "= {val_mluyqmmd5421d7} + {c_mluyqmmd0e008d} + {c_mluyqmmd281be6}",
+                "value": {
+                  "format": "en-US",
+                  "unit": "€"
+                },
+                "type": "total",
+                "rowspan": 6,
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Aggregated score"
+                }
+              },
+              {
+                "id": "lbl_mluyqmmd70b715",
+                "valueType": "text",
+                "value": "Waste, Water, and Circularity",
+                "type": "label",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Descriptive field"
+                }
+              }
+            ]
+          },
+          {
+            "id": "row_mluyqmmdfc7749",
+            "cells": [
+              {
+                "id": "val_mluyqmmd5421d7",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 32000000.0,
+                  "format": "en-US",
+                  "unit": "€"
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Measured value"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqmmd81b3a0",
+            "cells": [
+              {
+                "id": "c_mluyqmmd6c2607",
+                "valueType": "text",
+                "value": "Water Stewardship Programs",
+                "type": "label",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Field label"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqmmdcc57ee",
+            "cells": [
+              {
+                "id": "c_mluyqmmd0e008d",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 21000000.0,
+                  "format": "en-US",
+                  "unit": "€"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Measured value"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqmmd131e95",
+            "cells": [
+              {
+                "id": "c_mluyqmmd3565fa",
+                "valueType": "text",
+                "value": "Circular Economy Initiatives",
+                "type": "label",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Field label"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqmmd6a17c8",
+            "cells": [
+              {
+                "id": "c_mluyqmmd281be6",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 27000000.0,
+                  "format": "en-US",
+                  "unit": "€"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Measured value"
+                }
+              }
+            ]
+          },
+          {
+            "id": "row_mluyqmmd417237",
+            "cells": [
+              {
+                "id": "c_mluyqmmdb0b4c1",
+                "valueType": "text",
+                "value": "Social and Governance Commitments",
+                "type": "header",
+                "colspan": 3,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Section header"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqmmded278e",
+            "cells": [
+              {
+                "id": "c_mluyqmmd327c2a",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 89000000.0,
+                  "format": "en-US",
+                  "unit": "€"
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Social dimension score"
+                }
+              },
+              {
+                "id": "c_mluyqmmd4f85c1",
+                "valueType": "text",
+                "value": "Workforce Development and Inclusion",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Empty"
+                }
+              },
+              {
+                "id": "c_mluyqmmd54c0e8",
+                "valueType": "text",
+                "value": "Training, diversity programs, and health & safety investments",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Empty"
+                }
+              }
+            ]
+          },
+          {
+            "id": "row_mluyqmmd18316a",
+            "cells": [
+              {
+                "id": "c_mluyqmmd16304d",
+                "valueType": "text",
+                "value": "Governance and Compliance",
+                "type": "header",
+                "colspan": 3,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Section header"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_mluyqmmd774899",
+            "cells": [
+              {
+                "id": "c_mluyqmmd23fe1e",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 54000000.0,
+                  "format": "en-US",
+                  "unit": "€"
+                },
+                "type": "total",
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Governance dimension score"
+                }
+              },
+              {
+                "id": "c_mluyqmmdbba3b1",
+                "valueType": "text",
+                "value": "Ethics, Risk, and Compliance Systems",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Empty"
+                }
+              },
+              {
+                "id": "c_mluyqmmd065965",
+                "valueType": "text",
+                "value": "Digital controls, audit enhancements, and regulatory reporting upgrades",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Empty"
+                }
+              }
+            ]
+          }
+        ],
+        "footnotes": {
+          "‡": "Includes capital expenditures and long-term renewable power purchase agreements signed during the fiscal year."
+        },
+        "description": "Breakdown of ESG-Linked Financial Commitments (EUR): Summary of total ESG financial commitments by category for 2024."
+      },
+      "width": "full"
+    }
+  ]
+}

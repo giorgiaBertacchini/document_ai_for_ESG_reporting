@@ -1,0 +1,848 @@
+{
+  "doc_id": "ESG-2024-016",
+  "file_name": "environmental_compliance_cost_summary_fy2024.pdf",
+  "doc_category": "ESG_Report",
+  "language": "en",
+  "structure_type": 2,
+  "structure_name": "Title-Text-TablePair-Text-TablePair",
+  "content": [
+    {
+      "id": "title_0",
+      "type": "title",
+      "text": "Environmental Compliance & Sustainability Cost Summary – FY 2024"
+    },
+    {
+      "id": "narrative_1",
+      "type": "narrative",
+      "text": "This report consolidates GreenCore Industries' environmental compliance status and associated sustainability financing for fiscal year 2024, providing the Board Sustainability Committee and external stakeholders with a comprehensive view of regulatory adherence, financial commitment, and performance against the company's published 2030 ESG targets. The environmental compliance section evaluates adherence across four material regulatory and voluntary frameworks: ISO 14001 Environmental Management Systems certification, EU Taxonomy alignment for sustainable economic activities, TCFD-aligned climate-related financial disclosures, and EcoVadis Platinum rating maintenance. These frameworks were selected by the Group ESG Steering Committee on the basis of materiality assessments conducted in 2023 and reflect the expectations of GreenCore's primary institutional investor base, representing over 62% of the company's free float. The sustainability-linked financing section details the structure and performance of GreenCore's EUR 500 million Sustainability-Linked Bond (SLB) issued in March 2022 and its USD 250 million Revolving Sustainability Credit Facility, both of which carry margin ratchet provisions tied to the achievement of defined Sustainability Performance Targets (SPTs). A step-up coupon of 25 basis points is applicable to the SLB if SPT1 (Scope 1 & 2 intensity reduction of 30% by 2025) is not achieved, and a further 12.5 basis points step-up applies to the credit facility if SPT2 (women in senior leadership reaching 40% by 2025) is missed. As of the reporting date, SPT2 has been met at 41.2%, while SPT1 remains on track at 83.7% progress toward its 2025 milestone. The financing cost tables below are denominated in USD and reflect accrued interest and commitment fees as of 31 December 2024. Performance indicator trends are assessed against the prior fiscal year and reported alongside achievement rates against the approved 2030 target trajectories."
+    },
+    {
+      "id": "table_pair_2",
+      "type": "table_pair",
+      "tables": [
+        {
+          "table_source": "table_5_mluz358r.json",
+          "table_data": {
+            "title": "",
+            "columns": [
+              {
+                "id": "col_mluz358q05f4ec",
+                "label": "Framework / Standard"
+              },
+              {
+                "id": "col_mluz358q6e0954",
+                "label": "Status"
+              },
+              {
+                "id": "col_mluz358q4f0bff",
+                "label": "Compliant"
+              }
+            ],
+            "rows": [
+              {
+                "id": "r_mluz358rd3560a",
+                "cells": [
+                  {
+                    "id": "c_mluz358rc14a6c",
+                    "valueType": "text",
+                    "value": "ISO 14001 Environmental Management System",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Element identifier"
+                    }
+                  },
+                  {
+                    "id": "c_mluz358re915af",
+                    "valueType": "icon",
+                    "value": "approved",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  },
+                  {
+                    "id": "c_mluz358ra6dc13",
+                    "valueType": "boolean",
+                    "value": true,
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Presence status"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz358r9f81b5",
+                "cells": [
+                  {
+                    "id": "c_mluz358r7378a8",
+                    "valueType": "text",
+                    "value": "EU Taxonomy – Substantial Contribution Alignment",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Element identifier"
+                    }
+                  },
+                  {
+                    "id": "c_mluz358r70989b",
+                    "valueType": "icon",
+                    "value": "review",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    },
+                    "note": "†"
+                  },
+                  {
+                    "id": "c_mluz358rc7bad0",
+                    "valueType": "boolean",
+                    "value": false,
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Presence status"
+                    },
+                    "note": "†"
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz358r446bce",
+                "cells": [
+                  {
+                    "id": "c_mluz358rc6800c",
+                    "valueType": "text",
+                    "value": "TCFD Climate Disclosure (Full Alignment)",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Element identifier"
+                    }
+                  },
+                  {
+                    "id": "c_mluz358r4ef10d",
+                    "valueType": "icon",
+                    "value": "approved",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  },
+                  {
+                    "id": "c_mluz358r7545d8",
+                    "valueType": "boolean",
+                    "value": true,
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Presence status"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r545",
+                "cells": [
+                  {
+                    "id": "r545_col_mluz358q05f4ec_mluz358rb6f86b",
+                    "valueType": "text",
+                    "value": "EcoVadis Platinum Rating Maintenance",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "r545_col_mluz358q6e0954_mluz358r05b4d9",
+                    "valueType": "icon",
+                    "value": "rejected",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  },
+                  {
+                    "id": "r545_col_mluz358q4f0bff_mluz358raa035c",
+                    "valueType": "boolean",
+                    "value": true,
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Status indicator"
+                    }
+                  }
+                ]
+              }
+            ],
+            "footnotes": {
+              "†": "EU Taxonomy alignment assessment is partially complete. Do Not Significantly Harm (DNSH) criteria for Biodiversity & Ecosystems are under review by external legal counsel and are expected to be resolved in Q1 2025."
+            },
+            "description": "This table records GreenCore Industries' compliance status across four key environmental and ESG regulatory frameworks, including the delivery status icon and binary pass/fail for each standard. It serves as the primary compliance attestation for the Board Audit & Risk Committee."
+          },
+          "width": "half"
+        },
+        {
+          "table_source": "table_4_mluz59nm.json",
+          "table_data": {
+            "title": "",
+            "columns": [
+              {
+                "id": "col_mluz59nm1aa585",
+                "label": "Financing Instrument / Cost Line"
+              },
+              {
+                "id": "col_mluz59nmf0db23",
+                "label": "Amount (USD)"
+              }
+            ],
+            "rows": [
+              {
+                "id": "r_mluz59nm77c545",
+                "cells": [
+                  {
+                    "id": "c_mluz59nmb24a2a",
+                    "valueType": "text",
+                    "value": "Sustainability-Linked Bond – Coupon Interest (EUR 500M)",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    },
+                    "note": "‡"
+                  },
+                  {
+                    "id": "c_mluz59nmc1b92d",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 14250000.0,
+                      "format": "it-IT",
+                      "unit": "$"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Financial data point"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nmbe167b",
+                "cells": [
+                  {
+                    "id": "c_mluz59nm77cfb6",
+                    "valueType": "text",
+                    "value": "Revolving Sustainability Credit Facility – Commitment Fee",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nm4a0430",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 1875000.0,
+                      "format": "it-IT",
+                      "unit": "$"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Financial data point"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nm378684",
+                "type": "calculated",
+                "cells": [
+                  {
+                    "id": "c_mluz59nm4b31e1",
+                    "valueType": "text",
+                    "value": "Total Debt Financing Costs",
+                    "type": "total",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Total label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nmd0a876",
+                    "valueType": "formula",
+                    "formula": "= {c_mluz59nmc1b92d} + {c_mluz59nm4a0430}",
+                    "value": {
+                      "format": "it-IT",
+                      "unit": "$"
+                    },
+                    "type": "total",
+                    "criticality": {
+                      "level": "critical",
+                      "reason": "Calculated subtotal"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nm2a9e5c",
+                "cells": [
+                  {
+                    "id": "c_mluz59nmcfa558",
+                    "valueType": "text",
+                    "value": "Third-Party ESG Assurance & Verification Fees",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nm635cb5",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 650000.0,
+                      "format": "it-IT",
+                      "unit": "$"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Financial data point"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nmb96add",
+                "cells": [
+                  {
+                    "id": "c_mluz59nm01a03b",
+                    "valueType": "text",
+                    "value": "ESG Ratings & Index Membership Fees",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nmb2299c",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 320000.0,
+                      "format": "it-IT",
+                      "unit": "$"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Financial data point"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nm1e5b87",
+                "cells": [
+                  {
+                    "id": "c_mluz59nm28bd31",
+                    "valueType": "text",
+                    "value": "Regulatory Compliance Advisory & Legal Counsel",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Total label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nm7039c3",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 480000.0,
+                      "format": "it-IT",
+                      "unit": "$"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Financial data point"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nm3365f1",
+                "type": "calculated",
+                "cells": [
+                  {
+                    "id": "c_mluz59nm34d364",
+                    "valueType": "text",
+                    "value": "Total Advisory & Compliance Costs",
+                    "type": "total",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Total label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nm5f1289",
+                    "valueType": "formula",
+                    "formula": "= {c_mluz59nm635cb5} + {c_mluz59nmb2299c} + {c_mluz59nm7039c3}",
+                    "value": {
+                      "format": "it-IT",
+                      "unit": "$"
+                    },
+                    "type": "total",
+                    "criticality": {
+                      "level": "critical",
+                      "reason": "Calculated subtotal"
+                    }
+                  }
+                ]
+              }
+            ],
+            "footnotes": {
+              "‡": "Coupon interest on the SLB has been converted from EUR at the average FY 2024 EUR/USD exchange rate of 1.09. No step-up coupon was triggered on the SLB in FY 2024 as SPT1 remains on a compliant trajectory."
+            },
+            "description": "This table presents the annual financing costs associated with GreenCore Industries' sustainability-linked debt instruments, broken down by facility type and including applicable step-up coupon adjustments linked to SPT performance."
+          },
+          "width": "half"
+        }
+      ]
+    },
+    {
+      "id": "narrative_3",
+      "type": "narrative",
+      "text": "GreenCore Industries' total sustainability-linked financing costs for FY 2024 amounted to USD 17.575 million, comprising USD 16.125 million in debt service costs and USD 1.450 million in advisory, assurance, and compliance fees. The Sustainability-Linked Bond, rated BBB+ by S&P and Baa1 by Moody's, carries a coupon of 2.85% with a 25 basis point step-up applicable from 2026 if SPT1 is not achieved. As of 31 December 2024, the company's Scope 1 and 2 emissions intensity has declined by 25.1% against the 2019 baseline, placing it on a trajectory to achieve the 30% SPT1 milestone by end-2025. The Revolving Sustainability Credit Facility of USD 250 million, with maturity in 2027, remains undrawn as of the reporting date, with commitment fees accruing on the full facility amount. No step-up coupon event was triggered during the fiscal year. The company's EU Taxonomy alignment assessment, partially completed in FY 2024, identified that 54% of capital expenditure qualifies as Taxonomy-eligible under the Climate Change Mitigation objective, with full eligibility assessment expected to be concluded in Q2 2025 following resolution of the DNSH biodiversity review. GreenCore anticipates publishing its first formal EU Taxonomy disclosure in its Annual Report for FY 2024, to be released in April 2025."
+    },
+    {
+      "id": "table_pair_4",
+      "type": "table_pair",
+      "tables": [
+        {
+          "table_source": "table_5_mluz359k.json",
+          "table_data": {
+            "title": "",
+            "columns": [
+              {
+                "id": "col_mluz359jaa2bf9",
+                "label": "Performance Indicator"
+              },
+              {
+                "id": "col_mluz359jbc5b39",
+                "label": "Trend"
+              },
+              {
+                "id": "col_mluz359j182bc8",
+                "label": "Progress vs. 2030 Target (%)"
+              }
+            ],
+            "rows": [
+              {
+                "id": "r_mluz359j3ce2ff",
+                "cells": [
+                  {
+                    "id": "c_mluz359j8881c2",
+                    "valueType": "text",
+                    "value": "Absolute Scope 1 & 2 GHG Reduction",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Element identifier"
+                    }
+                  },
+                  {
+                    "id": "c_mluz359j5a240b",
+                    "valueType": "icon",
+                    "value": "growth",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  },
+                  {
+                    "id": "c_mluz359je981be",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 59.3,
+                      "format": "it-IT",
+                      "unit": "%"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Cost data"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz359j34af3b",
+                "cells": [
+                  {
+                    "id": "c_mluz359j31536a",
+                    "valueType": "text",
+                    "value": "Renewable Electricity Procurement",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Element identifier"
+                    }
+                  },
+                  {
+                    "id": "c_mluz359j111394",
+                    "valueType": "icon",
+                    "value": "decline",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    },
+                    "note": "‡"
+                  },
+                  {
+                    "id": "c_mluz359j506228",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 68.4,
+                      "format": "it-IT",
+                      "unit": "%"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Cost data"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz359jbe8d4a",
+                "cells": [
+                  {
+                    "id": "c_mluz359jb49d13",
+                    "valueType": "text",
+                    "value": "Zero Waste to Landfill Sites",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Element identifier"
+                    },
+                    "note": "‡"
+                  },
+                  {
+                    "id": "c_mluz359j6d104f",
+                    "valueType": "icon",
+                    "value": "flat",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  },
+                  {
+                    "id": "c_mluz359j271d55",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 44.8,
+                      "format": "it-IT",
+                      "unit": "%"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Cost data"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "s213",
+                "cells": [
+                  {
+                    "id": "s213_col_mluz359jaa2bf9_mluz359kc80740",
+                    "valueType": "text",
+                    "value": "Water Use Intensity Reduction",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "s213_col_mluz359jbc5b39_mluz359k331abd",
+                    "valueType": "icon",
+                    "value": "growth",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Visual indicator"
+                    }
+                  },
+                  {
+                    "id": "s213_col_mluz359j182bc8_mluz359kbc6ee2",
+                    "valueType": "numerical",
+                    "value": {
+                      "raw": 72.1,
+                      "format": "it-IT",
+                      "unit": "%"
+                    },
+                    "criticality": {
+                      "level": "high",
+                      "reason": "Financial data point"
+                    }
+                  }
+                ]
+              }
+            ],
+            "footnotes": {
+              "‡": "Data subject to limited external assurance by Deloitte Sustainability. Progress percentages represent proportion of 2030 reduction target achieved relative to the FY 2019 baseline."
+            },
+            "description": "This table tracks GreenCore Industries' progress on four key sustainability performance indicators, showing current-year trends and achievement rates against 2030 approved targets."
+          },
+          "width": "half"
+        },
+        {
+          "table_source": "table_4_mluz59nj.json",
+          "table_data": {
+            "title": "",
+            "columns": [
+              {
+                "id": "col_mluz59ni0f33ea",
+                "label": "ESG Workstream"
+              },
+              {
+                "id": "col_mluz59nif837fb",
+                "label": "Board Level Ownership (FY 2024)"
+              },
+              {
+                "id": "col_mluz59niccc622",
+                "label": "Exec. Management Ownership (FY 2024)"
+              }
+            ],
+            "rows": [
+              {
+                "id": "r_mluz59ni5fecd5",
+                "cells": [
+                  {
+                    "id": "c_mluz59nicb2dc7",
+                    "valueType": "text",
+                    "value": "Climate Strategy & Net-Zero Transition",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59ni2dfe5b",
+                    "valueType": "boolean",
+                    "value": true,
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Status indicator"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59ni8e2f40",
+                    "valueType": "boolean",
+                    "value": true,
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Status indicator"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nidd5dfd",
+                "cells": [
+                  {
+                    "id": "c_mluz59ni9185b5",
+                    "valueType": "text",
+                    "value": "Social & Human Capital Management",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59ni07719e",
+                    "valueType": "boolean",
+                    "value": true,
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Status indicator"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59ni835ec2",
+                    "valueType": "boolean",
+                    "value": true,
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Status indicator"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nic98d36",
+                "cells": [
+                  {
+                    "id": "c_mluz59ni928287",
+                    "valueType": "text",
+                    "value": "ESG Reporting & Regulatory Compliance",
+                    "type": "label",
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Row label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59ni50d390",
+                    "valueType": "boolean",
+                    "value": false,
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Status indicator"
+                    },
+                    "note": "†"
+                  },
+                  {
+                    "id": "c_mluz59ni9e47f8",
+                    "valueType": "boolean",
+                    "value": true,
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Status indicator"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59niba3002",
+                "type": "calculated",
+                "cells": [
+                  {
+                    "id": "c_mluz59ni2f30fa",
+                    "valueType": "text",
+                    "value": "Total Workstreams with Ownership Assigned",
+                    "type": "total",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Total label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59ni38caaf",
+                    "valueType": "formula",
+                    "formula": "= IF({c_mluz59ni2dfe5b}, 1, 0) + IF({c_mluz59ni07719e}, 1, 0) + IF({c_mluz59ni50d390}, 1, 0)",
+                    "value": {
+                      "format": null,
+                      "unit": null
+                    },
+                    "type": "total",
+                    "criticality": {
+                      "level": "critical",
+                      "reason": "Calculated subtotal"
+                    },
+                    "note": "†"
+                  },
+                  {
+                    "id": "c_mluz59nic317ab",
+                    "valueType": "formula",
+                    "formula": "= IF({c_mluz59ni8e2f40}, 1, 0) + IF({c_mluz59ni835ec2}, 1, 0) + IF({c_mluz59ni9e47f8}, 1, 0)",
+                    "value": {
+                      "format": null,
+                      "unit": null
+                    },
+                    "type": "total",
+                    "criticality": {
+                      "level": "critical",
+                      "reason": "Calculated subtotal"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59ni4d83af",
+                "cells": [
+                  {
+                    "id": "c_mluz59ni990bf2",
+                    "valueType": "text",
+                    "value": "ESG KPI Linked to Executive Remuneration",
+                    "type": "label",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Total label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nia42be6",
+                    "valueType": "boolean",
+                    "value": true,
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Status indicator"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nibfad8b",
+                    "valueType": "boolean",
+                    "value": true,
+                    "criticality": {
+                      "level": "low",
+                      "reason": "Status indicator"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "r_mluz59nie614c3",
+                "type": "calculated",
+                "cells": [
+                  {
+                    "id": "c_mluz59ni4a47d8",
+                    "valueType": "text",
+                    "value": "Remuneration ESG Linkage Count",
+                    "type": "total",
+                    "criticality": {
+                      "level": "medium",
+                      "reason": "Total label"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59nic79710",
+                    "valueType": "formula",
+                    "formula": "= IF({c_mluz59nia42be6}, 1, 0)",
+                    "value": {
+                      "format": null,
+                      "unit": null
+                    },
+                    "type": "total",
+                    "criticality": {
+                      "level": "critical",
+                      "reason": "Calculated subtotal"
+                    }
+                  },
+                  {
+                    "id": "c_mluz59ni28e807",
+                    "valueType": "formula",
+                    "formula": "= IF({c_mluz59nibfad8b}, 1, 0)",
+                    "value": {
+                      "format": null,
+                      "unit": null
+                    },
+                    "type": "total",
+                    "criticality": {
+                      "level": "critical",
+                      "reason": "Calculated subtotal"
+                    }
+                  }
+                ]
+              }
+            ],
+            "footnotes": {
+              "†": "Board-level formal ownership of ESG Reporting & Regulatory Compliance is under transition following the retirement of the Chair of the Board Sustainability Committee in Q3 2024. An interim arrangement is in place and a permanent appointment is expected by Q1 2025."
+            },
+            "description": "This table maps ESG accountability across Board and Executive Management levels for three key sustainability workstreams, with separate compliance ratings recorded for current year and prior year to support trend analysis."
+          },
+          "width": "half"
+        }
+      ]
+    }
+  ]
+}

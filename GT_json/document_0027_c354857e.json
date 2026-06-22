@@ -1,0 +1,292 @@
+{
+  "doc_id": "ESG-SOC-2024-027",
+  "file_name": "workforce_diversity_inclusion_report_2024.json",
+  "doc_category": "ESG_Report",
+  "language": "en",
+  "structure_type": 1,
+  "structure_name": "Title-Subtitle-Text-Table-Text",
+  "content": [
+    {
+      "id": "title_0",
+      "type": "title",
+      "text": "Workforce Diversity, Equity & Inclusion Report 2024"
+    },
+    {
+      "id": "subtitle_1",
+      "type": "subtitle",
+      "text": "Representation, Pay Equity & Inclusion Targets – Fiscal Year 2024"
+    },
+    {
+      "id": "narrative_2",
+      "type": "narrative",
+      "text": "Veridian Industries remains firmly committed to building an equitable, inclusive, and diverse workforce that reflects the communities in which we operate. This report provides a detailed overview of workforce representation data, pay equity progress, and the outcomes of our Diversity, Equity, and Inclusion (DEI) strategic plan for fiscal year 2024. Our global workforce of 42,800 employees spans 34 countries, with significant operations across the Americas, Europe, Middle East and Africa (EMEA), and Asia-Pacific (APAC). Women now represent 38% of our total workforce, up from 35% in FY2022, and 27% of senior leadership positions – a material increase from 22% in FY2021. The company conducted a comprehensive pay equity analysis in Q2 2024, covering 100% of our employee population. The analysis, conducted by an independent third-party firm, confirmed that when controlling for role, level, experience, and geography, no statistically significant unexplained pay gap exists between genders. Ethnically diverse employees now represent 41% of the total workforce in our North American operations, with representation at the Director level and above increasing to 19% from 16% in the prior year. The company's global DEI strategy is anchored by four pillars: equitable recruitment, inclusive leadership development, pay transparency, and community partnership. Progress against each pillar is reviewed quarterly by the Inclusion & Belonging Council, chaired by the Chief People Officer. All DEI disclosures are prepared in accordance with the GRI 405 and GRI 406 Standards."
+    },
+    {
+      "id": "table_3",
+      "type": "table",
+      "table_source": "table_3_mluyqq1p.json",
+      "table_data": {
+        "title": "",
+        "columns": [
+          {
+            "id": "col_mluyqq1obac3c0",
+            "label": "Business Unit"
+          },
+          {
+            "id": "col_mluyqq1o1844a4",
+            "label": "Seniority Level"
+          },
+          {
+            "id": "col_mluyqq1o1114f1",
+            "label": "Gender Group"
+          },
+          {
+            "id": "col_mluyqq1o20c044",
+            "label": "Headcount (FY2024)"
+          },
+          {
+            "id": "col_34",
+            "label": "Diversity Target Achieved"
+          }
+        ],
+        "rows": [
+          {
+            "id": "r_3e",
+            "cells": [
+              {
+                "id": "c_mluyqq1o0bf239",
+                "valueType": "text",
+                "value": "Corporate Functions",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Descriptive field"
+                },
+                "rowspan": 5
+              },
+              {
+                "id": "c_mluyqq1oc2fee6",
+                "valueType": "text",
+                "value": "Executive & Senior Leadership (VP+)",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Descriptive field"
+                },
+                "rowspan": 5
+              },
+              {
+                "id": "c_mluyqq1o948c8c",
+                "valueType": "text",
+                "value": "Women",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Descriptive field"
+                },
+                "rowspan": 2
+              },
+              {
+                "id": "c_mluyqq1oeedbf1",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 47,
+                  "format": "en-US"
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Risk element value"
+                }
+              },
+              {
+                "id": "xc_35",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Descriptive field"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_3f",
+            "cells": [
+              {
+                "id": "c_mluyqq1oe19c7f",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 52,
+                  "format": "en-US"
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Risk element value"
+                }
+              },
+              {
+                "id": "xc_37",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Descriptive field"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_3g",
+            "cells": [
+              {
+                "id": "c_mluyqq1oaf52c8",
+                "valueType": "text",
+                "value": "Men",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Descriptive field"
+                },
+                "rowspan": 3
+              },
+              {
+                "id": "c_mluyqq1o6b696f",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 112,
+                  "format": "en-US"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Risk element value"
+                }
+              },
+              {
+                "id": "xc_38",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Descriptive field"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_3h",
+            "cells": [
+              {
+                "id": "c_mluyqq1ode88c5",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 98,
+                  "format": "en-US"
+                },
+                "criticality": {
+                  "level": "high",
+                  "reason": "Risk element value"
+                }
+              },
+              {
+                "id": "xc_3a",
+                "valueType": "boolean",
+                "value": false,
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Descriptive field"
+                },
+                "note": "§"
+              }
+            ]
+          },
+          {
+            "id": "r_3i",
+            "cells": [
+              {
+                "id": "el_3c",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 74,
+                  "format": "en-US"
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Risk element value"
+                }
+              },
+              {
+                "id": "xc_3d",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Descriptive field"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r_3j",
+            "cells": [
+              {
+                "id": "c_mluyqq1oca9447",
+                "valueType": "text",
+                "value": "Operations",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Descriptive field"
+                }
+              },
+              {
+                "id": "rsk_33",
+                "valueType": "text",
+                "value": "All Levels",
+                "criticality": {
+                  "level": "medium",
+                  "reason": "Descriptive field"
+                }
+              },
+              {
+                "id": "c_mluyqq1od1293f",
+                "valueType": "text",
+                "value": "Non-Binary / Gender Diverse",
+                "criticality": {
+                  "level": "low",
+                  "reason": "Descriptive field"
+                },
+                "note": "§"
+              },
+              {
+                "id": "c_mluyqq1o8bc81f",
+                "valueType": "numerical",
+                "value": {
+                  "raw": 23,
+                  "format": "en-US"
+                },
+                "criticality": {
+                  "level": "critical",
+                  "reason": "Risk element value"
+                }
+              },
+              {
+                "id": "xc_3b",
+                "valueType": "boolean",
+                "value": true,
+                "criticality": {
+                  "level": "low",
+                  "reason": "Descriptive field"
+                }
+              }
+            ]
+          }
+        ],
+        "footnotes": {
+          "§": "Self-identified gender data collected voluntarily; figures represent employees who opted to disclose. Tracking aligned to GRI 405 disclosure guidelines."
+        },
+        "description": "Breakdown of workforce headcount and diversity target achievement by seniority band and gender group, showing representation across Corporate Functions and Operations."
+      },
+      "width": "full"
+    },
+    {
+      "id": "narrative_4",
+      "type": "narrative",
+      "text": "Looking ahead to FY2025, Veridian Industries will accelerate progress on key DEI commitments through several targeted actions. First, the company will expand its sponsorship program for high-potential women and underrepresented employees at the Director level and above, aiming to increase diverse representation in the senior leadership pipeline by a further 5 percentage points by FY2026. Second, a refreshed inclusive hiring framework will be deployed globally, requiring diverse interview panels and structured assessments for all roles at Grade 7 and above. Third, the company will publish its first public Gender Pay Gap Report aligned to the UK Equality Act requirements, extending this disclosure to all markets with more than 250 employees. Finally, a new Employee Resource Group (ERG) investment fund of $1.2 million will be established to support grassroots inclusion activities across all regions. These commitments reflect the company's conviction that a diverse and inclusive workforce is not only a moral imperative but a demonstrable driver of innovation, employee engagement, and long-term financial performance."
+    }
+  ]
+}
